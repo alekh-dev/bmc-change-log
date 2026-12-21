@@ -1,0 +1,31 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "authToken": "80941a7a-2540-498e-a1b1-7ac81b7e5e22"
+  },
+  "tenantId": "mh",
+  "messages": [
+
+    // ─── APPEALORDER (EN) ───────────────────────────────────────────────────
+    { "code": "APPEALORDER_DEPARTMENT",                      "message": "Department",                    "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_AUTHORITY_ORDER_DATE",     "message": "Review Authority Order Date",   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_AUTHORITY_ORDER_NUMBER",   "message": "Review Authority Order Number", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_HEARING_DESCRIPTION",      "message": "Review Hearing Description",    "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_HEARING_REMARK",           "message": "Review Hearing Remark",         "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_ORDER_DESCRIPTION",        "message": "Review Order Description",      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_ORDER_DISPATCH_DATE",      "message": "Review Order Dispatch Date",    "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_ORDER_DISPATCH_NUMBER",    "message": "Review Order Dispatch Number",  "module": "rainmaker-common", "locale": "en_IN" },
+
+    // ─── CASEAPPEALORDER (EN) ───────────────────────────────────────────────
+    { "code": "CASEAPPEALORDER_APPEAL_AUTHORITY_ORDER_DATE",   "message": "Order date",          "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_AUTHORITY_ORDER_NUMBER", "message": "Order no.",            "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_HEARING_DESCRIPTION",    "message": "Hearing description", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_HEARING_REMARK",         "message": "Hearing remark",      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_ORDER_DESCRIPTION",      "message": "Order description",   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_ORDER_DISPATCH",         "message": "Order dispatch",      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_ORDER_DISPATCH_DATE",    "message": "Order dispatch date", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_DATA",                          "message": "Case Appeal Order",   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_DEPARTMENT",                    "message": "Department",          "module": "rainmaker-common", "locale": "en_IN" }
+
+  ]
+}

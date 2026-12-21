@@ -1,0 +1,6 @@
+TS-029 re-check 30-Oct-2026 - Analytics > Download Report > Download (All cases) as EBE-10014
+File: eBinder_DE_Report_All_2026-10-30.xlsx (24 MB; sheets: Active DE Report, Active PE Report, Closed Cases)
+Cells with Marathi text: 61,469
+Joined letters found intact: क्ष 6,849 | ज्ञ 635 | श्र 7,086 | त्र 5,927 | द्य 1,037
+Broken text: replacement characters 0 | '?' inside Marathi words 0 | halant at the start of a word 0
+(Text-level check of the downloaded file; names are not copied here.)

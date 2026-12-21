@@ -1,0 +1,81 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "authToken": "e9b2a66a-cd6d-49ab-9708-773c4f52ba11"
+  },
+  "tenantId": "mh",
+  "messages": [
+
+    // ─── SAP Approvals - Page ──────────────────────────────────────────────────
+    { "code": "EBE_SAP_APPROVALS_CARD_LINK",                                       "message": "SAP Approvals",                                 "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_APPROVALS_SUBTITLE",                                        "message": "Review DE records before they are sent to SAP.", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_APPROVALS_TITLE",                                           "message": "SAP Approvals",                                 "module": "rainmaker-common", "locale": "en_IN" },
+
+    // ─── SAP Approvals - Tabs ──────────────────────────────────────────────────
+    { "code": "EBE_SAP_TAB_ALL",                                                   "message": "All",                                           "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_TAB_REJECTED",                                              "message": "Rejected",                                      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_TAB_SENT",                                                  "message": "Sent to SAP",                                   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_TAB_WAITING",                                               "message": "Waiting",                                       "module": "rainmaker-common", "locale": "en_IN" },
+
+    // ─── SAP Approvals - Table columns ─────────────────────────────────────────
+    { "code": "EBE_SAP_COL_ACTIONS",                                               "message": "Actions",                                       "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_COL_APPROVAL",                                              "message": "Verified / authorised by",                      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_COL_CREATED",                                               "message": "Created",                                       "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_COL_DE",                                                    "message": "DE number",                                     "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_COL_EVENT",                                                 "message": "Record",                                        "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_COL_STATUS",                                                "message": "Status",                                        "module": "rainmaker-common", "locale": "en_IN" },
+
+    // ─── SAP Approvals - Record type ───────────────────────────────────────────
+    { "code": "EBE_SAP_EVENT_APPEAL_ORDER",                                        "message": "Appeal Order",                                  "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_EVENT_CHARGESHEET",                                         "message": "Chargesheet",                                   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_EVENT_DE_INITIATE",                                         "message": "DE Initiation",                                 "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_EVENT_ORDER_7_8",                                           "message": "7.8 Order",                                     "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_EVENT_PUNISHMENT_ORDER",                                    "message": "Punishment Order",                              "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_EVENT_REVIEW_ORDER",                                        "message": "Review Order",                                  "module": "rainmaker-common", "locale": "en_IN" },
+
+    // ─── SAP Approvals - Status ────────────────────────────────────────────────
+    { "code": "EBE_SAP_STATUS_AWAITING_AUTHORISATION",                             "message": "Waiting for authorisation",                     "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_STATUS_AWAITING_VERIFICATION",                              "message": "Waiting for verification",                      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_STATUS_DEAD",                                               "message": "Failed, given up",                              "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_STATUS_FAILED",                                             "message": "Failed, will be tried again",                   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_STATUS_PENDING",                                            "message": "Authorised, to be sent",                        "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_STATUS_REJECTED",                                           "message": "Rejected",                                      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_STATUS_SENT",                                               "message": "Sent to SAP",                                   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_STATUS_SKIPPED",                                            "message": "Not sent",                                      "module": "rainmaker-common", "locale": "en_IN" },
+
+    // ─── SAP Approvals - Actions and dialogs ───────────────────────────────────
+    { "code": "EBE_SAP_AUTHORISE",                                                 "message": "Authorise",                                     "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_AUTHORISED_BY",                                             "message": "Authorised",                                    "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_AUTHORISE_TEXT",                                            "message": "You authorise this record. It will be sent to SAP.", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_AUTHORISE_TITLE",                                           "message": "Authorise this record?",                        "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_CONFIRM",                                                   "message": "Confirm",                                       "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_REASON",                                                    "message": "Reason",                                        "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_REASON_HINT",                                               "message": "Why is it rejected?",                           "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_REJECT",                                                    "message": "Reject",                                        "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_REJECTED_BY",                                               "message": "Rejected",                                      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_REJECT_TITLE",                                              "message": "Reject this record?",                           "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_VERIFIED_BY",                                               "message": "Verified",                                      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_VERIFY",                                                    "message": "Verify",                                        "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_VERIFY_TEXT",                                               "message": "You confirm that the data to be sent to SAP is correct. A Level 1 or Level 1A officer must still authorise it.", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_VERIFY_TITLE",                                              "message": "Verify this record?",                           "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_VIEW",                                                      "message": "View data",                                     "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_VIEW_TITLE",                                                "message": "Data to be sent to SAP",                        "module": "rainmaker-common", "locale": "en_IN" },
+
+    // ─── SAP Approvals - Messages ──────────────────────────────────────────────
+    { "code": "EBE_SAP_ACTION_FAILED",                                             "message": "The action could not be done.",                 "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_EMPTY",                                                     "message": "No records here.",                              "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_LOAD_FAILED",                                               "message": "The SAP records could not be loaded.",          "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_SAME_PERSON",                                               "message": "You verified this record, so another officer must authorise it.", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_WORKING",                                                   "message": "Please wait…",                                  "module": "rainmaker-common", "locale": "en_IN" },
+
+    // ─── SAP Approvals - Grouped list ────────────────────────────────────────
+    { "code": "EBE_SAP_COL_RECORDS",                                               "message": "Records",                                       "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_COL_LAST_CREATED",                                          "message": "Last created",                                  "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_COL_EMPLOYEE",                                              "message": "Employee code",                                 "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_RECORDS_OF_DE",                                             "message": "Records to be sent to SAP",                     "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_SHOW_RECORDS",                                              "message": "Show records",                                  "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_HIDE_RECORDS",                                              "message": "Hide records",                                  "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "EBE_SAP_DE_COUNT",                                                  "message": "DEs",                                           "module": "rainmaker-common", "locale": "en_IN" }
+
+  ]
+}

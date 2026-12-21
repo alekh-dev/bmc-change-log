@@ -1,0 +1,81 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "authToken": "e9b2a66a-cd6d-49ab-9708-773c4f52ba11"
+  },
+  "tenantId": "mh",
+  "messages": [
+
+    // ─── SAP Approvals - Page ──────────────────────────────────────────────────
+    { "code": "EBE_SAP_APPROVALS_CARD_LINK",                                       "message": "SAP मंजुरी",                                    "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_APPROVALS_SUBTITLE",                                        "message": "SAP ला पाठवण्यापूर्वी विभागीय चौकशीच्या नोंदी तपासा.", "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_APPROVALS_TITLE",                                           "message": "SAP मंजुरी",                                    "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── SAP Approvals - Tabs ──────────────────────────────────────────────────
+    { "code": "EBE_SAP_TAB_ALL",                                                   "message": "सर्व",                                          "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_TAB_REJECTED",                                              "message": "नाकारलेले",                                     "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_TAB_SENT",                                                  "message": "SAP ला पाठवले",                                 "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_TAB_WAITING",                                               "message": "प्रतीक्षेत",                                    "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── SAP Approvals - Table columns ─────────────────────────────────────────
+    { "code": "EBE_SAP_COL_ACTIONS",                                               "message": "कृती",                                          "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_COL_APPROVAL",                                              "message": "पडताळणी / अधिकृत केले",                         "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_COL_CREATED",                                               "message": "निर्मित",                                       "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_COL_DE",                                                    "message": "विभागीय चौकशी क्रमांक",                         "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_COL_EVENT",                                                 "message": "नोंद",                                          "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_COL_STATUS",                                                "message": "स्थिती",                                        "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── SAP Approvals - Record type ───────────────────────────────────────────
+    { "code": "EBE_SAP_EVENT_APPEAL_ORDER",                                        "message": "अपील आदेश",                                     "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_EVENT_CHARGESHEET",                                         "message": "आरोपपत्र",                                      "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_EVENT_DE_INITIATE",                                         "message": "विभागीय चौकशी सुरू",                            "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_EVENT_ORDER_7_8",                                           "message": "7.8 आदेश",                                      "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_EVENT_PUNISHMENT_ORDER",                                    "message": "शिक्षा आदेश",                                   "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_EVENT_REVIEW_ORDER",                                        "message": "पुनर्विलोकन आदेश",                              "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── SAP Approvals - Status ────────────────────────────────────────────────
+    { "code": "EBE_SAP_STATUS_AWAITING_AUTHORISATION",                             "message": "अधिकृततेच्या प्रतीक्षेत",                       "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_STATUS_AWAITING_VERIFICATION",                              "message": "पडताळणीच्या प्रतीक्षेत",                        "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_STATUS_DEAD",                                               "message": "अयशस्वी, प्रयत्न थांबवले",                      "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_STATUS_FAILED",                                             "message": "अयशस्वी, पुन्हा प्रयत्न केला जाईल",             "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_STATUS_PENDING",                                            "message": "अधिकृत केले, पाठवायचे आहे",                     "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_STATUS_REJECTED",                                           "message": "नाकारले",                                       "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_STATUS_SENT",                                               "message": "SAP ला पाठवले",                                 "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_STATUS_SKIPPED",                                            "message": "पाठवले नाही",                                   "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── SAP Approvals - Actions and dialogs ───────────────────────────────────
+    { "code": "EBE_SAP_AUTHORISE",                                                 "message": "अधिकृत करा",                                    "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_AUTHORISED_BY",                                             "message": "अधिकृत केले",                                   "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_AUTHORISE_TEXT",                                            "message": "आपण ही नोंद अधिकृत करता. ती SAP ला पाठवली जाईल.", "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_AUTHORISE_TITLE",                                           "message": "ही नोंद अधिकृत करायची आहे का?",                 "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_CONFIRM",                                                   "message": "पुष्टी करा",                                    "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_REASON",                                                    "message": "कारण",                                          "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_REASON_HINT",                                               "message": "ती का नाकारली जात आहे?",                        "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_REJECT",                                                    "message": "नाकारा",                                        "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_REJECTED_BY",                                               "message": "नाकारले",                                       "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_REJECT_TITLE",                                              "message": "ही नोंद नाकारायची आहे का?",                     "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_VERIFIED_BY",                                               "message": "पडताळणी केली",                                  "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_VERIFY",                                                    "message": "पडताळणी करा",                                   "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_VERIFY_TEXT",                                               "message": "SAP ला पाठवण्याची माहिती अचूक आहे याची आपण खात्री देता. स्तर १ किंवा स्तर १अ अधिकाऱ्याने अजून अधिकृत करणे आवश्यक आहे.", "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_VERIFY_TITLE",                                              "message": "ही नोंद पडताळायची आहे का?",                     "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_VIEW",                                                      "message": "माहिती पाहा",                                   "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_VIEW_TITLE",                                                "message": "SAP ला पाठवण्याची माहिती",                      "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── SAP Approvals - Messages ──────────────────────────────────────────────
+    { "code": "EBE_SAP_ACTION_FAILED",                                             "message": "ही कृती करता आली नाही.",                        "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_EMPTY",                                                     "message": "येथे कोणत्याही नोंदी नाहीत.",                   "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_LOAD_FAILED",                                               "message": "SAP नोंदी लोड करता आल्या नाहीत.",               "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_SAME_PERSON",                                               "message": "आपण ही नोंद पडताळली आहे, त्यामुळे दुसऱ्या अधिकाऱ्याने ती अधिकृत करणे आवश्यक आहे.", "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_WORKING",                                                   "message": "कृपया प्रतीक्षा करा…",                          "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── SAP Approvals - Grouped list ────────────────────────────────────────
+    { "code": "EBE_SAP_COL_RECORDS",                                               "message": "नोंदी",                                         "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_COL_LAST_CREATED",                                          "message": "शेवटची नोंद",                                   "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_COL_EMPLOYEE",                                              "message": "कर्मचारी कोड",                                  "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_RECORDS_OF_DE",                                             "message": "SAP ला पाठवायच्या नोंदी",                       "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_SHOW_RECORDS",                                              "message": "नोंदी दाखवा",                                   "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_HIDE_RECORDS",                                              "message": "नोंदी लपवा",                                    "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "EBE_SAP_DE_COUNT",                                                  "message": "विभागीय चौकशी",                                 "module": "rainmaker-common", "locale": "mr_IN" }
+
+  ]
+}

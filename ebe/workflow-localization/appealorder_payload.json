@@ -1,0 +1,51 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "authToken": "80941a7a-2540-498e-a1b1-7ac81b7e5e22"
+  },
+  "tenantId": "mh",
+  "messages": [
+
+    // ─── APPEALORDER (EN) ───────────────────────────────────────────────────
+    { "code": "APPEALORDER_DEPARTMENT",                      "message": "Department",                    "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_AUTHORITY_ORDER_DATE",     "message": "Review Authority Order Date",   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_AUTHORITY_ORDER_NUMBER",   "message": "Review Authority Order Number", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_HEARING_DESCRIPTION",      "message": "Review Hearing Description",    "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_HEARING_REMARK",           "message": "Review Hearing Remark",         "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_ORDER_DESCRIPTION",        "message": "Review Order Description",      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_ORDER_DISPATCH_DATE",      "message": "Review Order Dispatch Date",    "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "APPEALORDER_REVIEW_ORDER_DISPATCH_NUMBER",    "message": "Review Order Dispatch Number",  "module": "rainmaker-common", "locale": "en_IN" },
+
+    // ─── APPEALORDER (MR) ───────────────────────────────────────────────────
+    { "code": "APPEALORDER_DEPARTMENT",                      "message": "विभाग",                                        "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "APPEALORDER_REVIEW_AUTHORITY_ORDER_DATE",     "message": "समीक्षा प्राधिकरण आदेश दिनांक",               "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "APPEALORDER_REVIEW_AUTHORITY_ORDER_NUMBER",   "message": "समीक्षा प्राधिकरण आदेश क्रमांक",              "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "APPEALORDER_REVIEW_HEARING_DESCRIPTION",      "message": "पुनरावलोकन सुनावणीचे वर्णन",                  "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "APPEALORDER_REVIEW_HEARING_REMARK",           "message": "पुनरावलोकन सुनावणी टिप्पणी",                  "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "APPEALORDER_REVIEW_ORDER_DESCRIPTION",        "message": "पुनरावलोकन आदेशाचे वर्णन",                    "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "APPEALORDER_REVIEW_ORDER_DISPATCH_DATE",      "message": "पुनरावलोकन आदेश प्रेषण तारीख",                "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "APPEALORDER_REVIEW_ORDER_DISPATCH_NUMBER",    "message": "पुनरावलोकन आदेश प्रेषण क्रमांक",              "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── CASEAPPEALORDER (EN) ───────────────────────────────────────────────
+    { "code": "CASEAPPEALORDER_APPEAL_AUTHORITY_ORDER_DATE",   "message": "Order date",          "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_AUTHORITY_ORDER_NUMBER", "message": "Order no.",            "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_HEARING_DESCRIPTION",    "message": "Hearing description", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_HEARING_REMARK",         "message": "Hearing remark",      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_ORDER_DESCRIPTION",      "message": "Order description",   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_ORDER_DISPATCH",         "message": "Order dispatch",      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_ORDER_DISPATCH_DATE",    "message": "Order dispatch date", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_DATA",                          "message": "Case Appeal Order",   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CASEAPPEALORDER_DEPARTMENT",                    "message": "Department",          "module": "rainmaker-common", "locale": "en_IN" },
+
+    // ─── CASEAPPEALORDER (MR) ───────────────────────────────────────────────
+    { "code": "CASEAPPEALORDER_APPEAL_AUTHORITY_ORDER_DATE",   "message": "आदेशाची तारीख",            "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_AUTHORITY_ORDER_NUMBER", "message": "आदेश क्रमांक",              "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_HEARING_DESCRIPTION",    "message": "सुनावणीचे वर्णन",           "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_HEARING_REMARK",         "message": "सुनावणी टिप्पणी",           "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_ORDER_DESCRIPTION",      "message": "आदेशाचे वर्णन",             "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_ORDER_DISPATCH",         "message": "आदेश पाठवणे",               "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "CASEAPPEALORDER_APPEAL_ORDER_DISPATCH_DATE",    "message": "आदेश पाठवण्याची तारीख",     "module": "rainmaker-common", "locale": "mr_IN" },
+    { "code": "CASEAPPEALORDER_DEPARTMENT",                    "message": "विभाग",                     "module": "rainmaker-common", "locale": "mr_IN" }
+
+  ]
+}

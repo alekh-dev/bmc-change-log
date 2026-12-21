@@ -1,0 +1,1 @@
+TS-029 was checked in the downloaded Excel report: ../../eBinder_DE_Report_All_2026-10-28.xlsx (Marathi joined letters present, nothing broken). No screenshot.

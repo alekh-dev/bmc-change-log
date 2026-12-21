@@ -1,0 +1,1372 @@
+{
+  "messages": [
+    {
+      "code": "APPEAL_ORDER_DISPATCH_NUMBER",
+      "message": "अपील आदेश रवानगी क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "CASE_CHARGESHEET_FFDE",
+      "message": "प्रकरण चार्जशीट",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "CASE_CHARGESHEET_SDE",
+      "message": "प्रकरण चार्जशीट",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DE_APPEAL_STAGE",
+      "message": "अपील टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DE_COMPLETED",
+      "message": "विभागीय चौकशी पूर्ण",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DE_FINAL_STAGE",
+      "message": "अंतिम टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DE_HEARING_STAGE",
+      "message": "सुनावणी टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DE_INITIAL_STAGE",
+      "message": "प्रारंभिक टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DE_PUNISHMENT_STAGE",
+      "message": "शिक्षा टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DE_REPORT_STAGE",
+      "message": "अहवाल टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DE_REVIEW_STAGE",
+      "message": "पुनरावलोकन टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DISPATCH_DETAILS",
+      "message": "रवानगी तपशील",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_78_REPORT_DISPATCH_DATE",
+      "message": "7.8 अहवाल रवानगी दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_78_REPORT_DISPATCH_NO",
+      "message": "7.8 अहवाल रवानगी क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ADD_IO_EO",
+      "message": "IO/EO जोडा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_APPOINTMENT_DATE",
+      "message": "नियुक्ती दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_APPOINTMENT_NUMBER",
+      "message": "नियुक्ती क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_APPOINTMENT_ORDER",
+      "message": "नियुक्ती आदेश",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ASSIGNMENT_END_DATE",
+      "message": "नियुक्ती समाप्ती तारीख",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ASSIGNMENT_START_DATE",
+      "message": "नियुक्ती प्रारंभ तारीख",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ASSIGN_DATE",
+      "message": "नियुक्ती दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_AUTHORIZED_BY",
+      "message": "अधिकृत करणारे",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_BREACHOFANYOTHERRULES",
+      "message": "इतर कोणत्याही नियमांचे उल्लंघन",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_BREACHOFMUNICIPALCONDUCTRULEMC",
+      "message": "महानगरपालिका वर्तणूक नियम उल्लंघन (MC)",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_BREACHOFPENSIONRULE",
+      "message": "निवृत्तीवेतन नियम उल्लंघन",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_DESIGNATION_OF_APPEAL_AUTHORITY",
+      "message": "अपील प्राधिकाऱ्याचे पदनाम",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_DE_ENQUIRY_NUMBER",
+      "message": "विभागीय चौकशी क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_DE_SUBJECT_FOR_TYPE_HINT",
+      "message": "हा विषय {{orderType}} चौकशीसाठी जतन केला जाईल. दुसऱ्या प्रकारच्या चौकशीचा विषय वेगळा असल्यास ती तयार करण्यापूर्वी तो बदला.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_DE_TYPE_REQUIRED",
+      "message": "कृपया SDE किंवा FFDE निवडा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_DE_TYPE_SDE_FFDE",
+      "message": "चौकशी प्रकार (SDE / FFDE)",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_Designation_of_Sanctioning_Authority",
+      "message": "मंजुरी देणाऱ्या प्राधिकाऱ्याचे पदनाम",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EDITABLE",
+      "message": "संपादनयोग्य",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EDIT_EMPLOYEE",
+      "message": "कर्मचारी संपादित करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EENQUIRY_NUMBER_TYPE",
+      "message": "चौकशी क्रमांक प्रकार",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMPLOYEE_CODE_PLACEHOLDER",
+      "message": "कर्मचारी कोड",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_ADDED_FAILED",
+      "message": "कर्मचारी जोडणे अयशस्वी झाले",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_ADDED_SUCCESS",
+      "message": "कर्मचारी यशस्वीरित्या जोडला गेला",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_ALREADY_CHARGED",
+      "message": "हा कर्मचारी आरोपी कर्मचारी म्हणून आधीच जोडलेला आहे. तोच कर्मचारी आरोपी कर्मचारी आणि IO/EO दोन्ही म्हणून जोडता येत नाही.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_ALREADY_IO_EO",
+      "message": "हा कर्मचारी IO/EO म्हणून आधीच जोडलेला आहे. कृपया वेगळा कर्मचारी कोड निवडा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_CODE_INVALID",
+      "message": "कर्मचारी कोड अवैध आहे",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_CODE_LENGTH",
+      "message": "कर्मचारी कोड 7 अक्षरांचा असावा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_CODE_NOT_FOUND",
+      "message": "शोधलेला कर्मचारी कोड अस्तित्वात नाही!!",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ADD_NOTE",
+      "message": "कर्मचाऱ्याचा SAP क्रमांक प्रविष्ट करा. फक्त SAP मध्ये असलेले कर्मचारीच जोडता येतात. ते आधीच नोंदणीकृत असल्यास त्यांना चौकशी खात्यात हलवता येईल; अन्यथा ते आधी या क्रमांकाने स्वतः नोंदणी करतील.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ADD_SAP_RECORD",
+      "message": "SAP नोंद जोडा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_AFTER_REGISTER",
+      "message": "नोंदणी झाल्यावर, त्यांचा विभाग, पदनाम, भूमिका आणि परिमंडळ ठरवण्यासाठी त्याच क्रमांकाने पुन्हा कर्मचारी जोडा वापरा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ALL_ROLES",
+      "message": "सर्व भूमिका",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ALREADY_IN_DEPT",
+      "message": "आधीच चौकशी खात्यात आहे. तपशील अद्ययावत करण्यासाठी पुढे जा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_CHANGE_CODE",
+      "message": "क्रमांक बदला",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_CLOSE",
+      "message": "बंद करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_CONTINUE",
+      "message": "पुढे जा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_COPY_LINK",
+      "message": "लिंक कॉपी करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_CURRENT_DEPT",
+      "message": "सध्याचा विभाग",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ENGLISH_NAME",
+      "message": "नाव (इंग्रजीत)",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ENQ_NOTE",
+      "message": "येथे फक्त विभाग, पदनाम आणि ई-बाइंडर भूमिका बदलता येतात. इतर मॉड्यूलच्या भूमिका तशाच राहतील.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ENQ_SUBTITLE",
+      "message": "चौकशी खात्यातील कर्मचारी. त्यांचा विभाग, पदनाम आणि ई-बाइंडर भूमिका अद्ययावत करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ERR_ENGLISH_NAME",
+      "message": "नाव फक्त इंग्रजी अक्षरांत लिहा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ERR_ROLE",
+      "message": "किमान एक भूमिका निवडा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_FIND",
+      "message": "शोधा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_LEAVING_DEPT",
+      "message": "जतन केल्यानंतर हा कर्मचारी चौकशी खात्यात नसल्यामुळे येथे दिसणार नाही.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_LINK_COPIED",
+      "message": "लिंक कॉपी केली",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_LOADING",
+      "message": "लोड होत आहे...",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_LOOKUP_FAILED",
+      "message": "हा कर्मचारी क्रमांक शोधता आला नाही. कृपया पुन्हा प्रयत्न करा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_NOT_IN_SAP",
+      "message": "या क्रमांकाची SAP नोंद आढळली नाही. खाली SAP नोंद जोडा; त्यानंतर कर्मचारी या क्रमांकाने नोंदणी करू शकेल.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_NOT_REGISTERED",
+      "message": "SAP मध्ये आढळले पण अद्याप नोंदणी झालेली नाही. कर्मचाऱ्याला या लिंकवरून SAP क्रमांकाने नोंदणी करण्यास सांगा:",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_NO_ROLE",
+      "message": "ई-बाइंडर भूमिका नाही",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_NO_WARDS",
+      "message": "या परिमंडळासाठी प्रभाग नाहीत",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ONLY_SAP",
+      "message": "हा कर्मचारी क्रमांक SAP मध्ये नाही. फक्त SAP मध्ये असलेले कर्मचारीच जोडता येतात. कृपया आधी कर्मचाऱ्याची SAP मध्ये नोंद करून घ्या.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_OR_SEND_LINK",
+      "message": "किंवा कर्मचाऱ्याला स्वतः नोंदणी करण्यासाठी ही लिंक पाठवा:",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_OWN_ROLES",
+      "message": "तुम्ही स्वतःच्या भूमिका बदलू शकत नाही.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTER",
+      "message": "नोंदणी करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTERED_DONE",
+      "message": "नोंदणी झाली. कर्मचारी {{code}} या क्रमांकाने लॉगिन करतील: लॉगिन पानावर पासवर्ड विसरलात निवडून {{mobile}} वर आलेल्या OTP ने पासवर्ड सेट करतील.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTERED_MOVE",
+      "message": "नोंदणीकृत आहे. त्यांना चौकशी खात्यात हलवण्यासाठी आणि पदनाम, भूमिका व परिमंडळ ठरवण्यासाठी पुढे जा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTERING",
+      "message": "नोंदणी होत आहे...",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTER_FAILED",
+      "message": "कर्मचाऱ्याची नोंदणी होऊ शकली नाही. कृपया पुन्हा प्रयत्न करा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTER_HERE",
+      "message": "SAP मध्ये आढळले पण अद्याप नोंदणी झालेली नाही. येथे नोंदणी करा: खालील तपशीलांसह चौकशी खात्यात लॉगिन तयार होईल.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ROLES",
+      "message": "ई-बाइंडर भूमिका",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_SAP_ADDED",
+      "message": "SAP नोंद जोडली. कर्मचाऱ्याला या लिंकवरून SAP क्रमांकाने नोंदणी करण्यास सांगा:",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_SEARCHING",
+      "message": "शोधत आहे...",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_SELECT_ZONE_FIRST",
+      "message": "आधी परिमंडळ निवडा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_SHOWING",
+      "message": "{{total}} पैकी {{from}}–{{to}} कर्मचारी दाखवत आहे",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ZONE_SAVE_FAILED",
+      "message": "विभाग, पदनाम आणि भूमिका जतन झाल्या, परंतु परिमंडळ / प्रभाग जतन होऊ शकले नाही. कृपया पुन्हा प्रयत्न करा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ENQUIRY_OFFICER",
+      "message": "चौकशी अधिकारी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ENQUIRY_OFFICER_NAME",
+      "message": "चौकशी अधिकाऱ्याचे नाव",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ENQUIRY_ORDER_TYPE",
+      "message": "चौकशी आदेश प्रकार",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ENQUIRY_Officer_Designation",
+      "message": "चौकशी अधिकाऱ्याचे पदनाम",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ERROR_DESCRIPTION",
+      "message": "हे पृष्ठ लोड करताना काहीतरी चूक झाली. कृपया पुन्हा प्रयत्न करा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ERROR_TITLE",
+      "message": "काहीतरी चूक झाली",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ERROR_VIEWING_CASE_DETAILS",
+      "message": "प्रकरणाचा तपशील पाहताना त्रुटी: {{message}}",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EXTENSION_PERIOD_RANGE_ERROR",
+      "message": "0 ते 99 दरम्यान असावे",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EXT_ASKED_DATE",
+      "message": "मुदतवाढ मागितल्याचा दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EXT_GRANT_DATE",
+      "message": "मुदतवाढ मंजुरी दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EXT_GRANT_STATUS",
+      "message": "मुदतवाढ मंजुरी स्थिती",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_EXT_PERIOD",
+      "message": "मुदतवाढ कालावधी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_FETCHING_CODE",
+      "message": "कोड मिळवत आहे...",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_FETCHING_EMP_DETAILS",
+      "message": "कर्मचारी तपशील मिळवत आहे...",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_HEARING_DATE",
+      "message": "सुनावणी दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_HEARING_REMARK",
+      "message": "सुनावणी शेरा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_INVALID_DATE_FORMAT",
+      "message": "तारखेचे स्वरूप चुकीचे आहे",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_IO_EO_DETAILS",
+      "message": "IO/EO तपशील",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_LEQ_CONCLUDED",
+      "message": "पूर्ण झालेले",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_LEQ_NO_LIVE_CASES",
+      "message": "अद्याप कोणतीही सक्रिय प्रकरणे आयात केलेली नाहीत. ती जोडण्यासाठी \"Upload Live Cases\" वापरा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_LEQ_NO_MATCHING_CASES",
+      "message": "तुमच्या शोधाशी जुळणारी प्रकरणे नाहीत.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_LEQ_PENDING",
+      "message": "प्रलंबित",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_LEQ_SEARCHING",
+      "message": "लोड होत आहे…",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_LEQ_SEARCH_ERROR",
+      "message": "सेवा त्रुटी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_LEQ_TRY",
+      "message": "प्रयत्न करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_LOADING",
+      "message": "लोड होत आहे...",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_MAX_CHARACTERS_ALLOWED",
+      "message": "कमाल {{maxLength}} अक्षरे परवानगी आहेत",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_MOBILE_NUMBER",
+      "message": "मोबाईल क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_MORE",
+      "message": "आणखी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_NAME_OF_APPEAL_AUTHORITY",
+      "message": "अपील प्राधिकाऱ्याचे नाव",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_NO",
+      "message": "नाही",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_NO_78_ORDER_RECORDED",
+      "message": "7.8 आदेशाची नोंद नाही",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ORDER_TYPE_HINT",
+      "message": "पुढे जाण्यासाठी कृपया आदेशाचा प्रकार निवडा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_PO_REPORT_DELAY_DAYS",
+      "message": "अंतिम सुनावणी दिनांकापासून PO अहवाल दिनांकापर्यंतचा विलंब (दिवस)",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_PRESENTING_OFFICER",
+      "message": "सादरकर्ता अधिकारी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_PRIMARY_ENQUIRY_QUESTION",
+      "message": "तुम्हाला प्राथमिक चौकशी करायची आहे का?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_PUNISHABLEUNDERMMCACT",
+      "message": "महानगरपालिका अधिनियमांतर्गत शिक्षापात्र",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_PUNISHMENT_DETAILS",
+      "message": "शिक्षेचा तपशील",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_PUNISHMENT_ORDER_DATE",
+      "message": "शिक्षा आदेश दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_READONLY",
+      "message": "केवळ-वाचनयोग्य",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REASON",
+      "message": "कारण",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REMOVE_ACKNOWLEDGE_CONFIRM",
+      "message": "ही स्वीकृती नोंद काढून टाकायची आहे का?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REMOVE_DISPATCH_CONFIRM",
+      "message": "ही रवानगी नोंद काढून टाकायची आहे का?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REMOVE_EXTENSION_CONFIRM",
+      "message": "ही मुदतवाढ नोंद काढून टाकायची आहे का?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REMOVE_REPLY_CONFIRM",
+      "message": "ही उत्तर नोंद काढून टाकायची आहे का?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REMOVE_REVIEW_CONFIRM",
+      "message": "ही पुनरावलोकन नोंद काढून टाकायची आहे का?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_RETRY_BUTTON",
+      "message": "पुन्हा प्रयत्न करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVERSE_CLOSURE",
+      "message": "समाप्ती रद्द करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVERSE_CLOSURE_CONFIRM",
+      "message": "ही समाप्ती रद्द करून प्रकरण पुन्हा उघडायचे का?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVERSE_CLOSURE_FAILED",
+      "message": "समाप्ती रद्द करता आली नाही.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVERSE_CLOSURE_SUCCESS",
+      "message": "समाप्ती रद्द झाली. प्रकरण पुन्हा उघडले.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVIEW_APPOINTMENT_SANCTION_DATE",
+      "message": "पुनरावलोकन नियुक्ती मंजुरी दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVIEW_APPROVAL",
+      "message": "पुनरावलोकन मंजुरी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVIEW_DATE",
+      "message": "पुनरावलोकन दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVIEW_DISPATCH_APPROVAL",
+      "message": "पुनरावलोकन रवानगी मंजुरी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVIEW_NUMBER",
+      "message": "पुनरावलोकन क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVIEW_SANCTION",
+      "message": "पुनरावलोकन मंजुरी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_REVIEW_SANCTION_DATE",
+      "message": "पुनरावलोकन मंजुरी दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_CHIEF_ENQUIRY_OFFICER",
+      "message": "मुख्य चौकशी अधिकारी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_EBE_ADDCHARGESHEET_USER",
+      "message": "आरोपपत्र वापरकर्ता",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_EBE_DEPT_USER",
+      "message": "चौकशी विभाग वापरकर्ता",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_EBE_DE_USER",
+      "message": "विभागीय चौकशी वापरकर्ता",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_EBE_PE_USER",
+      "message": "प्राथमिक चौकशी वापरकर्ता",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_EBE_REP_VIEW",
+      "message": "ईबीई अहवाल दर्शक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_ENQUIRY_OFFICER",
+      "message": "चौकशी अधिकारी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_EO_OFFICER",
+      "message": "चौकशी अधिकारी (EO)",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_LEVEL_1A_OFFICER",
+      "message": "स्तर 1A अधिकारी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_LEVEL_1_OFFICER",
+      "message": "स्तर 1 अधिकारी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_LEVEL_2_OFFICER",
+      "message": "स्तर 2 अधिकारी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_ROLE_LEVEL_3_OFFICER",
+      "message": "स्तर 3 अधिकारी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_ACTION_FAILED",
+      "message": "ही कृती करता आली नाही.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_APPROVALS_CARD_LINK",
+      "message": "SAP मंजुरी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_APPROVALS_SUBTITLE",
+      "message": "SAP ला पाठवण्यापूर्वी विभागीय चौकशीच्या नोंदी तपासा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_APPROVALS_TITLE",
+      "message": "SAP मंजुरी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_AUTHORISE",
+      "message": "अधिकृत करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_AUTHORISED_BY",
+      "message": "अधिकृत केले",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_AUTHORISE_TEXT",
+      "message": "आपण ही नोंद अधिकृत करता. ती SAP ला पाठवली जाईल.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_AUTHORISE_TITLE",
+      "message": "ही नोंद अधिकृत करायची आहे का?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_ACTIONS",
+      "message": "कृती",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_APPROVAL",
+      "message": "पडताळणी / अधिकृत केले",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_CREATED",
+      "message": "निर्मित",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_DE",
+      "message": "विभागीय चौकशी क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_EVENT",
+      "message": "नोंद",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_STATUS",
+      "message": "स्थिती",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_CONFIRM",
+      "message": "पुष्टी करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_EMPTY",
+      "message": "येथे कोणत्याही नोंदी नाहीत.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_LOAD_FAILED",
+      "message": "SAP नोंदी लोड करता आल्या नाहीत.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_REASON",
+      "message": "कारण",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_REASON_HINT",
+      "message": "ती का नाकारली जात आहे?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_REJECT",
+      "message": "नाकारा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_REJECTED_BY",
+      "message": "नाकारले",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_REJECT_TITLE",
+      "message": "ही नोंद नाकारायची आहे का?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_SAME_PERSON",
+      "message": "आपण ही नोंद पडताळली आहे, त्यामुळे दुसऱ्या अधिकाऱ्याने ती अधिकृत करणे आवश्यक आहे.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_TAB_ALL",
+      "message": "सर्व",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_TAB_REJECTED",
+      "message": "नाकारलेले",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_TAB_SENT",
+      "message": "SAP ला पाठवले",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_TAB_WAITING",
+      "message": "प्रतीक्षेत",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_VERIFIED_BY",
+      "message": "पडताळणी केली",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_VERIFY",
+      "message": "पडताळणी करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_VERIFY_TEXT",
+      "message": "SAP ला पाठवण्याची माहिती अचूक आहे याची आपण खात्री देता. स्तर १ किंवा स्तर १अ अधिकाऱ्याने अजून अधिकृत करणे आवश्यक आहे.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_VERIFY_TITLE",
+      "message": "ही नोंद पडताळायची आहे का?",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_VIEW",
+      "message": "माहिती पाहा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_VIEW_TITLE",
+      "message": "SAP ला पाठवण्याची माहिती",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAP_WORKING",
+      "message": "कृपया प्रतीक्षा करा…",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAVE",
+      "message": "जतन करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SAVING",
+      "message": "जतन होत आहे...",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SEARCH",
+      "message": "शोधा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SUBMISSION_TYPE",
+      "message": "सादरीकरण प्रकार",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_SUB_DEPARTMENT",
+      "message": "उप-विभाग",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_WF_ACTION_NOT_ALLOWED",
+      "message": "निवडलेल्या कर्मचाऱ्यासाठी ही कृती पूर्ण करता आली नाही. प्रकरण आधीच प्रक्रिया केलेले असू शकते किंवा या टप्प्यासाठी योग्य स्थितीत नाही. कृपया पृष्ठ रिफ्रेश करून पुन्हा प्रयत्न करा.",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_WRITTEN_STATEMENT_DATE",
+      "message": "लेखी निवेदन दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_YES",
+      "message": "होय",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EMPLOYEE_EXTENSION_FFDE",
+      "message": "कर्मचारी मुदतवाढ (FFDE)",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EMPLOYEE_EXTENSION_SDE",
+      "message": "कर्मचारी मुदतवाढ (SDE)",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "FINAL_APPROVAL_DATE",
+      "message": "अंतिम मंजुरी दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "FINAL_APPROVAL_NUMBER",
+      "message": "अंतिम मंजुरी क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "FIRST_APPROVAL_FFDE",
+      "message": "प्रथम मंजुरी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PE_APPROVAL_STAGE",
+      "message": "मंजुरी टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PE_ASSESSMENT_STAGE",
+      "message": "मूल्यांकन टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PE_COLLECTION_STAGE",
+      "message": "संकलन टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PE_COMPLETED",
+      "message": "प्राथमिक चौकशी पूर्ण",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PE_ENQUIRY_NUMBER",
+      "message": "प्राथमिक चौकशी क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PE_INITIAL_STAGE",
+      "message": "प्रारंभिक टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PE_REPORT_STAGE",
+      "message": "अहवाल टप्पा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PE_REPORT_SUBMISSION_DATE",
+      "message": "प्राथमिक चौकशी अहवाल सादरीकरण दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PE_REPORT_SUBMISSION_NUMBER",
+      "message": "प्राथमिक चौकशी अहवाल सादरीकरण क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PUNISHMENT_DESCRIPTION",
+      "message": "शिक्षेचे वर्णन",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PUNISHMENT_ORDER_SERVING_DATE",
+      "message": "शिक्षा आदेश बजावणी दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REPORT_78_DISPATCH",
+      "message": "7.8 अहवाल रवानगी तपशील",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REPORT_78_DISPATCH_DATE",
+      "message": "रवानगी दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REPORT_78_DISPATCH_NUMBER",
+      "message": "रवानगी क्रमांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REPORT_78_DISPATCH_SAVED",
+      "message": "7.8 अहवाल रवानगी तपशील जतन झाला",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REPORT_VERIFICATION_FFDE",
+      "message": "अहवाल पडताळणी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REVIEW_APPOINTMENT_DATE",
+      "message": "पुनरावलोकन नियुक्ती दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REVIEW_AUTHORITY_DESIGNATION",
+      "message": "पुनरावलोकन प्राधिकाऱ्याचे पदनाम",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REVIEW_AUTHORITY_NAME",
+      "message": "पुनरावलोकन प्राधिकाऱ्याचे नाव",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REVIEW_DISPATCH_APPROVAL",
+      "message": "पुनरावलोकन रवानगी मंजुरी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REVIEW_DISPATCH_DATE",
+      "message": "पुनरावलोकन रवानगी तारीख",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REVIEW_HEARING",
+      "message": "पुनरावलोकन सुनावणी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REVIEW_HEARING_DATE",
+      "message": "पुनरावलोकन सुनावणी दिनांक",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REVIEW_HEARING_DESCRIPTION",
+      "message": "पुनरावलोकन सुनावणीचे वर्णन",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REVIEW_HEARING_REMARK",
+      "message": "पुनरावलोकन सुनावणी शेरा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "WF_DE_SERVICE_ACTION_REMARKS_DEPT",
+      "message": "चौकशी विभागाकडून शेरा (SDE)",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "WF_HEARING_ALL_SUCCESS",
+      "message": "{{count}} कर्मचाऱ्यांसाठी सुनावणी जतन झाली",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "WF_HEARING_PARTIAL_FAILURE",
+      "message": "{{total}} पैकी {{successCount}} कर्मचाऱ्यांसाठी सुनावणी जतन झाली - {{failedCodes}} साठी अयशस्वी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "WF_PE_SERVICE_ACTION_EVIDENCE_COLLECTION_SDE_EXTENSION",
+      "message": "पुरावा संकलन मुदतवाढ",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "WF_SERVICE_STATUS_REVIEW",
+      "message": "7.8 आदेश",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    }
+  ]
+}

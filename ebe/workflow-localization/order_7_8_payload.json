@@ -1,0 +1,77 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "authToken": "80941a7a-2540-498e-a1b1-7ac81b7e5e22"
+  },
+  "tenantId": "mh",
+  "messages": [
+
+    // ─── 7.8 Order Details ──────────────────────────────────────────────────
+    { "code": "7.8 Order Details",                                               "message": "7.8 Order Details",                      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "7.8 Order Details",                                               "message": "७.८ आदेश तपशील",                         "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── CHARGESHEETORDERDETAILS ─────────────────────────────────────────────
+    { "code": "CHARGESHEETORDERDETAILS_DATE_OF_DISPATCH_NUMBER_OF_7.8_ORDER",    "message": "Date of Dispatch Number Of 7.8 Order",   "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CHARGESHEETORDERDETAILS_DATE_OF_DISPATCH_NUMBER_OF_7.8_ORDER",    "message": "7.8 आदेशाचा पाठवणी दिनांक",              "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "CHARGESHEETORDERDETAILS_DISPATCH NUMBER OF 7.8 ORDER",            "message": "Dispatch Number of 7.8 Order",           "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CHARGESHEETORDERDETAILS_DISPATCH NUMBER OF 7.8 ORDER",            "message": "7.8 आदेशाची प्रेषण क्रमांक",             "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "CHARGESHEETORDERDETAILS_DISPATCH_NUMBER_OF_7.8_ORDER",            "message": "Dispatch Number Of 7.8 Order",           "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CHARGESHEETORDERDETAILS_DISPATCH_NUMBER_OF_7.8_ORDER",            "message": "7.8 आदेशाचा पाठवणी क्रमांक",            "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "CHARGESHEETORDERDETAILS_ORDER_DATE_OF_7.8_ORDER",                 "message": "Order date of 7.8 Order",               "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CHARGESHEETORDERDETAILS_ORDER_DATE_OF_7.8_ORDER",                 "message": "7.8 आदेशाची तारीख",                      "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "CHARGESHEETORDERDETAILS_ORDER_NUMBER_OF_7.8_ORDER",               "message": "Order Number Of 7.8 Order",             "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "CHARGESHEETORDERDETAILS_ORDER_NUMBER_OF_7.8_ORDER",               "message": "7.8 आदेशाचा क्रमांक",                   "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── Date_Of_Dispatch_Number / DATE_OF_DISPATCH_NUMBER_OF_7.8_ORDER ─────
+    { "code": "Date_Of_Dispatch_Number_7.8_Order",                               "message": "Date Of Dispatch Number 7.8 Order",     "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "Date_Of_Dispatch_Number_7.8_Order",                               "message": "7.8 आदेशाची प्रेषण तारीख",              "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "Date_of_Dispatch_Number_of_7.8_Order",                            "message": "Date of dispatch number of 7.8 Order", "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "Date_of_Dispatch_Number_of_7.8_Order",                            "message": "७.८ आदेशाचा पाठविण्याची तारीख",        "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "DATE_OF_DISPATCH_NUMBER_OF_7.8_ORDER",                            "message": "Date of Dispatch of 7.8 Order",         "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "DATE_OF_DISPATCH_NUMBER_OF_7.8_ORDER",                            "message": "७/८ रोजी ऑर्डर पाठवण्याची तारीख",      "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── Dispatch Number ─────────────────────────────────────────────────────
+    { "code": "Dispatch Number of 7.8 Order",                                    "message": "Dispatch Number of 7.8 Order",          "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "Dispatch Number of 7.8 Order",                                    "message": "७.८ आदेशाचा पाठविण्याचा क्रमांक",      "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "Dispatch_Number_of_7.8_Order",                                    "message": "Dispatch Number of 7.8 Order",          "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "Dispatch_Number_of_7.8_Order",                                    "message": "7.8 आदेशाची प्रेषण संख्या",             "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "DISPATCH_NUMBER_OF_7.8_ORDER",                                    "message": "Dispatch Number of 7.8 Order",          "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "DISPATCH_NUMBER_OF_7.8_ORDER",                                    "message": "७/८ ऑर्डरचा डिस्पॅच क्रमांक",          "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── Order Date ──────────────────────────────────────────────────────────
+    { "code": "Order_Date_of_7.8_Order",                                         "message": "Order date of 7.8 Order",               "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "Order_Date_of_7.8_Order",                                         "message": "७.८ आदेशाची तारीख",                     "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "Order_Date_Of_7.8_Order",                                         "message": "Order Date Of 7.8 Order",               "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "Order_Date_Of_7.8_Order",                                         "message": "7.8 आदेश तारीख",                        "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "ORDER_DATE_OF_7.8_ORDER",                                         "message": "Order Date of 7.8 Order",               "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "ORDER_DATE_OF_7.8_ORDER",                                         "message": "ऑर्डरची तारीख ७/८",                     "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── Order Number ────────────────────────────────────────────────────────
+    { "code": "Order_Number_7.8_Order",                                          "message": "Order Number 7.8 Order",                "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "Order_Number_7.8_Order",                                          "message": "7.8 आदेश क्रमांक",                      "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "Order_Number_of_7.8_Order",                                       "message": "Order number of 7.8 Order",             "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "Order_Number_of_7.8_Order",                                       "message": "७.८ आदेशाचा क्रमांक",                   "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "ORDER_NUMBER_OF_7.8_ORDER",                                       "message": "Order Number of 7.8 Order",             "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "ORDER_NUMBER_OF_7.8_ORDER",                                       "message": "ऑर्डर क्रमांक ७/८ ऑर्डर",              "module": "rainmaker-common", "locale": "mr_IN" },
+
+    // ─── Punishment / WF Action ──────────────────────────────────────────────
+    { "code": "Punishment Recorded in 7.8 Order",                                "message": "Punishment Recorded in 7.8 Order",      "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "Punishment Recorded in 7.8 Order",                                "message": "7.8 आदेशात नोंदवलेली शिक्षा",          "module": "rainmaker-common", "locale": "mr_IN" },
+
+    { "code": "WF_DE_SERVICE_ACTION_BACK_TO_7.8_ORDER",                          "message": "Send Back to 7.8 Order",                "module": "rainmaker-common", "locale": "en_IN" },
+    { "code": "WF_DE_SERVICE_ACTION_BACK_TO_7.8_ORDER",                          "message": "7.8 आदेशात परत पाठवा",                  "module": "rainmaker-common", "locale": "mr_IN" }
+
+  ]
+}

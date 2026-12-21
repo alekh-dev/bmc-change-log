@@ -1,0 +1,3168 @@
+{
+  "tenantId": "mh",
+  "moduleName": "common-masters",
+  "Designation": [
+    {
+      "code": "DESIG_01",
+      "name": "Superintending Engineer ( B&R)",
+      "description": "Superintending Engineer ( B&R)",
+      "active": true
+    },
+    {
+      "code": "DESIG_02",
+      "name": "Corporation Engineer (B&R)",
+      "description": "Corporation Engineer (B&R)",
+      "active": true
+    },
+    {
+      "code": "DESIG_03",
+      "name": "Asst. Engineer ( B&R)",
+      "description": "Asst. Engineer ( B&R)",
+      "active": true
+    },
+    {
+      "code": "DESIG_04",
+      "name": "Junior Engineer ( B&R)",
+      "description": "Junior Engineer ( B&R)",
+      "active": true
+    },
+    {
+      "code": "DESIG_05",
+      "name": "Land Scape Officer",
+      "description": "Land Scape Officer",
+      "active": true
+    },
+    {
+      "code": "DESIG_06",
+      "name": "Superintending Engineer ( O&M)",
+      "description": "Superintending Engineer ( O&M)",
+      "active": true
+    },
+    {
+      "code": "DESIG_07",
+      "name": "Corporation Engineer (O&M)",
+      "description": "Corporation Engineer (O&M)",
+      "active": true
+    },
+    {
+      "code": "DESIG_08",
+      "name": "Asst. Engineer ( O&M)",
+      "description": "Asst. Engineer ( O&M)",
+      "active": true
+    },
+    {
+      "code": "DESIG_09",
+      "name": "Junior Engineer ( O&M)",
+      "description": "Junior Engineer ( O&M)",
+      "active": true
+    },
+    {
+      "code": "DESIG_10",
+      "name": "Superintending Engineer ( Light)",
+      "description": "Superintending Engineer ( Light)",
+      "active": true
+    },
+    {
+      "code": "DESIG_11",
+      "name": "Corporation Engineer (Light)",
+      "description": "Corporation Engineer (Light)",
+      "active": true
+    },
+    {
+      "code": "DESIG_12",
+      "name": "Junior Engineer ( Light)",
+      "description": "Junior Engineer ( Light)",
+      "active": true
+    },
+    {
+      "code": "DESIG_13",
+      "name": "Health Officer",
+      "description": "Health Officer",
+      "active": true
+    },
+    {
+      "code": "DESIG_14",
+      "name": "Medical Officer",
+      "description": "Medical Officer",
+      "active": true
+    },
+    {
+      "code": "DESIG_15",
+      "name": "Chief Sanitary Inspector",
+      "description": "Mechanical Oversear",
+      "active": true
+    },
+    {
+      "code": "DESIG_16",
+      "name": "Sainitary Inspector",
+      "description": "Clerk",
+      "active": true
+    },
+    {
+      "code": "DESIG_17",
+      "name": "Sainitary Supervisor",
+      "description": "Accountant",
+      "active": true
+    },
+    {
+      "code": "DESIG_18",
+      "name": "Senior Town Planner",
+      "description": "Senior Town Planner",
+      "active": true
+    },
+    {
+      "code": "DESIG_19",
+      "name": "Municipal Town Planner",
+      "description": "Municipal Town Planner",
+      "active": true
+    },
+    {
+      "code": "DESIG_20",
+      "name": "Asst. Town Planner",
+      "description": "Asst. Town Planner",
+      "active": true
+    },
+    {
+      "code": "DESIG_21",
+      "name": "Building Inspector",
+      "description": "Building Inspector",
+      "active": true
+    },
+    {
+      "code": "DESIG_22",
+      "name": "Junior Enginer ( Horticulutre)",
+      "description": "Junior Enginer ( Horticulutre)",
+      "active": true
+    },
+    {
+      "code": "DESIG_23",
+      "name": "Citizen service representative",
+      "description": "Citizen service representative",
+      "active": true
+    },
+    {
+      "name": "Deputy Controller Finance and Accounts",
+      "description": "Deputy Controller Finance and Accounts",
+      "code": "DESIG_1001",
+      "active": true
+    },
+    {
+      "name": "Accountant",
+      "description": "Accountant",
+      "code": "DESIG_58",
+      "active": true
+    },
+    {
+      "code": "DESIG_24",
+      "name": "Assistant Commissioner",
+      "description": "Assistant Commissioner",
+      "active": true
+    },
+    {
+      "name": "Superintendent",
+      "description": "Superintendent",
+      "code": "DESIG_47",
+      "active": true
+    },
+    {
+      "name": "Accounts Officer",
+      "description": "Accounts Officer",
+      "code": "DESIG_59",
+      "active": true
+    },
+    {
+      "name": "Commissioner",
+      "description": "Commissioner",
+      "code": "DESIG_60",
+      "active": true
+    },
+    {
+      "name": "Veterinary Officer",
+      "description": "Veterinary Officer",
+      "code": "DESIG_61",
+      "active": true
+    },
+    {
+      "name": "General Manager",
+      "description": "General Manager",
+      "code": "DESIG_62",
+      "active": true
+    },
+    {
+      "name": "Asst. General Manager",
+      "description": "Asst. General Manager",
+      "code": "DESIG_63",
+      "active": true
+    },
+    {
+      "name": "Sr.Veterinary Officer",
+      "description": "Sr.Veterinary Officer",
+      "code": "DESIG_64",
+      "active": true
+    },
+    {
+      "name": "Inspector",
+      "description": "Inspector",
+      "code": "DESIG_65",
+      "active": true
+    },
+    {
+      "name": "Labour",
+      "description": "Labour",
+      "code": "DESIG_66",
+      "active": true
+    },
+    {
+      "name": "Dawan Assistant",
+      "description": "Dawan Assistant",
+      "code": "DESIG_67",
+      "active": true
+    },
+    {
+      "name": "Divisional Security Officer",
+      "description": "Divisional Security Officer",
+      "code": "DESIG_68",
+      "active": true
+    },
+    {
+      "name": "Security Guard",
+      "description": "Security Guard",
+      "code": "DESIG_79",
+      "active": true
+    },
+    {
+      "name": "Social Development Officer",
+      "description": "Social Development Officer",
+      "code": "DESIG_80",
+      "active": true
+    },
+    {
+      "name": "अन्वेषण अधिकारी (चौकशी)",
+      "description": "अन्वेषण अधिकारी (चौकशी)",
+      "code": "B407001",
+      "active": true
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_001",
+      "description": "MUNICIPAL COMMISSIONER",
+      "name": "MUNICIPAL COMMISSIONER"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_002",
+      "description": "Addl. Municipal Commissioner (Western Subs.)",
+      "name": "Addl. Municipal Commissioner (Western Subs.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_003",
+      "description": "Addl. Municipal Commissioner (City)",
+      "name": "Addl. Municipal Commissioner (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_004",
+      "description": "Addl. Municipal Commissioner (Eastern Subs.)",
+      "name": "Addl. Municipal Commissioner (Eastern Subs.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_005",
+      "description": "Addl. Municipal Commissioner (Projects)",
+      "name": "Addl. Municipal Commissioner (Projects)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_006",
+      "description": "Jt. Municipal Commissioner (Vigilance)",
+      "name": "Jt. Municipal Commissioner (Vigilance)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_007",
+      "description": "Jt. Municipal Commissioner (A&C)",
+      "name": "Jt. Municipal Commissioner (A&C)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_008",
+      "description": "Jt. Municipal Commissioner (Zone - IV)",
+      "name": "Jt. Municipal Commissioner (Zone - IV)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_009",
+      "description": "Dy. Municipal Commissioner (Zone-V)",
+      "name": "Dy. Municipal Commissioner (Zone-V)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_010",
+      "description": "Dy. Municipal Commissioner (Improvement)",
+      "name": "Dy. Municipal Commissioner (Improvement)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_011",
+      "description": "Dy. Municipal Commissioner (Zone - VII)",
+      "name": "Dy. Municipal Commissioner (Zone - VII)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_012",
+      "description": "Dy. Municipal Commissioner (Public Health)",
+      "name": "Dy. Municipal Commissioner (Public Health)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_013",
+      "description": "Dy. Municipal Commissioner (Zone -1)",
+      "name": "Dy. Municipal Commissioner (Zone -1)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_014",
+      "description": "Dy. Municipal Commissioner (Special)",
+      "name": "Dy. Municipal Commissioner (Special)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_015",
+      "description": "Dy. Municipal Commissioner (Garden)",
+      "name": "Dy. Municipal Commissioner (Garden)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_016",
+      "description": "Dy. Municipal Commissioner (G.A.)",
+      "name": "Dy. Municipal Commissioner (G.A.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_017",
+      "description": "Dy. Municipal Commissioner (Zone -II)",
+      "name": "Dy. Municipal Commissioner (Zone -II)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_018",
+      "description": "Dy. Municipal Commissioner (Finance)",
+      "name": "Dy. Municipal Commissioner (Finance)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_019",
+      "description": "Dy. Municipal Commissioner (Education)",
+      "name": "Dy. Municipal Commissioner (Education)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_020",
+      "description": "Dy. Municipal Commissioner (Zone -III)",
+      "name": "Dy. Municipal Commissioner (Zone -III)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_021",
+      "description": "Dy. Municipal Commissioner (SWM)",
+      "name": "Dy. Municipal Commissioner (SWM)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_022",
+      "description": "Dy. Municipal Commissioner (Zone -VI)",
+      "name": "Dy. Municipal Commissioner (Zone -VI)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_023",
+      "description": "Dy. Municipal Commissioner (CPD)",
+      "name": "Dy. Municipal Commissioner (CPD)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_024",
+      "description": "Director (ES & P)",
+      "name": "Director (ES & P)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_025",
+      "description": "Dy. Municipal Commissioner (S.E.)",
+      "name": "Dy. Municipal Commissioner (S.E.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_026",
+      "description": "Dy. Municipal Commissioner (Environment)",
+      "name": "Dy. Municipal Commissioner (Environment)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_027",
+      "description": "Dy. Municipal Commissioner (Infrastructure)",
+      "name": "Dy. Municipal Commissioner (Infrastructure)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_028",
+      "description": "Dy. Municipal Commissioner (Enginnering)",
+      "name": "Dy. Municipal Commissioner (Enginnering)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_029",
+      "description": "Director (M.E.& M.H.)",
+      "name": "Director (M.E.& M.H.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_030",
+      "description": "Asst. Commissioner 'A' Ward",
+      "name": "Asst. Commissioner 'A' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_031",
+      "description": "Asst. Commissioner 'B' Ward",
+      "name": "Asst. Commissioner 'B' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_032",
+      "description": "Asst. Commissioner 'C' Ward",
+      "name": "Asst. Commissioner 'C' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_033",
+      "description": "Asst. Commissioner 'D' Ward",
+      "name": "Asst. Commissioner 'D' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_034",
+      "description": "Asst. Commissioner 'E' Ward",
+      "name": "Asst. Commissioner 'E' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_035",
+      "description": "Asst. Commissioner 'F/South' Ward",
+      "name": "Asst. Commissioner 'F/South' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_036",
+      "description": "Asst. Commissioner 'F/North' Ward",
+      "name": "Asst. Commissioner 'F/North' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_037",
+      "description": "Asst. Commissioner 'G/South' Ward",
+      "name": "Asst. Commissioner 'G/South' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_038",
+      "description": "Asst. Commissioner 'G/North' Ward",
+      "name": "Asst. Commissioner 'G/North' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_039",
+      "description": "Asst. Commissioner 'H/East' Ward",
+      "name": "Asst. Commissioner 'H/East' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_040",
+      "description": "Asst. Commissioner 'H/West' Ward",
+      "name": "Asst. Commissioner 'H/West' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_041",
+      "description": "Asst. Commissioner 'K/East' Ward",
+      "name": "Asst. Commissioner 'K/East' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_042",
+      "description": "Asst. Commissioner 'K/West' Ward",
+      "name": "Asst. Commissioner 'K/West' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_043",
+      "description": "Asst. Commissioner 'K/North' Ward",
+      "name": "Asst. Commissioner 'K/North' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_044",
+      "description": "Asst. Commissioner 'L' Ward",
+      "name": "Asst. Commissioner 'L' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_045",
+      "description": "Asst. Commissioner 'M/East' Ward",
+      "name": "Asst. Commissioner 'M/East' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_046",
+      "description": "Asst. Commissioner 'M/West' Ward",
+      "name": "Asst. Commissioner 'M/West' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_047",
+      "description": "Asst. Commissioner 'N' Ward",
+      "name": "Asst. Commissioner 'N' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_048",
+      "description": "Asst. Commissioner 'P-South' Ward",
+      "name": "Asst. Commissioner 'P-South' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_049",
+      "description": "Asst. Commissioner 'P-North' Ward",
+      "name": "Asst. Commissioner 'P-North' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_050",
+      "description": "Asst. Commissioner 'R-South' Ward",
+      "name": "Asst. Commissioner 'R-South' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_051",
+      "description": "Asst. Commissioner 'R-Central' Ward",
+      "name": "Asst. Commissioner 'R-Central' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_052",
+      "description": "Asst. Commissioner 'R-North' Ward",
+      "name": "Asst. Commissioner 'R-North' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_053",
+      "description": "Asst. Commissioner 'S' Ward",
+      "name": "Asst. Commissioner 'S' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_054",
+      "description": "Asst. Commissioner 'T' Ward",
+      "name": "Asst. Commissioner 'T' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_055",
+      "description": "Asst. Commissioner (Estate)",
+      "name": "Asst. Commissioner (Estate)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_056",
+      "description": "Asst. Commissioner (Market)",
+      "name": "Asst. Commissioner (Market)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_057",
+      "description": "Assistant Commissioner (Removal of Encroachment) (City)",
+      "name": "Assistant Commissioner (Removal of Encroachment) (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_058",
+      "description": "Asst. Comm. (Removal of Encroachment, W.S.)",
+      "name": "Asst. Comm. (Removal of Encroachment, W.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_059",
+      "description": "Asst. Comm. (Removal of Encroachment, E.S.)",
+      "name": "Asst. Comm. (Removal of Encroachment, E.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_060",
+      "description": "Public Relations Officer",
+      "name": "Public Relations Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_061",
+      "description": "Dy. Public Relations Officer",
+      "name": "Dy. Public Relations Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_062",
+      "description": "Dy. Public Relations Officer",
+      "name": "Dy. Public Relations Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_063",
+      "description": "Municipal Secretary",
+      "name": "Municipal Secretary"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_064",
+      "description": "Dy. Municipal Secretary",
+      "name": "Dy. Municipal Secretary"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_065",
+      "description": "Dy. Municipal Secretary",
+      "name": "Dy. Municipal Secretary"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_066",
+      "description": "Dy. Municipal Secretary",
+      "name": "Dy. Municipal Secretary"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_067",
+      "description": "Dy. Municipal Secretary",
+      "name": "Dy. Municipal Secretary"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_068",
+      "description": "Dy. Municipal Secretary",
+      "name": "Dy. Municipal Secretary"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_069",
+      "description": "Dy. Municipal Secretary",
+      "name": "Dy. Municipal Secretary"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_070",
+      "description": "Private Secretary to Mayor",
+      "name": "Private Secretary to Mayor"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_071",
+      "description": "Personal Secretary to Mayor",
+      "name": "Personal Secretary to Mayor"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_072",
+      "description": "Personal Assistant Dy. Mayor and Chairman of Statutory Committee",
+      "name": "Personal Assistant Dy. Mayor and Chairman of Statutory Committee"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_073",
+      "description": "Chief Personnel Officer",
+      "name": "Chief Personnel Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_074",
+      "description": "Jt. Chief Personnel Officer",
+      "name": "Jt. Chief Personnel Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_075",
+      "description": "Jt. Chief Personnel Officer (M.P.M.)",
+      "name": "Jt. Chief Personnel Officer (M.P.M.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_076",
+      "description": "Jt. Chief Personnel Officer (Establishment)",
+      "name": "Jt. Chief Personnel Officer (Establishment)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_077",
+      "description": "Jt. Chief Personnel Officer (General)",
+      "name": "Jt. Chief Personnel Officer (General)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_078",
+      "description": "Jt. Chief Personnel Officer (Backward Class Cell)",
+      "name": "Jt. Chief Personnel Officer (Backward Class Cell)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_079",
+      "description": "Administrative Officer (Committee)-1",
+      "name": "Administrative Officer (Committee)-1"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_080",
+      "description": "Administrative Officer (Committee)-II",
+      "name": "Administrative Officer (Committee)-II"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_081",
+      "description": "Administrative Officer (Committee)-III",
+      "name": "Administrative Officer (Committee)-III"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_082",
+      "description": "Director (Information Technology)",
+      "name": "Director (Information Technology)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_083",
+      "description": "Director (Planning)",
+      "name": "Director (Planning)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_084",
+      "description": "H.O.D.& M.M.E. (City)",
+      "name": "H.O.D.& M.M.E. (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_085",
+      "description": "Female Medical Examiner (City)",
+      "name": "Female Medical Examiner (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_086",
+      "description": "Female Medical Examiner (E.S.)",
+      "name": "Female Medical Examiner (E.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_087",
+      "description": "Male Medical Examiner (E.S.)",
+      "name": "Male Medical Examiner (E.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_088",
+      "description": "Medical Officer (W.S.)",
+      "name": "Medical Officer (W.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_089",
+      "description": "Asst. Medical Officer (W.S.)",
+      "name": "Asst. Medical Officer (W.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_090",
+      "description": "Municipal Chief Auditor",
+      "name": "Municipal Chief Auditor"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_091",
+      "description": "Audit Officer WSSD",
+      "name": "Audit Officer WSSD"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_092",
+      "description": "Audit Officer Budget A City",
+      "name": "Audit Officer Budget A City"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_093",
+      "description": "Audit Officer Expenditure Audit section",
+      "name": "Audit Officer Expenditure Audit section"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_094",
+      "description": "Audit Officer B.E.S.T.",
+      "name": "Audit Officer B.E.S.T."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_095",
+      "description": "Audit Officer Education Fund",
+      "name": "Audit Officer Education Fund"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_096",
+      "description": "Audit Officer Octroi Section",
+      "name": "Audit Officer Octroi Section"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_097",
+      "description": "Audit Officer Improvement & Fire",
+      "name": "Audit Officer Improvement & Fire"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_098",
+      "description": "Audit Officer Hospital Audit section",
+      "name": "Audit Officer Hospital Audit section"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_099",
+      "description": "Audit Officer Store & Transport",
+      "name": "Audit Officer Store & Transport"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_100",
+      "description": "Audit Officer WSSD W.S.",
+      "name": "Audit Officer WSSD W.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_101",
+      "description": "Audit Officer Pension & Provident",
+      "name": "Audit Officer Pension & Provident"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_102",
+      "description": "Audit Officer WSSD E.S.",
+      "name": "Audit Officer WSSD E.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_103",
+      "description": "Audit Officer Budget A",
+      "name": "Audit Officer Budget A"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_104",
+      "description": "Audit Officer (GAD)",
+      "name": "Audit Officer (GAD)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_105",
+      "description": "Audit Officer -2 (GAD)",
+      "name": "Audit Officer -2 (GAD)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_106",
+      "description": "Audit Officer -3 (GAD)",
+      "name": "Audit Officer -3 (GAD)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_107",
+      "description": "Audit Officer -1 Establishment Dept.",
+      "name": "Audit Officer -1 Establishment Dept."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_108",
+      "description": "Chief Accountant",
+      "name": "Chief Accountant"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_109",
+      "description": "Chief Accountant, Treasury",
+      "name": "Chief Accountant, Treasury"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_110",
+      "description": "Chief Accountant, Cpd",
+      "name": "Chief Accountant, Cpd"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_111",
+      "description": "Test Audit & Vigilance Officer",
+      "name": "Test Audit & Vigilance Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_112",
+      "description": "Dy. Chief Accountant, Expenditure",
+      "name": "Dy. Chief Accountant, Expenditure"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_113",
+      "description": "Dy. Chief Accountant, (Revenue)",
+      "name": "Dy. Chief Accountant, (Revenue)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_114",
+      "description": "Dy. Chief Accountant, (Budget)",
+      "name": "Dy. Chief Accountant, (Budget)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_115",
+      "description": "Dy. Chief Accountant, (Housing Loan)",
+      "name": "Dy. Chief Accountant, (Housing Loan)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_116",
+      "description": "Dy. Chief Accountant, R.A.1 Octroi",
+      "name": "Dy. Chief Accountant, R.A.1 Octroi"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_117",
+      "description": "Dy. Chief Accountant, (Health)",
+      "name": "Dy. Chief Accountant, (Health)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_118",
+      "description": "Dy. Chief Accountant, (Education Fund)",
+      "name": "Dy. Chief Accountant, (Education Fund)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_119",
+      "description": "Dy. Chief Accountant, (Treasury)",
+      "name": "Dy. Chief Accountant, (Treasury)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_120",
+      "description": "Dy. Chief Accountant, (General Administration)",
+      "name": "Dy. Chief Accountant, (General Administration)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_121",
+      "description": "Dy. Chief Accountant, (Estt-I)",
+      "name": "Dy. Chief Accountant, (Estt-I)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_122",
+      "description": "Dy. Chief Accountant, (Estt-II)",
+      "name": "Dy. Chief Accountant, (Estt-II)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_123",
+      "description": "Dy. Chief Accountant, (Revenue-III)",
+      "name": "Dy. Chief Accountant, (Revenue-III)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_124",
+      "description": "Dy. Chief Accountant, (Zone-I)",
+      "name": "Dy. Chief Accountant, (Zone-I)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_125",
+      "description": "Dy. Chief Accountant, (Zone-II)",
+      "name": "Dy. Chief Accountant, (Zone-II)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_126",
+      "description": "Dy. Chief Accountant, (Zone-III)",
+      "name": "Dy. Chief Accountant, (Zone-III)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_127",
+      "description": "Dy. Chief Accountant, (Zone-IV)",
+      "name": "Dy. Chief Accountant, (Zone-IV)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_128",
+      "description": "Dy. Chief Accountant, (Zone-V)",
+      "name": "Dy. Chief Accountant, (Zone-V)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_129",
+      "description": "Dy. Chief Accountant, (Zone-VI)",
+      "name": "Dy. Chief Accountant, (Zone-VI)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_130",
+      "description": "Dy. Chief Accountant, (Zone-VII)",
+      "name": "Dy. Chief Accountant, (Zone-VII)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_131",
+      "description": "Chief Accountant (W.S.S.D.)",
+      "name": "Chief Accountant (W.S.S.D.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_132",
+      "description": "Dy. Chief Accountant (M.S.D.P.)",
+      "name": "Dy. Chief Accountant (M.S.D.P.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_133",
+      "description": "Dy. Chief Accountant (Water Works)",
+      "name": "Dy. Chief Accountant (Water Works)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_134",
+      "description": "Dy. Chief Accountant (Projects)",
+      "name": "Dy. Chief Accountant (Projects)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_135",
+      "description": "Dy. Chief Accountant (S.O./S.P.)",
+      "name": "Dy. Chief Accountant (S.O./S.P.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_136",
+      "description": "Dy. Chief Accountant (SAP & Computer)",
+      "name": "Dy. Chief Accountant (SAP & Computer)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_137",
+      "description": "Dy. Chief Accountant (Administration)",
+      "name": "Dy. Chief Accountant (Administration)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_138",
+      "description": "Dy. Chief Accountant (Revenue)",
+      "name": "Dy. Chief Accountant (Revenue)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_139",
+      "description": "Dy. Chief Accountant (Account & Budget)",
+      "name": "Dy. Chief Accountant (Account & Budget)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_140",
+      "description": "Dy. Chief Accountant (Outside City)",
+      "name": "Dy. Chief Accountant (Outside City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_141",
+      "description": "Chief Engineer",
+      "name": "Chief Engineer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_142",
+      "description": "Dy. Chief Engineer (W.S.)",
+      "name": "Dy. Chief Engineer (W.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_143",
+      "description": "Dy. Chief Engineer (City & E.S.)",
+      "name": "Dy. Chief Engineer (City & E.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_144",
+      "description": "Dy. Chief Engineer (CPD)",
+      "name": "Dy. Chief Engineer (CPD)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_145",
+      "description": "Dy. Dean (CPD)",
+      "name": "Dy. Dean (CPD)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_146",
+      "description": "Assessor & Collector",
+      "name": "Assessor & Collector"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_147",
+      "description": "Dy. Assessor & Collector, A & C. H. O.",
+      "name": "Dy. Assessor & Collector, A & C. H. O."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_148",
+      "description": "Dy. Assessor & Collector, (City)",
+      "name": "Dy. Assessor & Collector, (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_149",
+      "description": "Dy. Assessor & Collector, W.S.",
+      "name": "Dy. Assessor & Collector, W.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_150",
+      "description": "Dy. Assessor & Collector, E.S.",
+      "name": "Dy. Assessor & Collector, E.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_151",
+      "description": "Dy. Assessor & Collector, Computer",
+      "name": "Dy. Assessor & Collector, Computer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_152",
+      "description": "Dy. Assessor & Collector, Octroi H.O.",
+      "name": "Dy. Assessor & Collector, Octroi H.O."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_153",
+      "description": "Jt. Ch. Personnel Officer",
+      "name": "Jt. Ch. Personnel Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_154",
+      "description": "Departmental Tax Recovery Officer",
+      "name": "Departmental Tax Recovery Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_155",
+      "description": "Dy. Assessor & Collector, Election",
+      "name": "Dy. Assessor & Collector, Election"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_156",
+      "description": "Asst. Election & Town Duty Officer",
+      "name": "Asst. Election & Town Duty Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_157",
+      "description": "Education Officer",
+      "name": "Education Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_158",
+      "description": "Dy. Education Officer, Secondary",
+      "name": "Dy. Education Officer, Secondary"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_159",
+      "description": "Dy. Education Officer, (Central)",
+      "name": "Dy. Education Officer, (Central)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_160",
+      "description": "Dy. Education Officer E.S. (Zone- V & VI)",
+      "name": "Dy. Education Officer E.S. (Zone- V & VI)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_161",
+      "description": "Superintendent Cum Dy. Education Officer (Secondary)",
+      "name": "Superintendent Cum Dy. Education Officer (Secondary)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_162",
+      "description": "Superintendent Cum Dy. Education Officer (DIET)",
+      "name": "Superintendent Cum Dy. Education Officer (DIET)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_163",
+      "description": "Dy. Education Officer (CPD & Tender)",
+      "name": "Dy. Education Officer (CPD & Tender)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_164",
+      "description": "Superintendent Cum Dy. Education Officer (PPS)",
+      "name": "Superintendent Cum Dy. Education Officer (PPS)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_165",
+      "description": "Superintendent Cum Dy. Education Officer (City – Zone-I & II)",
+      "name": "Superintendent Cum Dy. Education Officer (City – Zone-I & II)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_166",
+      "description": "Superintendent Cum Dy. Education Officer (W.S. Zone-III, IV & VII))",
+      "name": "Superintendent Cum Dy. Education Officer (W.S. Zone-III, IV & VII))"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_167",
+      "description": "Dy. Education Officer (Special Works)",
+      "name": "Dy. Education Officer (Special Works)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_168",
+      "description": "Superintendent Cum Dy. Education Officer (PP Cell)",
+      "name": "Superintendent Cum Dy. Education Officer (PP Cell)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_169",
+      "description": "Dy. City Engineer (School Infrastructure Cell)",
+      "name": "Dy. City Engineer (School Infrastructure Cell)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_170",
+      "description": "Dy. Municipal Architect (School Infrastructure Cell)",
+      "name": "Dy. Municipal Architect (School Infrastructure Cell)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_171",
+      "description": "City Engineer",
+      "name": "City Engineer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_172",
+      "description": "Dy. City Engineer, Building Construction (City)",
+      "name": "Dy. City Engineer, Building Construction (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_173",
+      "description": "Dy. City Engineer, Building Construction (E.S.)",
+      "name": "Dy. City Engineer, Building Construction (E.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_174",
+      "description": "Dy. City Engineer, Building Construction (W.S.)",
+      "name": "Dy. City Engineer, Building Construction (W.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_175",
+      "description": "Chief Engineer",
+      "name": "Chief Engineer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_176",
+      "description": "Dy. Chief Engineer (City)",
+      "name": "Dy. Chief Engineer (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_177",
+      "description": "Dy. Chief Engineer (Suburbs)",
+      "name": "Dy. Chief Engineer (Suburbs)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_178",
+      "description": "Dy. Chief Engineer , Health Infrastructure Cell",
+      "name": "Dy. Chief Engineer , Health Infrastructure Cell"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_179",
+      "description": "Municipal Architect",
+      "name": "Municipal Architect"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_180",
+      "description": "Dy. Municipal Architect (E.S.)",
+      "name": "Dy. Municipal Architect (E.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_181",
+      "description": "Dy. Municipal Architect (City)",
+      "name": "Dy. Municipal Architect (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_182",
+      "description": "Dy. Municipal Architect (W.S.)",
+      "name": "Dy. Municipal Architect (W.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_183",
+      "description": "Dy. Municipal Architect",
+      "name": "Dy. Municipal Architect"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_184",
+      "description": "Chief Engineer (DP)",
+      "name": "Chief Engineer (DP)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_185",
+      "description": "Dy. Chief Engineer (DP)-1",
+      "name": "Dy. Chief Engineer (DP)-1"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_186",
+      "description": "Dy. Chief Engineer (DP)-2",
+      "name": "Dy. Chief Engineer (DP)-2"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_187",
+      "description": "Dy. Chief Engineer (DP)",
+      "name": "Dy. Chief Engineer (DP)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_188",
+      "description": "Jt. Chief Personnel Officer",
+      "name": "Jt. Chief Personnel Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_189",
+      "description": "Dy. Chief Engineer (Building Proposal) Special Cell",
+      "name": "Dy. Chief Engineer (Building Proposal) Special Cell"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_190",
+      "description": "Dy. Chief Engineer (Building Proposal) City",
+      "name": "Dy. Chief Engineer (Building Proposal) City"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_191",
+      "description": "Dy. Chief Engineer (Building Proposal) W.S.-1",
+      "name": "Dy. Chief Engineer (Building Proposal) W.S.-1"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_192",
+      "description": "Dy. Chief Engineer (Building Proposal) W.S.-2",
+      "name": "Dy. Chief Engineer (Building Proposal) W.S.-2"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_193",
+      "description": "Dy. Chief Engineer (Building Proposal) E.S.",
+      "name": "Dy. Chief Engineer (Building Proposal) E.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_194",
+      "description": "Chief Engineer (CTIRC)",
+      "name": "Chief Engineer (CTIRC)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_195",
+      "description": "Dy. Chief Engineer (CTIRC)",
+      "name": "Dy. Chief Engineer (CTIRC)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_196",
+      "description": "Chief Engineer (Roads & Traffic)",
+      "name": "Chief Engineer (Roads & Traffic)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_197",
+      "description": "Dy. Chief Engineer, City",
+      "name": "Dy. Chief Engineer, City"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_198",
+      "description": "Dy. Chief Engineer, W.S.",
+      "name": "Dy. Chief Engineer, W.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_199",
+      "description": "Dy. Chief Engineer, E.S.",
+      "name": "Dy. Chief Engineer, E.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_200",
+      "description": "Dy. Chief Engineer, Traffic",
+      "name": "Dy. Chief Engineer, Traffic"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_201",
+      "description": "Dy. Chief Engineer, Roads Planning",
+      "name": "Dy. Chief Engineer, Roads Planning"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_202",
+      "description": "Chief Engineer (Bridges)",
+      "name": "Chief Engineer (Bridges)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_203",
+      "description": "Dy. Chief Engineer, City",
+      "name": "Dy. Chief Engineer, City"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_204",
+      "description": "Dy. Chief Engineer, W.S.",
+      "name": "Dy. Chief Engineer, W.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_205",
+      "description": "Dy. Chief Engineer, E.S.",
+      "name": "Dy. Chief Engineer, E.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_206",
+      "description": "Chief Engineer (Coastal Road)",
+      "name": "Chief Engineer (Coastal Road)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_207",
+      "description": "Chief Engineer (M. & E.)",
+      "name": "Chief Engineer (M. & E.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_208",
+      "description": "Dy. Chief Engineer (P & C)",
+      "name": "Dy. Chief Engineer (P & C)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_209",
+      "description": "Dy. Chief Engineer , W.S.",
+      "name": "Dy. Chief Engineer , W.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_210",
+      "description": "Dy. Chief Engineer , E.S.",
+      "name": "Dy. Chief Engineer , E.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_211",
+      "description": "Dy. Chief Engineer , City",
+      "name": "Dy. Chief Engineer , City"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_212",
+      "description": "Chief Engineer (S.W.D.)",
+      "name": "Chief Engineer (S.W.D.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_213",
+      "description": "Dy. Chief Engineer , W.S.",
+      "name": "Dy. Chief Engineer , W.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_214",
+      "description": "Dy. Chief Engineer , E.S.",
+      "name": "Dy. Chief Engineer , E.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_215",
+      "description": "Dy. Chief Engineer , City",
+      "name": "Dy. Chief Engineer , City"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_216",
+      "description": "Dy. Chief Engineer , Planning Cell",
+      "name": "Dy. Chief Engineer , Planning Cell"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_217",
+      "description": "Dy. Chief Engineer (Operation & Main.)",
+      "name": "Dy. Chief Engineer (Operation & Main.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_218",
+      "description": "Dy. Chief Engineer (M.& E.) Project",
+      "name": "Dy. Chief Engineer (M.& E.) Project"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_219",
+      "description": "Hydraulic Engineer",
+      "name": "Hydraulic Engineer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_220",
+      "description": "Dy. Hydraulic Engineer (Planning & Control)",
+      "name": "Dy. Hydraulic Engineer (Planning & Control)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_221",
+      "description": "Dy. Hydraulic Engineer (City)",
+      "name": "Dy. Hydraulic Engineer (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_222",
+      "description": "Dy. Hydraulic Engineer (E.S.)",
+      "name": "Dy. Hydraulic Engineer (E.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_223",
+      "description": "Dy. Hydraulic Engineer (W.S.)",
+      "name": "Dy. Hydraulic Engineer (W.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_224",
+      "description": "Dy. Hydraulic Engineer (Constructions)",
+      "name": "Dy. Hydraulic Engineer (Constructions)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_225",
+      "description": "Dy. Hydraulic Engineer (Bhandup Complex)",
+      "name": "Dy. Hydraulic Engineer (Bhandup Complex)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_226",
+      "description": "Dy. Hydraulic Engineer (Operations)",
+      "name": "Dy. Hydraulic Engineer (Operations)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_227",
+      "description": "Dy. Hydraulic Engineer (Pise-Panjrapur Complex)",
+      "name": "Dy. Hydraulic Engineer (Pise-Panjrapur Complex)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_228",
+      "description": "Dy. Hydraulic Engineer (Store/Purchase)",
+      "name": "Dy. Hydraulic Engineer (Store/Purchase)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_229",
+      "description": "Dy. Hydraulic Engineer (M&E) Mumbai-III",
+      "name": "Dy. Hydraulic Engineer (M&E) Mumbai-III"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_230",
+      "description": "Dy. Hydraulic Engineer (Maintenance)",
+      "name": "Dy. Hydraulic Engineer (Maintenance)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_231",
+      "description": "Dy. Hydraulic Engineer (Middle Vaitaran)",
+      "name": "Dy. Hydraulic Engineer (Middle Vaitaran)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_232",
+      "description": "Ex. Engineer (P), Hydraulic Engineer",
+      "name": "Ex. Engineer (P), Hydraulic Engineer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_233",
+      "description": "Chief Engineer (WSP)",
+      "name": "Chief Engineer (WSP)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_234",
+      "description": "Dy. Chief Engineer, Consultancy Cell",
+      "name": "Dy. Chief Engineer, Consultancy Cell"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_235",
+      "description": "Dy. Chief Engineer, Planning & Designe",
+      "name": "Dy. Chief Engineer, Planning & Designe"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_236",
+      "description": "Dy. Chief Engineer, (Middle Vaitarna-1)",
+      "name": "Dy. Chief Engineer, (Middle Vaitarna-1)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_237",
+      "description": "Dy. Chief Engineer, (Middle Vaitarna-2)",
+      "name": "Dy. Chief Engineer, (Middle Vaitarna-2)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_238",
+      "description": "Dy. Chief Engineer, M. & E. City",
+      "name": "Dy. Chief Engineer, M. & E. City"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_239",
+      "description": "Dy. Chief Engineer, M. & E. Outside City Division",
+      "name": "Dy. Chief Engineer, M. & E. Outside City Division"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_240",
+      "description": "Dy. Chief Engineer, Construction-1",
+      "name": "Dy. Chief Engineer, Construction-1"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_241",
+      "description": "Dy. Chief Engineer, Construction-2",
+      "name": "Dy. Chief Engineer, Construction-2"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_242",
+      "description": "Dy. Chief Engineer, (Project Planning & Control Cell)",
+      "name": "Dy. Chief Engineer, (Project Planning & Control Cell)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_243",
+      "description": "Chief Engineer (S.O.)",
+      "name": "Chief Engineer (S.O.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_244",
+      "description": "Dy. Chief Engineer, Civil",
+      "name": "Dy. Chief Engineer, Civil"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_245",
+      "description": "Dy. Chief Engineer, P & M.S. City",
+      "name": "Dy. Chief Engineer, P & M.S. City"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_246",
+      "description": "Dy. Chief Engineer, Planning & Construction",
+      "name": "Dy. Chief Engineer, Planning & Construction"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_247",
+      "description": "Dy. Chief Engineer, Transport",
+      "name": "Dy. Chief Engineer, Transport"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_248",
+      "description": "Dy. Chief Engineer, City",
+      "name": "Dy. Chief Engineer, City"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_249",
+      "description": "Dy. Chief Engineer, W.S.",
+      "name": "Dy. Chief Engineer, W.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_250",
+      "description": "Dy. Chief Engineer, P. & M. S. Subrubs",
+      "name": "Dy. Chief Engineer, P. & M. S. Subrubs"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_251",
+      "description": "Dy. Chief Engineer, Civil E.S.",
+      "name": "Dy. Chief Engineer, Civil E.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_252",
+      "description": "Ex. Engineer (Personal)",
+      "name": "Ex. Engineer (Personal)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_253",
+      "description": "Chief Engineer (S.P.)",
+      "name": "Chief Engineer (S.P.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_254",
+      "description": "Dy. Chief Engineer, Constructions",
+      "name": "Dy. Chief Engineer, Constructions"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_255",
+      "description": "Dy. Chief Engineer, Planning & Design",
+      "name": "Dy. Chief Engineer, Planning & Design"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_256",
+      "description": "Chief Engineer (MSDP)",
+      "name": "Chief Engineer (MSDP)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_257",
+      "description": "Dy. Chief Engineer, (MSDP-1)",
+      "name": "Dy. Chief Engineer, (MSDP-1)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_258",
+      "description": "Dy. Chief Engineer, (MSDP-2)",
+      "name": "Dy. Chief Engineer, (MSDP-2)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_259",
+      "description": "Dy. Chief Engineer, (MSDP)",
+      "name": "Dy. Chief Engineer, (MSDP)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_260",
+      "description": "Dy. Chief Engineer, (M.& E.) Construction-1",
+      "name": "Dy. Chief Engineer, (M.& E.) Construction-1"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_261",
+      "description": "Dy. Chief Engineer, (M.& E.) Construction-2",
+      "name": "Dy. Chief Engineer, (M.& E.) Construction-2"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_262",
+      "description": "Dy. Chief Engineer, (M.& E.) Sewerage Project",
+      "name": "Dy. Chief Engineer, (M.& E.) Sewerage Project"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_263",
+      "description": "Dy. Chief Engineer, Improvements",
+      "name": "Dy. Chief Engineer, Improvements"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_264",
+      "description": "Chief Engineer (S.W.M.)",
+      "name": "Chief Engineer (S.W.M.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_265",
+      "description": "Chief Engineer (Project)",
+      "name": "Chief Engineer (Project)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_266",
+      "description": "Dy. Chief Engineer, Project",
+      "name": "Dy. Chief Engineer, Project"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_267",
+      "description": "Dy. Chief Engineer, Operation",
+      "name": "Dy. Chief Engineer, Operation"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_268",
+      "description": "Dy. Chief Engineer, Planning",
+      "name": "Dy. Chief Engineer, Planning"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_269",
+      "description": "Dy. Chief Engineer, Transport",
+      "name": "Dy. Chief Engineer, Transport"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_270",
+      "description": "Dy. Chief Engineer, (Civil) Environment",
+      "name": "Dy. Chief Engineer, (Civil) Environment"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_271",
+      "description": "Dy. Chief Engineer, Aashray Yojna Cell",
+      "name": "Dy. Chief Engineer, Aashray Yojna Cell"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_272",
+      "description": "Dy. Chief Engineer, Slum Sanitation Programme",
+      "name": "Dy. Chief Engineer, Slum Sanitation Programme"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_273",
+      "description": "Jt. Chief Personnel Officer (Administration)",
+      "name": "Jt. Chief Personnel Officer (Administration)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_274",
+      "description": "Ex. Health Officer",
+      "name": "Ex. Health Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_275",
+      "description": "Jt. Executive Health Officer",
+      "name": "Jt. Executive Health Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_276",
+      "description": "Dy. Executive Health Officer",
+      "name": "Dy. Executive Health Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_277",
+      "description": "Dy. Executive Health Officer",
+      "name": "Dy. Executive Health Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_278",
+      "description": "Dy. Executive Health Officer",
+      "name": "Dy. Executive Health Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_279",
+      "description": "Dy. Executive Health Officer",
+      "name": "Dy. Executive Health Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_280",
+      "description": "Dean, Nair Hospital Dental College",
+      "name": "Dean, Nair Hospital Dental College"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_281",
+      "description": "Dean, Seth G. S. Medical College & K. E. M. Hospital",
+      "name": "Dean, Seth G. S. Medical College & K. E. M. Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_282",
+      "description": "Academic Dean, Seth G. S. Medical College",
+      "name": "Academic Dean, Seth G. S. Medical College"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_283",
+      "description": "Medical Superintendent, K. E. M. Hospital",
+      "name": "Medical Superintendent, K. E. M. Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_284",
+      "description": "Dy. Dean, K. E. M. Hospital",
+      "name": "Dy. Dean, K. E. M. Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_285",
+      "description": "Executive Administrator (K. E. M. Hospital)",
+      "name": "Executive Administrator (K. E. M. Hospital)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_286",
+      "description": "Dean, B.Y.L Nair Hospital",
+      "name": "Dean, B.Y.L Nair Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_287",
+      "description": "Dy. Dean",
+      "name": "Dy. Dean"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_288",
+      "description": "Dy. Dean",
+      "name": "Dy. Dean"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_289",
+      "description": "Dy. Dean, HMIS Nodal Officer",
+      "name": "Dy. Dean, HMIS Nodal Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_290",
+      "description": "Assistant Dean",
+      "name": "Assistant Dean"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_291",
+      "description": "Dean, Trauma Care Municipal Hospital",
+      "name": "Dean, Trauma Care Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_292",
+      "description": "Medical Superintendent",
+      "name": "Medical Superintendent"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_293",
+      "description": "Medical Superintendent, HBT Trauma Care Hospital",
+      "name": "Medical Superintendent, HBT Trauma Care Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_294",
+      "description": "Dean, L.T.M.G.",
+      "name": "Dean, L.T.M.G."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_295",
+      "description": "Dean, Academics",
+      "name": "Dean, Academics"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_296",
+      "description": "Dy. Dean",
+      "name": "Dy. Dean"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_297",
+      "description": "Dy. Dean",
+      "name": "Dy. Dean"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_298",
+      "description": "Medical Superintendent, Kasturba Hospital",
+      "name": "Medical Superintendent, Kasturba Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_299",
+      "description": "Medical Superintendent (T.B. Hospital)",
+      "name": "Medical Superintendent (T.B. Hospital)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_300",
+      "description": "Medical Superintendent, Acworth Municipal Hospital",
+      "name": "Medical Superintendent, Acworth Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_301",
+      "description": "Chief Medical Officer, Murli Deora Municipal Eye Hospital",
+      "name": "Chief Medical Officer, Murli Deora Municipal Eye Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_302",
+      "description": "Chief Medical Officer, ENT Hospital",
+      "name": "Chief Medical Officer, ENT Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_303",
+      "description": "Chief Medical Superintendent, K.B. Bhabha Hospital",
+      "name": "Chief Medical Superintendent, K.B. Bhabha Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_304",
+      "description": "Medical Superintendent, K.B. Bhabha Hospital",
+      "name": "Medical Superintendent, K.B. Bhabha Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_305",
+      "description": "Medical Superintendent, V.N.Desai Municipal Hospital",
+      "name": "Medical Superintendent, V.N.Desai Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_306",
+      "description": "Chief Medical Officer, Siddharth Municipal Hospital",
+      "name": "Chief Medical Officer, Siddharth Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_307",
+      "description": "Chief Medical Officer, S.K.Patil Municipal Hospital",
+      "name": "Chief Medical Officer, S.K.Patil Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_308",
+      "description": "Chief Medical Officer, M.W. Desai Municipal Hospital",
+      "name": "Chief Medical Officer, M.W. Desai Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_309",
+      "description": "Medical Superintendent, B.D.B.A. Municipal Hospital",
+      "name": "Medical Superintendent, B.D.B.A. Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_310",
+      "description": "Chief Medical Officer, Savitribai Phule Municipal Hospital",
+      "name": "Chief Medical Officer, Savitribai Phule Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_311",
+      "description": "Chief Medical Officer, Bhagwati Municipal Hospital",
+      "name": "Chief Medical Officer, Bhagwati Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_312",
+      "description": "Medical Superintendent, K.B.Bhabha Municipal Hospital",
+      "name": "Medical Superintendent, K.B.Bhabha Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_313",
+      "description": "Chief Medical Officer, Diwaliben M. Mehta Municipal Hospital",
+      "name": "Chief Medical Officer, Diwaliben M. Mehta Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_314",
+      "description": "Chief Medical Officer, Shatabdi Municipal Hospital",
+      "name": "Chief Medical Officer, Shatabdi Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_315",
+      "description": "Medical Superintendent, S.V.C.G.M.A.Vora Municipal Hospital",
+      "name": "Medical Superintendent, S.V.C.G.M.A.Vora Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_316",
+      "description": "Chief Medical Officer, Sant Muktabai Municipal Hospital",
+      "name": "Chief Medical Officer, Sant Muktabai Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_317",
+      "description": "Chief Medical Officer, Mahatma Jotiba Phule Municipal Hospital",
+      "name": "Chief Medical Officer, Mahatma Jotiba Phule Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_318",
+      "description": "Chief Medical Officer, Swatantryaveer Vinayak Damodar Savarkar Municipal Hospital",
+      "name": "Chief Medical Officer, Swatantryaveer Vinayak Damodar Savarkar Municipal Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_319",
+      "description": "Chief Medical Officer, Agarwal Municipal General Hospital",
+      "name": "Chief Medical Officer, Agarwal Municipal General Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_320",
+      "description": "Insecticide Officer",
+      "name": "Insecticide Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_321",
+      "description": "Dy. Insecticide Officer (City)",
+      "name": "Dy. Insecticide Officer (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_322",
+      "description": "Dy. Insecticide Officer (W.S.)",
+      "name": "Dy. Insecticide Officer (W.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_323",
+      "description": "Dy. Insecticide Officer (E.S.)",
+      "name": "Dy. Insecticide Officer (E.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_324",
+      "description": "Chief Officer (Enquiries)",
+      "name": "Chief Officer (Enquiries)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_325",
+      "description": "Dy. Chief Officer (Head Office)",
+      "name": "Dy. Chief Officer (Head Office)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_326",
+      "description": "Dy. Chief Officer, Departmental Enquiries Cell -I",
+      "name": "Dy. Chief Officer, Departmental Enquiries Cell -I"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_327",
+      "description": "Dy. Chief Officer, Departmental Enquiries Cell -II",
+      "name": "Dy. Chief Officer, Departmental Enquiries Cell -II"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_328",
+      "description": "Dy. Chief Officer, Zone-I",
+      "name": "Dy. Chief Officer, Zone-I"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_329",
+      "description": "Dy. Chief Officer, Zone-II",
+      "name": "Dy. Chief Officer, Zone-II"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_330",
+      "description": "Dy. Chief Officer, Zone-III",
+      "name": "Dy. Chief Officer, Zone-III"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_331",
+      "description": "Dy. Chief Officer, Zone-IV",
+      "name": "Dy. Chief Officer, Zone-IV"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_332",
+      "description": "Dy. Chief Officer, Zone-V",
+      "name": "Dy. Chief Officer, Zone-V"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_333",
+      "description": "Dy. Chief Officer, Zone-VI",
+      "name": "Dy. Chief Officer, Zone-VI"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_334",
+      "description": "Dy. Chief Officer, Zone-VII",
+      "name": "Dy. Chief Officer, Zone-VII"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_335",
+      "description": "Manager (Municipal Printing Press)",
+      "name": "Manager (Municipal Printing Press)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_336",
+      "description": "Dy. Manager",
+      "name": "Dy. Manager"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_337",
+      "description": "Superintendent, Rota Printing Press",
+      "name": "Superintendent, Rota Printing Press"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_338",
+      "description": "Superintendent of Gardens & Tree Officer",
+      "name": "Superintendent of Gardens & Tree Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_339",
+      "description": "Dy. Supdt. of Gardens (Zone-I)",
+      "name": "Dy. Supdt. of Gardens (Zone-I)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_340",
+      "description": "Dy. Supdt. of Gardens (Zone-II)",
+      "name": "Dy. Supdt. of Gardens (Zone-II)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_341",
+      "description": "Dy. Supdt. of Gardens (Zone-III)",
+      "name": "Dy. Supdt. of Gardens (Zone-III)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_342",
+      "description": "Dy. Supdt. of Gardens (Zone-IV)",
+      "name": "Dy. Supdt. of Gardens (Zone-IV)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_343",
+      "description": "Dy. Supdt. of Gardens (Zone-V)",
+      "name": "Dy. Supdt. of Gardens (Zone-V)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_344",
+      "description": "Dy. Supdt. of Gardens (Zone-VI)",
+      "name": "Dy. Supdt. of Gardens (Zone-VI)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_345",
+      "description": "Dy. Supdt. of Gardens (Zone-VII)",
+      "name": "Dy. Supdt. of Gardens (Zone-VII)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_346",
+      "description": "Dy. Supdt. of Gardens (Veravali)",
+      "name": "Dy. Supdt. of Gardens (Veravali)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_347",
+      "description": "Director, Zoo",
+      "name": "Director, Zoo"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_348",
+      "description": "Dy. Supdt. (Veterinary)",
+      "name": "Dy. Supdt. (Veterinary)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_349",
+      "description": "Dy. Supdt. Garden",
+      "name": "Dy. Supdt. Garden"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_350",
+      "description": "Zoo Biologist",
+      "name": "Zoo Biologist"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_351",
+      "description": "Chief Fire Officer",
+      "name": "Chief Fire Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_352",
+      "description": "Dy. Chief Fire Officer, RCC-I",
+      "name": "Dy. Chief Fire Officer, RCC-I"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_353",
+      "description": "Dy. Chief Fire Officer, RCC-II",
+      "name": "Dy. Chief Fire Officer, RCC-II"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_354",
+      "description": "Dy. Chief Fire Officer, RCC-III",
+      "name": "Dy. Chief Fire Officer, RCC-III"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_355",
+      "description": "Dy. Chief Fire Officer, RCC-IV",
+      "name": "Dy. Chief Fire Officer, RCC-IV"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_356",
+      "description": "Dy. Chief Fire Officer, RCC-V",
+      "name": "Dy. Chief Fire Officer, RCC-V"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_357",
+      "description": "Dy. Chief Fire Officer, RCC-VI",
+      "name": "Dy. Chief Fire Officer, RCC-VI"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_358",
+      "description": "Dy. Chief Fire Officer,",
+      "name": "Dy. Chief Fire Officer,"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_359",
+      "description": "Dy. Chief Fire Officer,",
+      "name": "Dy. Chief Fire Officer,"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_360",
+      "description": "General Manager, Deonar Abattoir",
+      "name": "General Manager, Deonar Abattoir"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_361",
+      "description": "Assistant General Manager, Deonar Abattoir",
+      "name": "Assistant General Manager, Deonar Abattoir"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_362",
+      "description": "Chief Security Officer",
+      "name": "Chief Security Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_363",
+      "description": "Dy. Chief Security Officer (Administration)",
+      "name": "Dy. Chief Security Officer (Administration)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_364",
+      "description": "Dy. Chief Security Officer (MHO)",
+      "name": "Dy. Chief Security Officer (MHO)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_365",
+      "description": "Dy. Chief Security Officer, Zone-I",
+      "name": "Dy. Chief Security Officer, Zone-I"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_366",
+      "description": "Dy. Chief Security Officer, Zone-II",
+      "name": "Dy. Chief Security Officer, Zone-II"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_367",
+      "description": "Dy. Chief Security Officer, Zone-III",
+      "name": "Dy. Chief Security Officer, Zone-III"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_368",
+      "description": "Dy. Chief Security Officer, Zone-V",
+      "name": "Dy. Chief Security Officer, Zone-V"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_369",
+      "description": "Dy. Chief Security Officer, Training Centre",
+      "name": "Dy. Chief Security Officer, Training Centre"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_370",
+      "description": "Dy. Chief Security Officer, WSSD (Administration)",
+      "name": "Dy. Chief Security Officer, WSSD (Administration)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_371",
+      "description": "Dy. Chief Security Officer, Zone-I WSSD",
+      "name": "Dy. Chief Security Officer, Zone-I WSSD"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_372",
+      "description": "Dy. Chief Security Officer, Zone-II WSSD",
+      "name": "Dy. Chief Security Officer, Zone-II WSSD"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_373",
+      "description": "Dy. Chief Security Officer, Zone-II WSSD",
+      "name": "Dy. Chief Security Officer, Zone-II WSSD"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_374",
+      "description": "Chief Labour Officer",
+      "name": "Chief Labour Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_375",
+      "description": "Jt. Chief Labour Officer (E.S.)",
+      "name": "Jt. Chief Labour Officer (E.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_376",
+      "description": "Jt. Chief Labour Officer (W.S.)",
+      "name": "Jt. Chief Labour Officer (W.S.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_377",
+      "description": "Jt. Chief Labour Officer (City)",
+      "name": "Jt. Chief Labour Officer (City)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_378",
+      "description": "Jt. Chief Labour Officer, SWM",
+      "name": "Jt. Chief Labour Officer, SWM"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_379",
+      "description": "Law Officer",
+      "name": "Law Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_380",
+      "description": "Jt. Law Officer (Supreme & High Court)",
+      "name": "Jt. Law Officer (Supreme & High Court)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_381",
+      "description": "Jt. Law Officer (City Civil Court)",
+      "name": "Jt. Law Officer (City Civil Court)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_382",
+      "description": "Jt. Law Officer (Small Cause Court, Industrial & Labour Court, Criminal Court)",
+      "name": "Jt. Law Officer (Small Cause Court, Industrial & Labour Court, Criminal Court)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_383",
+      "description": "Dy. Law Officer (Industrial & Labour Court)",
+      "name": "Dy. Law Officer (Industrial & Labour Court)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_384",
+      "description": "Dy. Law Officer (Small Cause Court)",
+      "name": "Dy. Law Officer (Small Cause Court)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_385",
+      "description": "Dy. Law Officer (Supreme Court)",
+      "name": "Dy. Law Officer (Supreme Court)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_386",
+      "description": "Dy. Law Officer (City Civil Court) W.S.",
+      "name": "Dy. Law Officer (City Civil Court) W.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_387",
+      "description": "Dy. Law Officer (Conveyance-II)",
+      "name": "Dy. Law Officer (Conveyance-II)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_388",
+      "description": "Dy. Law Officer (Conveyance-I)",
+      "name": "Dy. Law Officer (Conveyance-I)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_389",
+      "description": "Dy. Law Officer, DRT Court",
+      "name": "Dy. Law Officer, DRT Court"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_390",
+      "description": "Dy. Law Officer, High Court, Original Side & High Court PIL",
+      "name": "Dy. Law Officer, High Court, Original Side & High Court PIL"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_391",
+      "description": "Dy. Law Officer, High Court, Appellate Side PIL",
+      "name": "Dy. Law Officer, High Court, Appellate Side PIL"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_392",
+      "description": "Dy. Law Officer, Criminal Court",
+      "name": "Dy. Law Officer, Criminal Court"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_393",
+      "description": "Dy. Law Officer, High Court, Original Site, Suit (Arbitration)",
+      "name": "Dy. Law Officer, High Court, Original Site, Suit (Arbitration)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_394",
+      "description": "Dy. Law Officer, City Civil Court, City",
+      "name": "Dy. Law Officer, City Civil Court, City"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_395",
+      "description": "Dy. Law Officer, City Civil Court, E.S.",
+      "name": "Dy. Law Officer, City Civil Court, E.S."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_396",
+      "description": "Chief Enquiry Officer (Legal)",
+      "name": "Chief Enquiry Officer (Legal)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_397",
+      "description": "Superintendent of Licences",
+      "name": "Superintendent of Licences"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_398",
+      "description": "Jt. Superintendent of Licences",
+      "name": "Jt. Superintendent of Licences"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_399",
+      "description": "Dy. Superintendent of Licences",
+      "name": "Dy. Superintendent of Licences"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_400",
+      "description": "Dy. Superintendent of Licences",
+      "name": "Dy. Superintendent of Licences"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_401",
+      "description": "Dy. Superintendent of Licences",
+      "name": "Dy. Superintendent of Licences"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_402",
+      "description": "Asst. Superintendent of Licences",
+      "name": "Asst. Superintendent of Licences"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_403",
+      "description": "Asst. Superintendent of Licences",
+      "name": "Asst. Superintendent of Licences"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_404",
+      "description": "Asst. Superintendent of Licences",
+      "name": "Asst. Superintendent of Licences"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_405",
+      "description": "Asst. Superintendent of Licences",
+      "name": "Asst. Superintendent of Licences"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_406",
+      "description": "Chief Officer (Shops & Establishment)",
+      "name": "Chief Officer (Shops & Establishment)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_407",
+      "description": "Dy. Chief Facilitator",
+      "name": "Dy. Chief Facilitator"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_408",
+      "description": "Dy. Chief Facilitator",
+      "name": "Dy. Chief Facilitator"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_409",
+      "description": "Dy. Chief Facilitator",
+      "name": "Dy. Chief Facilitator"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_410",
+      "description": "Dy. Chief Facilitator",
+      "name": "Dy. Chief Facilitator"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_411",
+      "description": "Chief Engineer (Environment & Climate Change)",
+      "name": "Chief Engineer (Environment & Climate Change)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_412",
+      "description": "Scientific In charge",
+      "name": "Scientific In charge"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_413",
+      "description": "Dy. Chief Engineer (Ashray Yojana Cell)",
+      "name": "Dy. Chief Engineer (Ashray Yojana Cell)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_414",
+      "description": "Director (Disaster Management)",
+      "name": "Director (Disaster Management)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_415",
+      "description": "Chief Officer (Disaster Management)",
+      "name": "Chief Officer (Disaster Management)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_416",
+      "description": "Dy. Chief Officer",
+      "name": "Dy. Chief Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_417",
+      "description": "Protocol Officer",
+      "name": "Protocol Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_418",
+      "description": "Protocol Officer",
+      "name": "Protocol Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_419",
+      "description": "Dy. Public Relations Officer",
+      "name": "Dy. Public Relations Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_420",
+      "description": "Chief Archives Officer",
+      "name": "Chief Archives Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_421",
+      "description": "Sr. Heritage Conservation Engineer",
+      "name": "Sr. Heritage Conservation Engineer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_422",
+      "description": "Executive Engineer, H.O.",
+      "name": "Executive Engineer, H.O."
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_423",
+      "description": "Chief, Business Development",
+      "name": "Chief, Business Development"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_424",
+      "description": "Dy. Chief, Business Development",
+      "name": "Dy. Chief, Business Development"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_425",
+      "description": "Human Resource Officer",
+      "name": "Human Resource Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_426",
+      "description": "Dy. Human Resource Officer",
+      "name": "Dy. Human Resource Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_427",
+      "description": "Dy. Human Resource Officer",
+      "name": "Dy. Human Resource Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_428",
+      "description": "Dy. Human Resource Officer",
+      "name": "Dy. Human Resource Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_429",
+      "description": "Dy. Human Resource Officer",
+      "name": "Dy. Human Resource Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_430",
+      "description": "Chairperson, SPGRC",
+      "name": "Chairperson, SPGRC"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_431",
+      "description": "Secretary, SPGRC",
+      "name": "Secretary, SPGRC"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_432",
+      "description": "Dy. Chief Officer (Enquiries) I/C",
+      "name": "Dy. Chief Officer (Enquiries) I/C"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_433",
+      "description": "Asstt.Chief Officer (Enquiries)",
+      "name": "Asstt.Chief Officer (Enquiries)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_434",
+      "description": "Dy. Chief Officer (Enquiries)",
+      "name": "Dy. Chief Officer (Enquiries)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_435",
+      "description": "Investigation Officer (Enquiries)",
+      "name": "Investigation Officer (Enquiries)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_436",
+      "description": "Assistant Security Officer",
+      "name": "Assistant Security Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_437",
+      "description": "Assistant Chief Officer(Enquiries)",
+      "name": "Assistant Chief Officer(Enquiries)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_438",
+      "description": "Jt. Municipal Commissioner (General Administration)",
+      "name": "Jt. Municipal Commissioner (General Administration)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_439",
+      "description": "Jt. Municipal Commissioner (M.C. Office)",
+      "name": "Jt. Municipal Commissioner (M.C. Office)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_440",
+      "description": "Jt. Municipal Commissioner (Education)",
+      "name": "Jt. Municipal Commissioner (Education)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_441",
+      "description": "Jt. Municipal Commissioner (Engineering)",
+      "name": "Jt. Municipal Commissioner (Engineering)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_442",
+      "description": "Jt. Municipal Commissioner (Special Engineering)",
+      "name": "Jt. Municipal Commissioner (Special Engineering)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_443",
+      "description": "Jt. Municipal Commissioner (Garden)",
+      "name": "Jt. Municipal Commissioner (Garden)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_444",
+      "description": "Jt. Municipal Commissioner (Disaster Management)",
+      "name": "Jt. Municipal Commissioner (Disaster Management)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_445",
+      "description": "Jt. Municipal Commissioner (Central Purchase Dept.)",
+      "name": "Jt. Municipal Commissioner (Central Purchase Dept.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_446",
+      "description": "Jt. Municipal Commissioner (Environment & Climate Change)",
+      "name": "Jt. Municipal Commissioner (Environment & Climate Change)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_447",
+      "description": "Jt. Municipal Commissioner (Public Health)",
+      "name": "Jt. Municipal Commissioner (Public Health)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_448",
+      "description": "Jt. Municipal Commissioner (Election)",
+      "name": "Jt. Municipal Commissioner (Election)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_449",
+      "description": "Jt. Municipal Commissioner (Finance)",
+      "name": "Jt. Municipal Commissioner (Finance)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_450",
+      "description": "Jt. Municipal Commissioner (Improvement)",
+      "name": "Jt. Municipal Commissioner (Improvement)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_451",
+      "description": "Jt. Municipal Commissioner (Infrastructure)",
+      "name": "Jt. Municipal Commissioner (Infrastructure)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_452",
+      "description": "Jt. Municipal Commissioner (Solid Waste Management)",
+      "name": "Jt. Municipal Commissioner (Solid Waste Management)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_453",
+      "description": "Jt. Municipal Commissioner (Special)",
+      "name": "Jt. Municipal Commissioner (Special)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_454",
+      "description": "Jt. Municipal Commissioner (Zone 1)",
+      "name": "Jt. Municipal Commissioner (Zone 1)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_455",
+      "description": "Jt. Municipal Commissioner (Zone 2)",
+      "name": "Jt. Municipal Commissioner (Zone 2)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_456",
+      "description": "Jt. Municipal Commissioner (Zone 3)",
+      "name": "Jt. Municipal Commissioner (Zone 3)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_457",
+      "description": "Jt. Municipal Commissioner (Zone 5)",
+      "name": "Jt. Municipal Commissioner (Zone 5)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_458",
+      "description": "Jt. Municipal Commissioner (Zone 6)",
+      "name": "Jt. Municipal Commissioner (Zone 6)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_459",
+      "description": "Jt. Municipal Commissioner (Zone 7)",
+      "name": "Jt. Municipal Commissioner (Zone 7)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_460",
+      "description": "Dy. Municipal Commissioner (M.C. Office)",
+      "name": "Dy. Municipal Commissioner (M.C. Office)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_461",
+      "description": "Dy. Municipal Commissioner (Vigilance)",
+      "name": "Dy. Municipal Commissioner (Vigilance)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_462",
+      "description": "Dy. Municipal Commissioner (Disaster Management)",
+      "name": "Dy. Municipal Commissioner (Disaster Management)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_463",
+      "description": "Dy. Municipal Commissioner (A. & C.)",
+      "name": "Dy. Municipal Commissioner (A. & C.)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_464",
+      "description": "Dy. Municipal Commissioner (Election)",
+      "name": "Dy. Municipal Commissioner (Election)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_465",
+      "description": "Dy. Municipal Commissioner (Zone 4)",
+      "name": "Dy. Municipal Commissioner (Zone 4)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_466",
+      "description": "Director (Engineering Service & Project)",
+      "name": "Director (Engineering Service & Project)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_467",
+      "description": "Director (Medical Education & Major Hospitals)",
+      "name": "Director (Medical Education & Major Hospitals)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_468",
+      "description": "Dean, H.B.T.Medical College & Dr.R.N.Cooper Hospital",
+      "name": "Dean, H.B.T.Medical College & Dr.R.N.Cooper Hospital"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_469",
+      "description": "Asst. Commissioner 'K/South' Ward",
+      "name": "Asst. Commissioner 'K/South' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_470",
+      "description": "Asst. Commissioner 'P/West' Ward",
+      "name": "Asst. Commissioner 'P/West' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_471",
+      "description": "Asst. Commissioner 'P/East' Ward",
+      "name": "Asst. Commissioner 'P/East' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_472",
+      "description": "Asst. Commissioner 'R/C' Ward",
+      "name": "Asst. Commissioner 'R/C' Ward"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_473",
+      "description": "Assistant Commissioner (Solid waste management)",
+      "name": "Assistant Commissioner (Solid waste management)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_474",
+      "description": "Chief Accountant (Water Supply & Sewerage Department)",
+      "name": "Chief Accountant (Water Supply & Sewerage Department)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_475",
+      "description": "Chief Engineer (Civic Training Institute & Research Centre)",
+      "name": "Chief Engineer (Civic Training Institute & Research Centre)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_476",
+      "description": "Dy. Chief Engineer (Civic Training Institute & Research Centre)",
+      "name": "Dy. Chief Engineer (Civic Training Institute & Research Centre)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_477",
+      "description": "Executive Engineer (S.W.M) Zone-1",
+      "name": "Executive Engineer (S.W.M) Zone-1"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_478",
+      "description": "Executive Engineer (S.W.M) Zone-2",
+      "name": "Executive Engineer (S.W.M) Zone-2"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_479",
+      "description": "Executive Engineer (S.W.M) Zone-3",
+      "name": "Executive Engineer (S.W.M) Zone-3"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_480",
+      "description": "Executive Engineer (S.W.M) Zone-4",
+      "name": "Executive Engineer (S.W.M) Zone-4"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_481",
+      "description": "Executive Engineer (S.W.M) Zone-5",
+      "name": "Executive Engineer (S.W.M) Zone-5"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_482",
+      "description": "Executive Engineer (S.W.M) Zone-6",
+      "name": "Executive Engineer (S.W.M) Zone-6"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_483",
+      "description": "Executive Engineer (S.W.M) Zone-7",
+      "name": "Executive Engineer (S.W.M) Zone-7"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_484",
+      "description": "Chief Medical Superintendent & H.O.D. (Secondary Health Care Services)",
+      "name": "Chief Medical Superintendent & H.O.D. (Secondary Health Care Services)"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_485",
+      "description": "Executive Health Officer",
+      "name": "Executive Health Officer"
+    },
+    {
+      "active": true,
+      "code": "BMC_DESIG_486",
+      "description": "Chief Medical superintendent (Special Hospital)",
+      "name": "Chief Medical superintendent (Special Hospital)"
+    },
+    {
+      "active": true,
+      "code": "OTHERS",
+      "description": "Others",
+      "name": "Others"
+    }
+  ]
+}

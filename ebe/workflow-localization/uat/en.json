@@ -1,0 +1,4510 @@
+{
+    "messages": [
+        {
+            "code": "A new demand will be created with updated details after reversing the current demand",
+            "message": "A new demand will be created with updated details after reversing the current demand",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "AADHAAR_INVALID",
+            "message": "Aadhaar Number is Invaild",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "AADHAAR_NUMBER",
+            "message": "Aadhaar Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "AADHAAR_REQUIRED",
+            "message": "Aadhaar is required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ACCOUNT_DESCRIPTION",
+            "message": "Account Description",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ACCOUNT_NO",
+            "message": "Account No",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ACTIONS",
+            "message": "ACTIONS",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ADDRESS_DETAILS",
+            "message": "Address Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ADD_COMMODITY",
+            "message": "Add Commodity",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ADD_FEE_COLLECTION",
+            "message": "Add Fee Collection",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ADD_FIRST_COMMODITY",
+            "message": "Add First commodity",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ADD_FIRST_FEE_COLLECTION",
+            "message": "Add First Fee Collection",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ADD_FIRST_PARTNER",
+            "message": "Add First Partner",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ADD_PARTNER",
+            "message": "Add Partner",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "AMOUNT",
+            "message": "AMOUNT",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ANIMAL_COUNT",
+            "message": "Animal Count",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "AREA_MUST_BE_POSITIVE",
+            "message": "The area must be in postive number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ASSET",
+            "message": "ASSET",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Aadhaar",
+            "message": "Aadhaar",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Aadhaar Number",
+            "message": "Aadhaar Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Account Details",
+            "message": "Account Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Active",
+            "message": "Active",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Active Licensees",
+            "message": "Active Licensees",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Active Markets",
+            "message": "Active Markets",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Addition Space 2 Area",
+            "message": "Additional Space 2 Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Addition Space Area",
+            "message": "Additional Space Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Additional Details",
+            "message": "Additional Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Additional Information",
+            "message": "Additional Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Additional Modules",
+            "message": "Additional Modules",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Address",
+            "message": "Address",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Adjusted Amount",
+            "message": "Adjusted Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Advance",
+            "message": "Advance",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "All Clear!",
+            "message": "All Clear!",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "All Demands",
+            "message": "All Demands",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "All Services",
+            "message": "All Services",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Alloted Assets",
+            "message": "Alloted Assets",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Allotment",
+            "message": "Allotment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Allotment & License Information",
+            "message": "Allotment & License Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Allotment Date",
+            "message": "Allotment Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Allotment Details",
+            "message": "Allotment Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Allotment History",
+            "message": "Allotment History",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Allotment No",
+            "message": "Allotment No",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Allotment No.",
+            "message": "Allotment No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Allotment Number",
+            "message": "Allotment Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Allotment Status",
+            "message": "Allotment Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Allotted",
+            "message": "Allotted",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Alternate Mobile Number",
+            "message": "Alternate Mobile Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Amalgamation",
+            "message": "Amalgamation",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Amount Paid",
+            "message": "Amount Paid",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Amount Summary",
+            "message": "Amount Summary",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Amount in Local Currency",
+            "message": "Amount in Local Currency",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "An error occurred while reversing the demand",
+            "message": "An error occurred while reversing the demand",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Animal",
+            "message": "Animal",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Animal Fee (₹)",
+            "message": "Animal Fee (₹)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Animal Total Fee (₹)",
+            "message": "Animal Total Fee (₹)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Applicant Name",
+            "message": "Applicant Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Application Date",
+            "message": "Application Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Application No",
+            "message": "Application No",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Application Number",
+            "message": "Application Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Application Status",
+            "message": "Application Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Apply",
+            "message": "Apply",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Arrival UUID/DD Reference",
+            "message": "Arrival UUID / DD Reference",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Asset Details",
+            "message": "Asset Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Asset ID",
+            "message": "Asset ID",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Asset Info",
+            "message": "Asset Info",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Asset Information",
+            "message": "Asset Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Asset Request Form",
+            "message": "एसेट विनंती फॉर्म",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Asset Specifications",
+            "message": "Asset Specifications",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Asset Specifications & Calculated Rent",
+            "message": "Asset Specifications & Calculated Rent",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Asset Specifications & Rent",
+            "message": "Asset Specifications & Rent",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Asset Status",
+            "message": "Asset Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Assets",
+            "message": "Assets",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Audit Trail",
+            "message": "Audit Trail",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Authorised Signatory",
+            "message": "Authorised Signatory",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Automatically set to next available period",
+            "message": "Automatically set to next available period",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "BANK_POST_OFFICE",
+            "message": "Bank Post Office",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "BROKER_DETAILS",
+            "message": "Broker Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "BUSINESS_AREA",
+            "message": "Business Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "BUSINESS_SERVICE",
+            "message": "Business Service",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "BUSINESS_SERVICE_REQUIRED",
+            "message": "Business Service is required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Back",
+            "message": "Back",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Basic Information",
+            "message": "Basic Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Bill Amount",
+            "message": "Bill Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Bill Date",
+            "message": "Bill Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Bill Details",
+            "message": "Bill Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Bill Expiry",
+            "message": "Bill Expiry",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Bill Information",
+            "message": "Bill Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Bill Number",
+            "message": "Bill Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Billing Address",
+            "message": "Billing Address",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Bills for",
+            "message": "Bills for",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Blocked Licence",
+            "message": "Blocked Licence",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Blocked Reason",
+            "message": "Blocked Reason",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Business Area",
+            "message": "Business Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Business Service",
+            "message": "Business Service",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Business Services",
+            "message": "Business Services",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "CASH_COLLECTION",
+            "message": "Cash Collection",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "CFC",
+            "message": "CFC",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "CHEQUE_COLLECTION",
+            "message": "Cheque Collection",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "COLLECTION_SUMMARY",
+            "message": "Collection Summary",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "COLLECTION_TOTALS_AND_SUMMARY",
+            "message": "Collection Totals And Summary",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "COMMODITY",
+            "message": "COMMODITY",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "COMMODITY_ID_DUPLICATE",
+            "message": "Duplicate Commodities cant be assigned.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "COMMODITY_ID_REQUIRED",
+            "message": "Commodity is Required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "COMMON_TABLE_NO_RECORD_FOUND",
+            "message": "No Records found",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "CONFIGURED_FIELDS",
+            "message": "Configured Fields",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "CS_COMMON_ROWS_PER_PAGE",
+            "message": "Per Page",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "CS_MYAPPLICATIONS_NO_APPLICATION",
+            "message": "No Application",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "CS_SKIP_CONTINUE",
+            "message": "Skip",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Cabin Construction",
+            "message": "Cabin Construction",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Calculated Rent Breakdown",
+            "message": "Calculated Rent Breakdown",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Calculating Rental Fees",
+            "message": "Calculating Rental Fees",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Calculating advance amount...",
+            "message": "Calculating advance amount...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Cancel",
+            "message": "Cancel",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Cancel Partnership",
+            "message": "Cancel Partnership",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Cancel Payment",
+            "message": "Cancel Payment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Category Name",
+            "message": "Category Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Change Partner",
+            "message": "Change Partner",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Cheque Dishonor",
+            "message": "Cheque Dishonor",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "City",
+            "message": "City",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Clear All",
+            "message": "Clear All",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Clear Filter",
+            "message": "Clear Filter",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Clear Selection",
+            "message": "Clear Selection",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Clear filter to view all demands",
+            "message": "Clear filter to view all demands",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Cleared",
+            "message": "Cleared",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Clearing Document",
+            "message": "Clearing Document",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Click to expand",
+            "message": "Click to expand",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Close",
+            "message": "Close",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Collect Advance",
+            "message": "Collect Advance",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Collect Payment",
+            "message": "Collect Payment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Collected",
+            "message": "Collected",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Collected Amount",
+            "message": "Collected Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Collected Payment",
+            "message": "Collected Payment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Collection Amount",
+            "message": "Collection Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Collection Facilitation Center (CFC)",
+            "message": "Collection Facilitation Center (CFC)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Collection is only allowed from CFC.",
+            "message": "Collection is only allowed from CFC.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Commodities",
+            "message": "Commodities",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Commodities List",
+            "message": "Commodities List",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Commodity Type",
+            "message": "Commodity Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Company",
+            "message": "Company",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Condemned Organ Details",
+            "message": "Condemned Organ Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Configure master data and system settings",
+            "message": "Configure master data and system settings",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Confirm Reversal",
+            "message": "Confirm Reversal",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Construction Type",
+            "message": "Construction Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Consumer Code",
+            "message": "Consumer Code",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Consumer Type",
+            "message": "Consumer Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Create New Demand After Reversal",
+            "message": "Create New Demand After Reversal",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Created",
+            "message": "Created",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Created At",
+            "message": "Created At",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Current Address",
+            "message": "Current Address",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Current Status",
+            "message": "Current Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DATE_OF_BIRTH",
+            "message": "Date of Birth",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DD_PO_CHEQUE_DATE",
+            "message": "DD/PO/Cheque Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DD_PO_NO",
+            "message": "DD/PO/Cheque No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DEONAR_Weighing_Total (₹)",
+            "message": "Deonar Weighing Total (₹)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DEPARTMENT",
+            "message": "DEPARTMENT",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DEPT",
+            "message": "DEPT",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DEPT_APPROVE",
+            "message": "Are you sure you want to Department Approve",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DO NOT press the back button or refresh the page!",
+            "message": "DO NOT press the back button or refresh the page!",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DOCUMENT_HEADER_TEXT",
+            "message": "Document Header Text",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DOC_DATE",
+            "message": "DOC DATE",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "DOC_TYPE",
+            "message": "Doc Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Dashboard",
+            "message": "Dashboard",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Date of Allocation",
+            "message": "Date of Allocation",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Date of Birth",
+            "message": "Date of Birth",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Dates",
+            "message": "Dates",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Dawanwala Name",
+            "message": "Dawanwala Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Death/medical",
+            "message": "Death/medical",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Demand Additional Details",
+            "message": "Demand Additional Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Demand Details",
+            "message": "Demand Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Demand ID",
+            "message": "Demand ID",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Demand Information",
+            "message": "Demand Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Demand Records",
+            "message": "Demand Records",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Demand Reversal",
+            "message": "Demand Reversal",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Demand Type",
+            "message": "Demand Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Demands",
+            "message": "Demands",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Detail(s)",
+            "message": "Detail(s)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Details",
+            "message": "Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Diary Number",
+            "message": "Diary Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Director",
+            "message": "Director",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Dishonor Fee",
+            "message": "Dishonor Fee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Dishonor Fee Demands",
+            "message": "Dishonor Fee Demands",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Dissolve",
+            "message": "Dissolve",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Distant Legal",
+            "message": "Distant Legal",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Distant Transfers",
+            "message": "Distant Transfers",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Distant heir",
+            "message": "Distant heir",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "District",
+            "message": "District",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Document Date",
+            "message": "Document Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Document Number",
+            "message": "Document Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Document Overview",
+            "message": "Document Overview",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Document Type",
+            "message": "Document Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "EFFECTIVE_FROM",
+            "message": "Effective From",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "EFFECTIVE_FROM_REQUIRED",
+            "message": "Effective from is required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "EFFECTIVE_TO",
+            "message": "Effective To",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "EFFECTIVE_TO_MUST_BE_AFTER_EFFECTIVE_FROM",
+            "message": "Effective To' must be after 'Effective From'",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "EMAIL_ADDRESS",
+            "message": "Email Address",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "EMAIL_INVALID",
+            "message": "Invaild Email ID",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "EMAIL_REQUIRED",
+            "message": "Email ID is required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "EMARKET_TENANTS",
+            "message": "Tenants",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ENTER_PARTNER_ADDRESS_INFORMATION",
+            "message": "Enter Partner Address Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ENTER_PARTNER_NAME",
+            "message": "Enter Partner Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ERROR",
+            "message": "ERROR",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ES_COMMON_APPLY",
+            "message": "Apply",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ES_COMMON_CLEAR",
+            "message": "Clear",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ES_COMMON_CLEAR_ALL",
+            "message": "Clear All",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ES_COMMON_CLEAR_SEARCH",
+            "message": "Clear",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ES_COMMON_FILTER_BY",
+            "message": "Filter by",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ES_COMMON_SEARCH",
+            "message": "Search",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ES_COMMON_SEARCH_BY",
+            "message": "Search By",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Edit Tax Head Amounts for New Demand",
+            "message": "Edit Tax Head Amounts for New Demand",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Effective From",
+            "message": "Effective From",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Effective Range",
+            "message": "Effective Range",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Effective To",
+            "message": "Effective To",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Email",
+            "message": "Email",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Email Address",
+            "message": "Email Address",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Enter From Token Number",
+            "message": "Enter From Token Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Enter Number",
+            "message": "Enter Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Enter To Token Number",
+            "message": "Enter To Token Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Enter Weights and Remarks for Condemned Organs",
+            "message": "Enter Weights and Remarks for Condemned Organs",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Enter reason for reversal...",
+            "message": "Enter reason for reversal...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Enter remarks...",
+            "message": "Enter remarks...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Entity Details",
+            "message": "Entity Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Entity Name",
+            "message": "Entity Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Entity PAN",
+            "message": "Entity PAN",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Error calculating advance amount. Please try again.",
+            "message": "Error calculating advance amount. Please try again.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Error fetching bills",
+            "message": "An Error Occurred while fetching bills.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Error loading allotments",
+            "message": "Error loading allotments",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Error loading assets",
+            "message": "Error loading assets",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Error loading license holders",
+            "message": "Error loading license holders",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Exchange",
+            "message": "Exchange",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Exemption Reason",
+            "message": "Exemption Reason",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Expiry Date",
+            "message": "Expiry Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "FEE_COLLECTION",
+            "message": "Fee Collection",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "FEE_COLLECTION_DETAILS(NORMAL_SLAUGHTER)",
+            "message": "Fee Collection Details (Normal Slaughter)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "FIELD_REQUIRED",
+            "message": "This Field is required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "FIT_FOR_SLAUGHTER",
+            "message": "Fit for Slaughter",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "FI_REPORTS_DETAIL",
+            "message": "FI Report Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "FUNCTIONAL_AREA",
+            "message": "Functional Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "FUND",
+            "message": "FUND",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "FUND_CENTRE",
+            "message": "Fund Center",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Failed to fetch allotment data. Cannot generate receipt.",
+            "message": "Failed to fetch allotment data. Cannot generate receipt.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Failed to update payment status",
+            "message": "Failed to update payment status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Fee Structure",
+            "message": "Fee Structure",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Female",
+            "message": "Female",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Fetch Bill",
+            "message": "Fetch Bill",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Filter Dashboard Data",
+            "message": "Filter Dashboard Data",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Filter by",
+            "message": "Filter by",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Filter by Date Range",
+            "message": "Filter by Date Range",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Financial Information",
+            "message": "Financial Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Financial Year",
+            "message": "Financial Year",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "First Name",
+            "message": "First Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Floor",
+            "message": "Floor",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Floor Number",
+            "message": "Floor Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Flow Number",
+            "message": "Flow Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Form",
+            "message": "Form",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Frequently Used",
+            "message": "Frequently Used",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "From Date",
+            "message": "From Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "From Period",
+            "message": "From Period",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "From Token Number",
+            "message": "From Token Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "From date must be before to date",
+            "message": "From date must be before to date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Full Name",
+            "message": "Full Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Functional Area",
+            "message": "Functional Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Fund Center",
+            "message": "Fund Center",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GAWAL_AND_BROKER_DETAILS",
+            "message": "Gawal and Broker Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GAWAL_DETAILS",
+            "message": "Gawal Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GL_CODE",
+            "message": "GL Code",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GODOWN",
+            "message": "GODOWN",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GRAND_TOTAL",
+            "message": "Grand Total",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GRAND_TOTAL_AMOUNT",
+            "message": "Grand Total Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GST Details",
+            "message": "GST Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GST Exempted",
+            "message": "GST Exempted",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GST Number",
+            "message": "GST Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GST Registered",
+            "message": "GST Registered",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GST Registration",
+            "message": "GST Registration",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GST Registration Date",
+            "message": "GST Registration Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GST Registration Type",
+            "message": "GST Registration Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "GSTIN",
+            "message": "GSTIN",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Gender",
+            "message": "Gender",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Generate and view various reports and analytics",
+            "message": "Generate and view various reports and analytics",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Geo Location",
+            "message": "Geo Location",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Godown 1 Area",
+            "message": "Godown 1 Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Godown 2 Area",
+            "message": "Godown 2 Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Godown 3 Area",
+            "message": "Godown 3 Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Godown Area",
+            "message": "Godown Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Grade",
+            "message": "Grade",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Ground Floor",
+            "message": "Ground Floor",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "HOME",
+            "message": "HOME",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "HR_COMMON_CLEAR_SEARCH",
+            "message": "Clear",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Has Loft",
+            "message": "Has Loft",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Has Projection",
+            "message": "Has Projection",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Head",
+            "message": "Head",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Historical Allotments",
+            "message": "Historical Allotments",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "House",
+            "message": "House",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ID",
+            "message": "ID",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "INVENTORY ASSET DETAILS",
+            "message": "इन्वेंटरी एसेट  तपशील",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "IS_ACTIVE_PARTNER",
+            "message": "Is active Partner",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "IS_PRIMARY_COMMODITY",
+            "message": "Is primary commodity",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "IT_DEPT_APPROVE",
+            "message": "IT Dept. Approve",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Identifiers",
+            "message": "Identifiers",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Inactive",
+            "message": "Inactive",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Include License Fee Advance Payment",
+            "message": "Include License Fee Advance Payment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Include Rental Advance Payment",
+            "message": "Include Rental Advance Payment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Incorporation Date",
+            "message": "Incorporation Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Indian Fiscal Year Presets",
+            "message": "Indian Fiscal Year Presets",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Individual",
+            "message": "Individual",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Input Specifications",
+            "message": "Input Specifications",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Inspection Report",
+            "message": "Inspection Report",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Instrument Status",
+            "message": "Instrument Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Intestine",
+            "message": "Intestine",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Invalid file type. Please select a valid file.",
+            "message": "Invalid file type. Please select a valid file.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Inventory_Inbox",
+            "message": "इन्वेंटरी  इनबॉक्स",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Is Blocked",
+            "message": "Is Blocked",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "JOINING_DATE",
+            "message": "Joining Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Kelabhatti Area",
+            "message": "Kelabhatti Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Kidneys",
+            "message": "Kidneys",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "LICENSE_HOLDER",
+            "message": "License Holder/Licensee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "LOADING_BUSINESS_SERVICES",
+            "message": "Loading",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "LOCATION",
+            "message": "LOCATION",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Last Name",
+            "message": "Last Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Ledger View",
+            "message": "Ledger View",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Legacy System References",
+            "message": "Legacy System References",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Legal Transfer",
+            "message": "Legal Transfer",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Legal Transfers",
+            "message": "Legal Transfers",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Licence No.",
+            "message": "Licence No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Allotment Status",
+            "message": "License Allotment Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Fee",
+            "message": "License Fee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Fee Demands",
+            "message": "License Fee Demands",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Fee Status",
+            "message": "License Fee Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Fees",
+            "message": "License Fees",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License From",
+            "message": "License From",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Holder",
+            "message": "License Holder",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Holder Name",
+            "message": "License Holder Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Holders",
+            "message": "License Holders",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License ID",
+            "message": "License ID",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License No",
+            "message": "License No",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License No.",
+            "message": "License No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Number",
+            "message": "License Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Status",
+            "message": "License Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License To",
+            "message": "License To",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "License Type",
+            "message": "License Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Licensee",
+            "message": "Licensee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Licensee ID",
+            "message": "Licensee ID",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Licensee Information",
+            "message": "Licensee Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Licensee Name",
+            "message": "Licensee Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Licenses",
+            "message": "Licenses",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "List View",
+            "message": "List View",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Liver",
+            "message": "Liver",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Loading allotments...",
+            "message": "Loading allotments...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Loading assets...",
+            "message": "Loading assets...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Loading bills...",
+            "message": "Loading bills...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Loading license holders...",
+            "message": "Loading license holders...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Loading tax heads...",
+            "message": "Loading tax heads...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Local Currency",
+            "message": "Local Currency",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Locality",
+            "message": "Locality",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Location Details",
+            "message": "Location Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Loft Area",
+            "message": "Loft Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Loft Construction",
+            "message": "Loft Construction",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Lowering Down",
+            "message": "Lowering Down",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "MARKET_MODULE",
+            "message": "Market Module",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "MARKET_PORTAL",
+            "message": "Market Portal",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "MARKET_SUMMARY_BY_WARD",
+            "message": "Market Summary by Ward",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "MISCELLANEOUS_CHARGE",
+            "message": "Miscellaneous Charge",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_ALLOTMENT_DATE",
+            "message": "ALLOTMENT DATE",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_ALLOTMENT_NUMBER",
+            "message": "ALLOTMENT NUMBER",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_ASSET_NAME",
+            "message": "ASSET NAME",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_Close",
+            "message": "Close",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_EFFECTIVE_FROM",
+            "message": "EFFECTIVE FROM",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_ENTITY_NAME",
+            "message": "Entity Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_FIRST_FLOOR",
+            "message": "First Floor",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_FLOOR_NUMBER",
+            "message": "Floor Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_GROUND_FLOOR",
+            "message": "Ground Floor",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_GST_STATUS",
+            "message": "GST Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_LICENSE_FROM_DATE",
+            "message": "LICENSE FROM DATE",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_LICENSE_NUMBER",
+            "message": "LICENSE NUMBER",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_LICENSE_STATUS",
+            "message": "License Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_LICENSE_TO_DATE",
+            "message": "LICENSE TO DATE",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_LICENSE_TYPE",
+            "message": "LICENSE TYPE",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_MOBILE",
+            "message": "MOBILE",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_OWNERSHIP_TYPE",
+            "message": "OWNERSHIP TYPE",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_SECOND_FLOOR",
+            "message": "Second Floor",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_THIRD_FLOOR",
+            "message": "Third Floor",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ML_USAGE_TYPE",
+            "message": "Usage Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "MOBILE_INVALID",
+            "message": "Please Enter a Vaild Mobile Number.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "MOBILE_NUMBER",
+            "message": "Mobile No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "MOBILE_REQUIRED",
+            "message": "Mobile Required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Male",
+            "message": "Male",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manage CFC operations and transactions",
+            "message": "Manage CFC operations and transactions",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manage and view demand collections",
+            "message": "Manage and view demand collections",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manage asset allotments, renewals, and terminations",
+            "message": "Manage asset allotments, renewals, and terminations",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manage construction permissions and approvals",
+            "message": "Manage construction permissions and approvals",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manage license holder information and profiles",
+            "message": "Manage license holder information and profiles",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manage market information and configurations",
+            "message": "Manage market information and configurations",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manage partnership registrations and changes",
+            "message": "Manage partnership registrations and changes",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manage space/stall structures, amalgamations, subdivisions, and notices",
+            "message": "Manage space/stall structures, amalgamations, subdivisions, and notices",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manage user roles and permissions",
+            "message": "Manage user roles and permissions",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Managing Partner",
+            "message": "Managing Partner",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manual Receipt Details",
+            "message": "Manual Receipt Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Manual Receipt Number",
+            "message": "Manual Receipt Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Market",
+            "message": "Market",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Market Code",
+            "message": "Market Code",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Market Commodity",
+            "message": "Market Commodity",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Market Details",
+            "message": "Market Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Market Grade",
+            "message": "Market Grade",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Market Information",
+            "message": "Market Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Market Licensing",
+            "message": "Market Licensing",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Market Name",
+            "message": "Market Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Market Type",
+            "message": "Market Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Market Type Code",
+            "message": "Market Type Code",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Marketable Type",
+            "message": "Marketable Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Markets",
+            "message": "Markets",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Masters",
+            "message": "Masters",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Meat Weight",
+            "message": "Meat Weight",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Merge shops",
+            "message": "Merge shops",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Middle Name",
+            "message": "Middle Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Miscellaneous Charges",
+            "message": "Miscellaneous Charges",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Mobile",
+            "message": "Mobile",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Mobile Number",
+            "message": "Mobile Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Mode of Slaughter",
+            "message": "Mode of Slaughter",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Modify",
+            "message": "Modify",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Modify the tax amounts as needed for the new demand",
+            "message": "Modify the tax amounts as needed for the new demand",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Monthly Parking Fee",
+            "message": "Monthly Parking Fee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Multiple Legal",
+            "message": "Multiple Legal",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Multiple Stall Legal Transfer",
+            "message": "Multiple Stall Legal Transfer",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Mutton/Beef/Pork Weight",
+            "message": "Mutton / Beef / Pork Weight",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Mutual Exchange",
+            "message": "Mutual Exchange",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "NOC_IT_APPROVE_REF",
+            "message": "Noc/IT Ref No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "NO_COMMODITIES_ADDED",
+            "message": "No Commodities Added",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "NO_DATA_FOUND",
+            "message": "No Data available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "NO_FEE_COLLECTIONS_ADDED",
+            "message": "No Fee Collections Added",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "NO_FI_REPORTS_AVAILABLE",
+            "message": "No Data available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "NO_LINKS_AVAILABLE",
+            "message": "No Links Available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "NO_PARTNERS_ADDED",
+            "message": "No Partners Added",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "NO_TRANSACTIONS_FOUND",
+            "message": "No Transactions Found",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "NO_WARD_SUMMARY_AVAILABLE",
+            "message": "No Ward Summary Available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Name",
+            "message": "Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No",
+            "message": "No",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No Results Found",
+            "message": "No Results Found",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No allotment history available",
+            "message": "No allotment history available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No allotments found",
+            "message": "No allotments found",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No asset specifications available",
+            "message": "No asset specifications available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No assets found",
+            "message": "No assets found",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No bills found for this service",
+            "message": "No bills found for this service",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No commodities registered",
+            "message": "No commodities registered",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No data available",
+            "message": "No data available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No demand records available",
+            "message": "No demand records available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No demands found for the selected date range",
+            "message": "No demands found for the selected date range",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No future periods available for advance payment",
+            "message": "No future periods available for advance payment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No license holders found",
+            "message": "No license holders found",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No market details available",
+            "message": "No market details available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No partners registered",
+            "message": "No partners registered",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No records found matching your search",
+            "message": "No records found matching your search",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No results to display !",
+            "message": "No results to display!",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No specifications configured",
+            "message": "No specifications configured",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No timeline data available",
+            "message": "No timeline data available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "No workflow details found",
+            "message": "No workflow details found",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Nominee Aadhaar Number",
+            "message": "Nominee Aadhaar Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Nominee Details",
+            "message": "Nominee Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Nominee Gender",
+            "message": "Nominee Gender",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Nominee Mobile Number",
+            "message": "Nominee Mobile Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Nominee Name",
+            "message": "Nominee Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Nominee Relation",
+            "message": "Nominee Relation",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Nominee Title",
+            "message": "Nominee Title",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Not Allotted",
+            "message": "Not Allotted",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Not Booked",
+            "message": "Not Booked",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Number of Bills",
+            "message": "Number of Bills",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "OFFICE",
+            "message": "OFFICE",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Old Allotment No.",
+            "message": "Old Allotment No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Old Allotment Number",
+            "message": "Old Allotment Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Old License No.",
+            "message": "Old License No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Old License Number",
+            "message": "Old License Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Only reverse the current demand without creating a new one",
+            "message": "Only reverse the current demand without creating a new one",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Open",
+            "message": "Open",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Opinion updated successfully",
+            "message": "Opinion updated successfully",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Other",
+            "message": "Other",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Other Organs",
+            "message": "Other Organs",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Outstanding",
+            "message": "Outstanding",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Overall Demand Status",
+            "message": "Overall Demand Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Overview",
+            "message": "Overview",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Owner",
+            "message": "Owner",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Ownership Type",
+            "message": "Ownership Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PAN",
+            "message": "PAN",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PAN Number",
+            "message": "PAN Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PAN_INVALID",
+            "message": "Invaild PAN Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PAN_NUMBER",
+            "message": "PAN Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PAN_REQUIRED",
+            "message": "PAN Number is Required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PARTNERSHIP_SHARES_COMPLETE",
+            "message": "Partnership Shares complete.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PARTNER_GENDER",
+            "message": "Partner Gender",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PARTNER_NAME",
+            "message": "Partner Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PARTNER_NAME_INVALID",
+            "message": "Invaild partner name.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PARTNER_NAME_REQUIRED",
+            "message": "Partner Name is required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PARTNER_ROLE",
+            "message": "Partner Role",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PARTNER_TITLE",
+            "message": "Partner Title",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PARTY_NAME",
+            "message": "Party Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PAYMENTS",
+            "message": "PAYMENTS",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PAYMENT_COLLECT_LABEL",
+            "message": "Payment Collection",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PAYMENT_MODE",
+            "message": "PAYMENT_MODE",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PERMISSION",
+            "message": "PERMISSION",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PIN Code",
+            "message": "PIN Code",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PLEASE_WAIT",
+            "message": "Please Wait",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "POSTING_DATE",
+            "message": "Posting Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "POSTING_KEY",
+            "message": "Posting Key",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "PRIMARY_COMMODITY",
+            "message": "Primary Commodity",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Paid",
+            "message": "Paid",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Paid By Details",
+            "message": "Paid By Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Partner",
+            "message": "Partner",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Partners",
+            "message": "Partners",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Partners List",
+            "message": "Partners List",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Partnership",
+            "message": "Partnership",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Partnership Management",
+            "message": "Partnership Management",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Partnership Type",
+            "message": "Partnership Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Pay for future rental periods in advance",
+            "message": "Pay for future rental periods in advance",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Payer Information",
+            "message": "Payer Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Payer Mobile Number",
+            "message": "Payer Mobile Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Payer Name",
+            "message": "Payer Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Payment Information",
+            "message": "Payment Information",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Payment Mode",
+            "message": "Payment Mode",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Payment Mode Details (For Cheque & Card)",
+            "message": "Payment Mode Details (For Cheque & Card)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Payment Processing",
+            "message": "Payment Processing",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Payment Status",
+            "message": "Payment Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Pedhi Area",
+            "message": "Pedhi Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Penalty Fee",
+            "message": "Penalty Fee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Penalty Fee Demands",
+            "message": "Penalty Fee Demands",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Penalty Fees",
+            "message": "Penalty Fees",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Pending",
+            "message": "Pending",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Pending Amount",
+            "message": "Pending Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Period",
+            "message": "Period",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Period From",
+            "message": "Period From",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Period To",
+            "message": "Period To",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Permanent Address",
+            "message": "Permanent Address",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Permission & Construction",
+            "message": "Permission & Construction",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Permission Type",
+            "message": "Permission Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Person Role",
+            "message": "Person Role",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Please provide a detailed reason for this reversal",
+            "message": "Please provide a detailed reason for this reversal",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Please select both from and to dates",
+            "message": "Please select both from and to dates",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Please wait while we process your transaction...",
+            "message": "Please wait while we process your transaction...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Primary Commodity",
+            "message": "Primary Commodity",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Primary Contact Details",
+            "message": "Primary Contact Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Print License",
+            "message": "Print License",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Print Receipt",
+            "message": "Print Receipt",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Processing...",
+            "message": "Processing...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Projection Area",
+            "message": "Projection Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Quick Access",
+            "message": "Quick Access",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Quick Actions",
+            "message": "Quick Actions",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "RECEIPTS_DETAIL",
+            "message": "Receipts Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "RECEIPT_NO",
+            "message": "Receipt Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "REFERENCE_NO",
+            "message": "Reference No",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "REMAINING_SHARE",
+            "message": "Remaining Share",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "REMARKS",
+            "message": "REMARKS",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "REMOVE_COMMODITY",
+            "message": "Remove commodity",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "REMOVE_PARTNER",
+            "message": "Remove partner",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "REQUIRED_TAX_HEAD_AMOUNT",
+            "message": "Tax Head Amount is Required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "ROOM",
+            "message": "ROOM",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Reason",
+            "message": "Reason",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Reason is required",
+            "message": "Reason is required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Receipt Number",
+            "message": "Receipt Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Refine search (min 2 chars)",
+            "message": "Refine search (min 2 chars)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Refresh",
+            "message": "Refresh",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Refreshing...",
+            "message": "Refreshing...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Register Partnership",
+            "message": "Register Partnership",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Registered",
+            "message": "Registered",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Registered Address",
+            "message": "Registered Address",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Registration No",
+            "message": "Registration No",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Registration Number",
+            "message": "Registration Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Remaining",
+            "message": "Remaining",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Remarks",
+            "message": "Remarks",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Removal Fee (₹)",
+            "message": "Removal Fee (₹)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Rent From",
+            "message": "Rent From",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Rent Status",
+            "message": "Rent Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Rent To",
+            "message": "Rent To",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Rent calculation not available",
+            "message": "Rent calculation not available",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Rent, license, penalty, and dishonor fee demands",
+            "message": "Rent, license, penalty, and dishonor fee demands",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Rental Demand",
+            "message": "Rental Demand",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Rental Fee",
+            "message": "Rental Fee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Rental Fee Demands",
+            "message": "Rental Fee Demands",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Rental Fees",
+            "message": "Rental Fees",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Repairs",
+            "message": "Repairs",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Replace Item",
+            "message": "Replace Item",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Reports",
+            "message": "Reports",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Retire",
+            "message": "Retire",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Retry",
+            "message": "Retry",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Reversal Options",
+            "message": "Reversal Options",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Review the demand details and confirm the reversal operation",
+            "message": "Review the demand details and confirm the reversal operation",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Role",
+            "message": "Role",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Rolling Shutter",
+            "message": "Rolling Shutter",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SAC Code",
+            "message": "SAC Code",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SAP Accounting Assignment",
+            "message": "SAP Accounting Assignment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SEARCH",
+            "message": "SEARCH",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SEARCHING",
+            "message": "SEARCHING",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SEARCH_FI_REPORTS",
+            "message": "Search",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SEARCH_RECEIPTS",
+            "message": "Search Receipts",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SELECTED_ALLOTMENT",
+            "message": "Select Allotment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SELECTED_ASSET",
+            "message": "selected Asset",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SELECTED_LICENSE_HOLDER",
+            "message": "Selected Licensee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SELECT_ALLOTMENT",
+            "message": "Select Allotment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SELECT_ASSET",
+            "message": "Select Asset",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SELECT_BUSINESS_SERVICE",
+            "message": "Select a Business Service",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SELECT_LICENSE_HOLDER",
+            "message": "Select License Holder/Licensee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SELECT_TAX_PERIOD",
+            "message": "Select Tax Period",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SHARE_PERCENTAGE",
+            "message": "Share Percentage",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SHOP",
+            "message": "SHOP",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SLA",
+            "message": "SLA",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SNO",
+            "message": "S No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SPACE",
+            "message": "SPACE",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "STALL",
+            "message": "STALL",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "SUBMITTING",
+            "message": "SUBMITTING",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Sanction Number",
+            "message": "Sanction Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Search Results",
+            "message": "Search Results",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Search allotments...",
+            "message": "Search allotments...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Search allotments... (min 3 characters)",
+            "message": "Search allotments... (min 3 characters)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Search assets...",
+            "message": "Search assets...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Search license holders...",
+            "message": "Search license holders...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Searching allotments...",
+            "message": "Searching allotments...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Searching...",
+            "message": "Searching...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Select Advance Period Range",
+            "message": "Select Advance Period Range",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Select An Option",
+            "message": "Select An Option",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Select From Period",
+            "message": "Select From Period",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Select License/Allotment",
+            "message": "Select License/Allotment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Select Opinion",
+            "message": "Select Opinion",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Select Opinion to Apply",
+            "message": "Select Opinion to Apply",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Select Permission & Construction Type",
+            "message": "Select Permission & Construction Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Select To Period",
+            "message": "Select To Period",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Selected",
+            "message": "Selected",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Serial Number",
+            "message": "Serial Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Share %",
+            "message": "Share %",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Shop Commodities",
+            "message": "Shop Commodities",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Shop Name",
+            "message": "Shop Name",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Shop No.",
+            "message": "Shop No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Shop Number",
+            "message": "Shop Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Shopkeeper Transfer Fee",
+            "message": "Shopkeeper Transfer Fee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Shopkeeper assigned successfully",
+            "message": "Shopkeeper assigned successfully",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Show Booked Slaughter List",
+            "message": "Show Booked Slaughter List",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Showing demands from",
+            "message": "Showing demands from",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Signatories",
+            "message": "Signatories",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Slaughter Booking Status",
+            "message": "Slaughter Booking Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Slaughter Fee (₹)",
+            "message": "Slaughter Fee (₹)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Slaughter by Licensee",
+            "message": "Slaughter by Licensee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Society",
+            "message": "Society",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Special G/L Ind.",
+            "message": "Special G/L Ind.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Specifications and Rent Breakdown",
+            "message": "Specifications and Rent Breakdown",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Spleen",
+            "message": "Spleen",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Split shop",
+            "message": "Split shop",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Stallage Area",
+            "message": "Stallage Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "State",
+            "message": "State",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Status",
+            "message": "Status",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Stomach",
+            "message": "Stomach",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Street",
+            "message": "Street",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Subdivision",
+            "message": "Subdivision",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Sublet Transfer",
+            "message": "Sublet Transfer",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Submitted",
+            "message": "Submitted",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TAN Number",
+            "message": "TAN Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TAX_HEAD_AMOUNTS",
+            "message": "Tax Head Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TAX_PERIOD",
+            "message": "Period",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TAX_PERIOD_REQUIRED",
+            "message": "Period is Required",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT",
+            "message": "Total Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT_CASH",
+            "message": "Total Amount In Cash",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT_CHEQUE",
+            "message": "Total Amount in Cheque",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT_IN_WORDS",
+            "message": "Total Amount in Words",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT_POSTAL_ORDER",
+            "message": "Total Amount of Postal Order",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT_POS_MACHINE",
+            "message": "Total Amount of POS Machine Collection",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_NO_OF_RECEIPTS",
+            "message": "Total No of Receipts",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_NO_OF_RECEIPTS_ABOVE_5000",
+            "message": "Total No of Receipts Above 5000",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_NO_OF_RECEIPTS_REVERSED",
+            "message": "Total No of Receipts Reversed",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_NUMBER_OF_CHEQUES",
+            "message": "Total Number of Cheques",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_PARTNERS",
+            "message": "Total Partners",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_RECEIPTS",
+            "message": "Total Receipts",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_SHARE_EXCEEDS_100",
+            "message": "Total Share can be more than 100%.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_SHARE_EXCEEDS_100_PERCENT",
+            "message": "Total Share Exceeds 100%",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_SHARE_LESS_THAN_100_PERCENT",
+            "message": "Total Share Less than 100%",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_SHARE_PERCENTAGE",
+            "message": "Total Share percentage",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TOTAL_WEIGHT",
+            "message": "Total Weight",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TRANSACTION_NUMBER",
+            "message": "TRANSACTION NUMBER",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TRY_ADJUSTING_FILTERS",
+            "message": "Try Adjusting Fliter",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "TX.EMARKET_LICENSE_FEES",
+            "message": "License Fee",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Tax",
+            "message": "Tax",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Tax Amount",
+            "message": "Tax Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Tax Head",
+            "message": "Tax Head",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Tax Head Breakdown",
+            "message": "Tax Head Breakdown",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Tax Period",
+            "message": "Tax Period",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Tax Period From",
+            "message": "Tax Period From",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Tax Period To",
+            "message": "Tax Period To",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Testis",
+            "message": "Testis",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Text",
+            "message": "Text",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "The demand has been successfully reversed",
+            "message": "The demand has been successfully reversed",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "The page will refresh automatically once the payment is processed.",
+            "message": "The page will refresh automatically once the payment is processed.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Third party",
+            "message": "Third party",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Time Period",
+            "message": "Time Period",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Timeline",
+            "message": "Timeline",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Title",
+            "message": "Title",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "To Date",
+            "message": "To Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "To Period",
+            "message": "To Period",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "To Token Number",
+            "message": "To Token Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Amount",
+            "message": "Total Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Amount Due",
+            "message": "Total Amount Due",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Amount Paid",
+            "message": "Total Amount Paid",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Area",
+            "message": "Total Area",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Bill Amount",
+            "message": "Total Bill Amount",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Monthly Rent",
+            "message": "Total Monthly Rent",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Number of active licensees",
+            "message": "Total Number of active licensees",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Number of active markets",
+            "message": "Total Number of active markets",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Number of alloted assets",
+            "message": "Total Number of alloted assets",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Number of assets",
+            "message": "Total Number of assets",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Outstanding",
+            "message": "Total Outstanding",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Outstanding Demands",
+            "message": "Total Outstanding Demands",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Payment Collected",
+            "message": "Total Payment Collected",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Records",
+            "message": "Total Records",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total Slaughter Fee (₹)",
+            "message": "Total Slaughter Fee (₹)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total outstanding demands across all types",
+            "message": "Total outstanding demands across all types",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Total payment collected across all types",
+            "message": "Total payment collected across all types",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Transaction Date",
+            "message": "Transaction Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Transaction Number",
+            "message": "Transaction Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Transfer Fees",
+            "message": "Transfer Fees",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Transfer Type",
+            "message": "Transfer Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Transfers",
+            "message": "Transfers",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Trotters",
+            "message": "Trotters",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Trust",
+            "message": "Trust",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Try a different search term",
+            "message": "Try a different search term",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Type at least 2 characters to search",
+            "message": "Type at least 2 characters to search",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Type at least 3 characters to search",
+            "message": "Type at least 3 characters to search",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "USER_ID",
+            "message": "USER_ID",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Udyam Number",
+            "message": "Udyam Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Unregistered",
+            "message": "Unregistered",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Unsold Animal Fee (Trader)",
+            "message": "Unsold Animal Fee (Trader)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Updated At",
+            "message": "Updated At",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Updating...",
+            "message": "Updating...",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Usage Type",
+            "message": "Usage Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "User Roles",
+            "message": "User Roles",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "User Type",
+            "message": "User Type",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Uterus",
+            "message": "Uterus",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Vide AC MKT Number",
+            "message": "Vide AC MKT Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Vide AC Market Date",
+            "message": "Vide AC Market Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Vide AC Market No.",
+            "message": "Vide AC Market No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Vide JC MKT Number",
+            "message": "Vide JC MKT Number",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Vide JC Market Date",
+            "message": "Vide JC Market Date",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Vide JC Market No.",
+            "message": "Vide JC Market No.",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "View Allotment Details",
+            "message": "View Allotment Details",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "View Demands",
+            "message": "View Demands",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "View Payments",
+            "message": "View Payments",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "View and manage collected payments",
+            "message": "View and manage collected payments",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "WARD",
+            "message": "WARD",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "WELCOME_TO_MARKET_MANAGEMENT_SYSTEM",
+            "message": "Welcome to Market Rental Management System",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "WF_INV_SERVICESS_ACTION_IT_DEPT_APPROVE",
+            "message": "IT Dept. Approve",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "WF_INV_SERVICESS_ACTION_RAISE_REQUEST",
+            "message": "Raise Request",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "WORKS_ACTIONS",
+            "message": "Actions",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Weight (kg)",
+            "message": "Weight (kg)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "YOU HAVE SAVED THE INSPECTION DATA REPORT SUCCESSFULLY",
+            "message": "You have saved the inspection data report successfully",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "YOU HAVE SAVED THE INSPECTION DATA REPORT SUCCESSFULLY FOR THIS ARRIVAL UUID",
+            "message": "You have saved the inspection data report successfully for this Arrival UUID",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Year of Record",
+            "message": "Year of Record",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Yes",
+            "message": "Yes",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "Zone",
+            "message": "Zone",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "period(s) for advance payment",
+            "message": "period(s) for advance payment",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "record(s)",
+            "message": "record(s)",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        },
+        {
+            "code": "to",
+            "message": "to",
+            "module": "rainmaker-common",
+            "locale": "en_IN"
+        }
+    ]
+}

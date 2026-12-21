@@ -1,0 +1,1342 @@
+{
+  "messages": [
+    {
+      "code": "APPEAL_ORDER_DISPATCH_NUMBER",
+      "message": "Appeal Order Dispatch Number",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "CASE_CHARGESHEET_FFDE",
+      "message": "Case Chargesheet",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "CASE_CHARGESHEET_SDE",
+      "message": "Case Chargesheet",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DE_APPEAL_STAGE",
+      "message": "Appeal Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DE_COMPLETED",
+      "message": "DE Completed",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DE_FINAL_STAGE",
+      "message": "Final Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DE_HEARING_STAGE",
+      "message": "Hearing Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DE_INITIAL_STAGE",
+      "message": "Initial Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DE_PUNISHMENT_STAGE",
+      "message": "Punishment Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DE_REPORT_STAGE",
+      "message": "Report Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DE_REVIEW_STAGE",
+      "message": "Review Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DISPATCH_DETAILS",
+      "message": "Dispatch Details",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_78_REPORT_DISPATCH_DATE",
+      "message": "7.8 Report Dispatch Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_78_REPORT_DISPATCH_NO",
+      "message": "7.8 Report Dispatch No.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ADD_IO_EO",
+      "message": "Add IO/EO",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_APPOINTMENT_DATE",
+      "message": "Appointment Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_APPOINTMENT_NUMBER",
+      "message": "Appointment Number",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_APPOINTMENT_ORDER",
+      "message": "Appointment Order",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ASSIGNMENT_END_DATE",
+      "message": "Assignment End Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ASSIGNMENT_START_DATE",
+      "message": "Assignment Start Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ASSIGN_DATE",
+      "message": "Assign Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_AUTHORIZED_BY",
+      "message": "Authorized By",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_BREACHOFANYOTHERRULES",
+      "message": "Breach of Any Other Rules",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_BREACHOFMUNICIPALCONDUCTRULEMC",
+      "message": "Breach of Municipal Conduct Rule (MC)",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_BREACHOFPENSIONRULE",
+      "message": "Breach of Pension Rule",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_DESIGNATION_OF_APPEAL_AUTHORITY",
+      "message": "Designation of Appeal Authority",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_DE_ENQUIRY_NUMBER",
+      "message": "DE Enquiry Number",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_DE_SUBJECT_FOR_TYPE_HINT",
+      "message": "This subject will be saved for the {{orderType}} enquiry. Change it before creating the other enquiry type if its subject is different.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_DE_TYPE_REQUIRED",
+      "message": "Please select SDE or FFDE.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_DE_TYPE_SDE_FFDE",
+      "message": "Enquiry Type (SDE / FFDE)",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_Designation_of_Sanctioning_Authority",
+      "message": "Designation of Sanctioning Authority",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EDITABLE",
+      "message": "Editable",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EDIT_EMPLOYEE",
+      "message": "Edit Employee",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EENQUIRY_NUMBER_TYPE",
+      "message": "Enquiry Number Type",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMPLOYEE_CODE_PLACEHOLDER",
+      "message": "Employee Code",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_ADDED_FAILED",
+      "message": "Employee addition failed",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_ADDED_SUCCESS",
+      "message": "Employee added successfully",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_ALREADY_CHARGED",
+      "message": "This employee is already added as a Charged Employee. The same employee cannot be added as both a Charged Employee and an IO/EO.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_ALREADY_IO_EO",
+      "message": "This employee is already added as an IO/EO. Please select a different employee code.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_CODE_INVALID",
+      "message": "Employee code is invalid",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_CODE_LENGTH",
+      "message": "Employee code must be 7 characters long",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_CODE_NOT_FOUND",
+      "message": "Searched Employee Code Does Not Exist!!",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ADD_NOTE",
+      "message": "Enter the employee's SAP code. Only employees who are in SAP can be added. If they are already registered you can move them to the Enquiry Department; otherwise they register themselves with this code first.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ADD_SAP_RECORD",
+      "message": "Add SAP Record",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_AFTER_REGISTER",
+      "message": "After they register, use Add Employee again with the same code to set their department, designation, role and zone.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ALL_ROLES",
+      "message": "All Roles",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ALREADY_IN_DEPT",
+      "message": "Already in the Enquiry Department. Continue to update their details.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_CHANGE_CODE",
+      "message": "Change Code",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_CLOSE",
+      "message": "Close",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_CONTINUE",
+      "message": "Continue",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_COPY_LINK",
+      "message": "Copy Link",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_CURRENT_DEPT",
+      "message": "Current Department",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ENGLISH_NAME",
+      "message": "Name (In English)",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ENQ_NOTE",
+      "message": "Only the department, designation and E-Binder roles can be changed here. Roles of other modules are kept as they are.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ENQ_SUBTITLE",
+      "message": "Employees of the Enquiry Department. Update their department, designation and E-Binder roles",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ERR_ENGLISH_NAME",
+      "message": "Enter the name in English letters only",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ERR_ROLE",
+      "message": "Select at least one role",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_FIND",
+      "message": "Find",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_LEAVING_DEPT",
+      "message": "After saving, this employee will no longer be listed here because they will not be in the Enquiry Department.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_LINK_COPIED",
+      "message": "Link copied",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_LOADING",
+      "message": "Loading...",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_LOOKUP_FAILED",
+      "message": "Could not look up this employee code. Please try again.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_NOT_IN_SAP",
+      "message": "No SAP record found for this code. Add the SAP record below; the employee can then register with this code.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_NOT_REGISTERED",
+      "message": "Found in SAP but not registered yet. Ask the employee to register with their SAP code using this link:",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_NO_ROLE",
+      "message": "No E-Binder Role",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_NO_WARDS",
+      "message": "No wards for this zone",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ONLY_SAP",
+      "message": "This employee code is not in SAP. Only employees who are in SAP can be added. Please get the employee added in SAP first.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_OR_SEND_LINK",
+      "message": "Or send the employee this link to register themselves:",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_OWN_ROLES",
+      "message": "You cannot change your own roles.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTER",
+      "message": "Register",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTERED_DONE",
+      "message": "Registered. The employee signs in with code {{code}}: on the login page they choose Forgot Password and set their password with the OTP sent to {{mobile}}.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTERED_MOVE",
+      "message": "Registered. Continue to move them to the Enquiry Department and set their designation, role and zone.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTERING",
+      "message": "Registering...",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTER_FAILED",
+      "message": "Could not register the employee. Please try again.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_REGISTER_HERE",
+      "message": "Found in SAP but not registered yet. Register them here: a login is created in the Enquiry Department with the details below.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ROLES",
+      "message": "E-Binder Roles",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_SAP_ADDED",
+      "message": "SAP record added. Ask the employee to register with their SAP code using this link:",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_SEARCHING",
+      "message": "Searching...",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_SELECT_ZONE_FIRST",
+      "message": "Select a zone first",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_SHOWING",
+      "message": "Showing {{from}}–{{to}} of {{total}} Employees",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EMP_MASTER_ZONE_SAVE_FAILED",
+      "message": "Department, designation and roles were saved, but the zone / ward could not be saved. Please try again.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ENQUIRY_OFFICER",
+      "message": "Enquiry Officer",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ENQUIRY_OFFICER_NAME",
+      "message": "Enquiry Officer Name",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ENQUIRY_ORDER_TYPE",
+      "message": "Enquiry Order Type",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ENQUIRY_Officer_Designation",
+      "message": "Enquiry Officer Designation",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ERROR_DESCRIPTION",
+      "message": "Something went wrong while loading this page. Please try again.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ERROR_TITLE",
+      "message": "Something went wrong",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ERROR_VIEWING_CASE_DETAILS",
+      "message": "Error viewing case details: {{message}}",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EXTENSION_PERIOD_RANGE_ERROR",
+      "message": "Must be between 0 and 99",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EXT_ASKED_DATE",
+      "message": "Extension Asked Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EXT_GRANT_DATE",
+      "message": "Extension Grant Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EXT_GRANT_STATUS",
+      "message": "Extension Grant Status",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_EXT_PERIOD",
+      "message": "Extension Period",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_FETCHING_CODE",
+      "message": "Fetching code...",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_FETCHING_EMP_DETAILS",
+      "message": "Fetching employee details...",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_HEARING_DATE",
+      "message": "Hearing Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_HEARING_REMARK",
+      "message": "Hearing Remark",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_INVALID_DATE_FORMAT",
+      "message": "Invalid date format",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_IO_EO_DETAILS",
+      "message": "IO/EO Details",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_LEQ_CONCLUDED",
+      "message": "Concluded",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_LEQ_NO_LIVE_CASES",
+      "message": "No live cases imported yet. Use \"Upload Live Cases\" to add them.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_LEQ_NO_MATCHING_CASES",
+      "message": "No cases match your search.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_LEQ_PENDING",
+      "message": "Pending",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_LEQ_SEARCHING",
+      "message": "Loading…",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_LEQ_SEARCH_ERROR",
+      "message": "Service error",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_LEQ_TRY",
+      "message": "Try",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_LOADING",
+      "message": "Loading...",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_MAX_CHARACTERS_ALLOWED",
+      "message": "Maximum {{maxLength}} characters allowed",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_MOBILE_NUMBER",
+      "message": "Mobile Number",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_MORE",
+      "message": "more",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_NAME_OF_APPEAL_AUTHORITY",
+      "message": "Name of Appeal Authority",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_NO",
+      "message": "No",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_NO_78_ORDER_RECORDED",
+      "message": "No 7.8 Order recorded",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ORDER_TYPE_HINT",
+      "message": "Kindly select the order type to proceed.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_PO_REPORT_DELAY_DAYS",
+      "message": "Delay from Final Hearing Date to PO Report Date (days)",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_PRESENTING_OFFICER",
+      "message": "Presenting Officer",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_PRIMARY_ENQUIRY_QUESTION",
+      "message": "Do you want to go for Primary Enquiry?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_PUNISHABLEUNDERMMCACT",
+      "message": "Punishable under MMC Act",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_PUNISHMENT_DETAILS",
+      "message": "Punishment Details",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_PUNISHMENT_ORDER_DATE",
+      "message": "Punishment Order Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_READONLY",
+      "message": "Readonly",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REASON",
+      "message": "Reason",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REMOVE_ACKNOWLEDGE_CONFIRM",
+      "message": "Are you sure you want to remove this acknowledge entry?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REMOVE_DISPATCH_CONFIRM",
+      "message": "Are you sure you want to remove this dispatch entry?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REMOVE_EXTENSION_CONFIRM",
+      "message": "Are you sure you want to remove this extension entry?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REMOVE_REPLY_CONFIRM",
+      "message": "Are you sure you want to remove this reply entry?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REMOVE_REVIEW_CONFIRM",
+      "message": "Are you sure you want to remove this review entry?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_RETRY_BUTTON",
+      "message": "Retry",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVERSE_CLOSURE",
+      "message": "Reverse Closure",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVERSE_CLOSURE_CONFIRM",
+      "message": "Reverse this closure and reopen the case?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVERSE_CLOSURE_FAILED",
+      "message": "Failed to reverse closure.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVERSE_CLOSURE_SUCCESS",
+      "message": "Closure reversed. Case reopened.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVIEW_APPOINTMENT_SANCTION_DATE",
+      "message": "Review Appointment Sanction Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVIEW_APPROVAL",
+      "message": "Review Approval",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVIEW_DATE",
+      "message": "Review Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVIEW_DISPATCH_APPROVAL",
+      "message": "Review Dispatch Approval",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVIEW_NUMBER",
+      "message": "Review Number",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVIEW_SANCTION",
+      "message": "Review Sanction",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_REVIEW_SANCTION_DATE",
+      "message": "Review Sanction Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_CHIEF_ENQUIRY_OFFICER",
+      "message": "Chief Enquiry Officer",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_EBE_ADDCHARGESHEET_USER",
+      "message": "Charge Sheet User",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_EBE_DEPT_USER",
+      "message": "Enquiry Department User",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_EBE_DE_USER",
+      "message": "Departmental Enquiry User",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_EBE_PE_USER",
+      "message": "Preliminary Enquiry User",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_EBE_REP_VIEW",
+      "message": "EBE Report Viewer",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_ENQUIRY_OFFICER",
+      "message": "Enquiry Officer",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_EO_OFFICER",
+      "message": "EO Officer",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_LEVEL_1A_OFFICER",
+      "message": "Level 1A Officer",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_LEVEL_1_OFFICER",
+      "message": "Level 1 Officer",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_LEVEL_2_OFFICER",
+      "message": "Level 2 Officer",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_ROLE_LEVEL_3_OFFICER",
+      "message": "Level 3 Officer",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_ACTION_FAILED",
+      "message": "The action could not be done.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_APPROVALS_CARD_LINK",
+      "message": "SAP Approvals",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_APPROVALS_SUBTITLE",
+      "message": "Review DE records before they are sent to SAP.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_APPROVALS_TITLE",
+      "message": "SAP Approvals",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_AUTHORISE",
+      "message": "Authorise",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_AUTHORISED_BY",
+      "message": "Authorised",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_AUTHORISE_TEXT",
+      "message": "You authorise this record. It will be sent to SAP.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_AUTHORISE_TITLE",
+      "message": "Authorise this record?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_ACTIONS",
+      "message": "Actions",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_APPROVAL",
+      "message": "Verified / authorised by",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_CREATED",
+      "message": "Created",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_DE",
+      "message": "DE number",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_EVENT",
+      "message": "Record",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_COL_STATUS",
+      "message": "Status",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_CONFIRM",
+      "message": "Confirm",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_EMPTY",
+      "message": "No records here.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_LOAD_FAILED",
+      "message": "The SAP records could not be loaded.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_REASON",
+      "message": "Reason",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_REASON_HINT",
+      "message": "Why is it rejected?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_REJECT",
+      "message": "Reject",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_REJECTED_BY",
+      "message": "Rejected",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_REJECT_TITLE",
+      "message": "Reject this record?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_SAME_PERSON",
+      "message": "You verified this record, so another officer must authorise it.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_TAB_ALL",
+      "message": "All",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_TAB_REJECTED",
+      "message": "Rejected",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_TAB_SENT",
+      "message": "Sent to SAP",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_TAB_WAITING",
+      "message": "Waiting",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_VERIFIED_BY",
+      "message": "Verified",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_VERIFY",
+      "message": "Verify",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_VERIFY_TEXT",
+      "message": "You confirm that the data to be sent to SAP is correct. A Level 1 or Level 1A officer must still authorise it.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_VERIFY_TITLE",
+      "message": "Verify this record?",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_VIEW",
+      "message": "View data",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_VIEW_TITLE",
+      "message": "Data to be sent to SAP",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAP_WORKING",
+      "message": "Please wait…",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAVE",
+      "message": "Save",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SAVING",
+      "message": "Saving...",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SEARCH",
+      "message": "Search",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SUBMISSION_TYPE",
+      "message": "Submission Type",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_SUB_DEPARTMENT",
+      "message": "Sub Department",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_WF_ACTION_NOT_ALLOWED",
+      "message": "This action could not be completed for the selected employee. The case may already be processed or is not in a state that allows this step. Please refresh the page and try again.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_WRITTEN_STATEMENT_DATE",
+      "message": "Written Statement Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_YES",
+      "message": "Yes",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EMPLOYEE_EXTENSION_FFDE",
+      "message": "Employee Extension (FFDE)",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EMPLOYEE_EXTENSION_SDE",
+      "message": "Employee Extension (SDE)",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "FIRST_APPROVAL_FFDE",
+      "message": "First Approval",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PE_APPROVAL_STAGE",
+      "message": "Approval Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PE_ASSESSMENT_STAGE",
+      "message": "Assessment Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PE_COLLECTION_STAGE",
+      "message": "Collection Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PE_COMPLETED",
+      "message": "PE Completed",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PE_INITIAL_STAGE",
+      "message": "Initial Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PE_REPORT_STAGE",
+      "message": "Report Stage",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PUNISHMENT_DESCRIPTION",
+      "message": "Punishment Description",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PUNISHMENT_ORDER_SERVING_DATE",
+      "message": "Punishment Order Serving Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REPORT_78_DISPATCH",
+      "message": "7.8 Report Dispatch Details",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REPORT_78_DISPATCH_DATE",
+      "message": "Date of Dispatch",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REPORT_78_DISPATCH_NUMBER",
+      "message": "Dispatch No.",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REPORT_78_DISPATCH_SAVED",
+      "message": "7.8 Report Dispatch Details saved",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REPORT_VERIFICATION_FFDE",
+      "message": "Report Verification",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REVIEW_APPOINTMENT_DATE",
+      "message": "Review Appointment Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REVIEW_AUTHORITY_DESIGNATION",
+      "message": "Review Authority Designation",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REVIEW_AUTHORITY_NAME",
+      "message": "Review Authority Name",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REVIEW_DISPATCH_APPROVAL",
+      "message": "Review Dispatch Approval",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REVIEW_DISPATCH_DATE",
+      "message": "Review Dispatch Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REVIEW_HEARING",
+      "message": "Review Hearing",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REVIEW_HEARING_DATE",
+      "message": "Review Hearing Date",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REVIEW_HEARING_DESCRIPTION",
+      "message": "Review Hearing Description",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REVIEW_HEARING_REMARK",
+      "message": "Review Hearing Remark",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "WF_DE_SERVICE_ACTION_REMARKS_DEPT",
+      "message": "Remarks from Enquiry Department (SDE)",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "WF_HEARING_ALL_SUCCESS",
+      "message": "Hearing saved for {{count}} employees",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "WF_HEARING_PARTIAL_FAILURE",
+      "message": "Hearing saved for {{successCount}} of {{total}} employees - failed for {{failedCodes}}",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "WF_PE_SERVICE_ACTION_EVIDENCE_COLLECTION_SDE_EXTENSION",
+      "message": "Evidence Collection Extension",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "WF_SERVICE_STATUS_REVIEW",
+      "message": "7.8 Order",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    }
+  ]
+}

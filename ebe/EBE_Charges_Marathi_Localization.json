@@ -1,0 +1,254 @@
+[
+  {
+    "code": "EBE_CHARGE_3",
+    "message": "महानगरपालिका कर्मचाऱ्याने सचोटी, कर्तव्यनिष्ठा इत्यादी राखणे",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_4",
+    "message": "कार्यरत महिलांचा लैंगिक छळ प्रतिबंध",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_5",
+    "message": "कंपन्या किंवा फर्ममध्ये जवळच्या नातेवाईकाची नियुक्ती",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_6",
+    "message": "राजकारण व निवडणुकीत भाग घेणे",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_7",
+    "message": "निदर्शने व संप",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_8",
+    "message": "संघटनेत सामील होणे / माहिती पुरवणे",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_9",
+    "message": "अनधिकृतपणे माहिती पुरविण्यास मनाई",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_10",
+    "message": "वृत्तपत्र, रेडिओ व दूरदर्शन यांच्याशी संबंध ठेवण्यास मनाई",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_11",
+    "message": "समिती किंवा इतर प्राधिकरणासमोर साक्ष",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_12",
+    "message": "वर्गणी",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_13",
+    "message": "भेटवस्तू",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_14",
+    "message": "महानगरपालिका कर्मचाऱ्याचा जाहीर सत्कार",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_15",
+    "message": "राजीनामा विकत घेणे",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_16",
+    "message": "खाजगी व्यापार किंवा नोकरी, संस्था स्थापन करणे इत्यादी",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_17",
+    "message": "दिवाळखोरी किंवा सवयीचे कर्जबाजारीपण",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_18",
+    "message": "जंगम, स्थावर व मौल्यवान मालमत्ता",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_19",
+    "message": "लवाद म्हणून काम करण्यास मनाई",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_20",
+    "message": "महानगरपालिका कर्मचाऱ्याच्या कृती व चारित्र्याचे समर्थन",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_21",
+    "message": "अशासकीय किंवा बाह्य प्रभावांद्वारे शिफारस व प्रचार",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_22",
+    "message": "जातीय संस्थांचे सदस्यत्व किंवा संबंध",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_23",
+    "message": "सार्वजनिक संस्था किंवा कामांशी नावांचा संबंध जोडणे",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_24",
+    "message": "विवाह जुळवणे",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_25",
+    "message": "हुंडा घेण्यास मनाई",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_26",
+    "message": "मादक पेये व अंमली पदार्थांचे सेवन",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_27",
+    "message": "महानगरपालिका निवृत्तीवेतन नियम १९५३ - नियम १४(अ)",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_28",
+    "message": "महानगरपालिका निवृत्तीवेतन नियम १९५३ - नियम १४(ब)",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_29",
+    "message": "माहिती अधिकार अधिनियम २०१५",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_30",
+    "message": "महाराष्ट्र प्रादेशिक व नगररचना अधिनियम १९६६",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_31",
+    "message": "महानगरपालिका अधिनियम १८८८ ८३(३)",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_32",
+    "message": "महानगरपालिका अधिनियम १८८८ ८३(१)",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_33",
+    "message": "इतर",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_34",
+    "message": "महानगरपालिका अधिनियम १८८८ – ८३(१) व ८३(३)",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_35",
+    "message": "महानगरपालिका निवृत्तीवेतन नियम १९५३ - नियम १४(अ) व नियम १४(ब)",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_37",
+    "message": "मासिक निवृत्तीवेतनातून कपात (एकरकमी)",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_38",
+    "message": "मासिक निवृत्तीवेतनातून कपात (हप्त्यांमध्ये)",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_39",
+    "message": "मूळ निवृत्तीवेतनात कायमस्वरूपी कपात (टक्केवारीने)",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_40",
+    "message": "मूळ निवृत्तीवेतनात मर्यादित कालावधीसाठी कपात (टक्केवारीने)",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_41",
+    "message": "प्रशासकीय गैरवर्तन प्रकरण",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_42",
+    "message": "महानगरपालिका महसुलाचा अपहार",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_43",
+    "message": "अनधिकृत गैरहजेरी",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_44",
+    "message": "फौजदारी प्रकरण",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  },
+  {
+    "code": "EBE_CHARGE_45",
+    "message": "एसीबी प्रकरण",
+    "module": "rainmaker-common",
+    "locale": "mr_IN"
+  }
+]

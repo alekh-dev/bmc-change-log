@@ -1,0 +1,441 @@
+diff --git a/ebinder-v1/src/main/java/digit/sap/SapEventRepository.java b/ebinder-v1/src/main/java/digit/sap/SapEventRepository.java
+index 0d0d963e6..b7031e6f0 100644
+--- a/ebinder-v1/src/main/java/digit/sap/SapEventRepository.java
++++ b/ebinder-v1/src/main/java/digit/sap/SapEventRepository.java
+@@ -33,6 +33,16 @@ public class SapEventRepository {
+                 """, eventId, type.name(), action, businessId, deEnqNo, empCode, payload, status);
+     }
+ 
++    /** Name of a charge type (eg_ebinder_pe_case_type), or null when it is not found. */
++    public String findCaseTypeName(Integer caseTypeId) {
++        if (caseTypeId == null) {
++            return null;
++        }
++        List<String> names = jdbcTemplate.query("SELECT name FROM eg_ebinder_pe_case_type WHERE id = ?",
++                (rs, rowNum) -> rs.getString("name"), caseTypeId);
++        return names.isEmpty() ? null : names.get(0);
++    }
++
+     /** Takes up to {@code limit} due rows and marks them SENDING, so two instances never send the same one. */
+     public List<DueEvent> claimDue(int limit) {
+         return jdbcTemplate.query("""
+diff --git a/ebinder-v1/src/main/java/digit/sap/SapEventType.java b/ebinder-v1/src/main/java/digit/sap/SapEventType.java
+index 8e8af474e..4a3c4a906 100644
+--- a/ebinder-v1/src/main/java/digit/sap/SapEventType.java
++++ b/ebinder-v1/src/main/java/digit/sap/SapEventType.java
+@@ -2,6 +2,8 @@ package digit.sap;
+ 
+ /** The five steps eBinder reports to SAP (TS-007). */
+ public enum SapEventType {
++    /** A Department Enquiry is created (Initiate SDE / FFDE): the 8 fields of the SAP Department Enquiry API. */
++    DE_INITIATE,
+     CHARGESHEET,
+     ORDER_7_8,
+     PUNISHMENT_ORDER,
+diff --git a/ebinder-v1/src/main/java/digit/sap/SapIntegrationProperties.java b/ebinder-v1/src/main/java/digit/sap/SapIntegrationProperties.java
+index 0860452a9..326df9ae7 100644
+--- a/ebinder-v1/src/main/java/digit/sap/SapIntegrationProperties.java
++++ b/ebinder-v1/src/main/java/digit/sap/SapIntegrationProperties.java
+@@ -16,7 +16,7 @@ public class SapIntegrationProperties {
+     @Value("${sap.integration.base-url:}")
+     private String baseUrl;
+ 
+-    @Value("${sap.integration.entity-set:ZDEPARTMENT_ENQU}")
++    @Value("${sap.integration.entity-set:ZDEPT_ENQU_ENT_TYPSet}")
+     private String entitySet;
+ 
+     @Value("${sap.integration.username:}")
+@@ -42,4 +42,24 @@ public class SapIntegrationProperties {
+ 
+     @Value("${sap.integration.batch-size:20}")
+     private int batchSize;
++
++    /** Event types that are really sent to SAP; the others are only recorded (status SKIPPED). */
++    @Value("${sap.integration.send-event-types:DE_INITIATE}")
++    private String sendEventTypes;
++
++    /** Pattern of the sanction date sent to SAP (java.time pattern). */
++    @Value("${sap.integration.date-format:dd.MM.yyyy}")
++    private String dateFormat;
++
++    public boolean sends(SapEventType type) {
++        if (sendEventTypes == null) {
++            return false;
++        }
++        for (String name : sendEventTypes.split(",")) {
++            if (name.trim().equalsIgnoreCase(type.name())) {
++                return true;
++            }
++        }
++        return false;
++    }
+ }
+diff --git a/ebinder-v1/src/main/java/digit/sap/SapIntegrationService.java b/ebinder-v1/src/main/java/digit/sap/SapIntegrationService.java
+index 442c644a9..19fd2b655 100644
+--- a/ebinder-v1/src/main/java/digit/sap/SapIntegrationService.java
++++ b/ebinder-v1/src/main/java/digit/sap/SapIntegrationService.java
+@@ -11,6 +11,7 @@ import org.springframework.stereotype.Service;
+ 
+ import com.fasterxml.jackson.databind.ObjectMapper;
+ 
++import digit.web.models.DeEnquiry;
+ import digit.web.models.appeal.AppealOrder;
+ import digit.web.models.chargesheet.ChargeSheet;
+ import digit.web.models.finalenquiry.Punishment;
+@@ -49,6 +50,26 @@ public class SapIntegrationService {
+     @Autowired
+     private ObjectMapper objectMapper;
+ 
++    /** A Department Enquiry was created. Sends exactly the eight fields of the SAP API, with no extra keys. */
++    public void publishDeInitiate(String action, DeEnquiry enquiry) {
++        try {
++            Map<String, Object> record = payloadFactory.deInitiate(enquiry, chargeTypeName(enquiry));
++            store(UUID.randomUUID().toString(), SapEventType.DE_INITIATE, action, enquiry.getDeEnqCode(), asText(record.get("DeeqCode")), null, record);
++        } catch (Exception e) {
++            log.error("SAP event {} for {} was not recorded: {}", SapEventType.DE_INITIATE, enquiry == null ? null : enquiry.getDeEnqCode(), e.getMessage(), e);
++        }
++    }
++
++    /** The name of the DE's charge type; a failed lookup only means the name is not sent. */
++    private String chargeTypeName(DeEnquiry enquiry) {
++        try {
++            return repository.findCaseTypeName(enquiry.getCaseTypeId());
++        } catch (Exception e) {
++            log.warn("Charge type name for DE {} could not be read: {}", enquiry.getDeEnqCode(), e.getMessage());
++            return null;
++        }
++    }
++
+     public void publishChargesheet(String action, String businessId, ChargeSheet sheet) {
+         publish(SapEventType.CHARGESHEET, action, businessId, () -> payloadFactory.chargesheet(sheet));
+     }
+@@ -76,7 +97,6 @@ public class SapIntegrationService {
+     /** Stores one row per record. Never throws. */
+     void publish(SapEventType type, String action, String businessId, java.util.function.Supplier<List<Map<String, Object>>> records) {
+         try {
+-            String status = properties.isEnabled() ? SapEventRepository.PENDING : SapEventRepository.SKIPPED;
+             for (Map<String, Object> record : records.get()) {
+                 String eventId = UUID.randomUUID().toString();
+                 Map<String, Object> payload = new LinkedHashMap<>();
+@@ -85,14 +105,21 @@ public class SapIntegrationService {
+                 payload.put("workflow_action", action);
+                 payload.put("business_id", businessId);
+                 payload.putAll(record);
+-                repository.insert(eventId, type, action, businessId, asText(record.get("de_enq_no")),
+-                        asText(record.get("emp_code")), objectMapper.writeValueAsString(payload), status);
++                store(eventId, type, action, businessId, asText(record.get("de_enq_no")), asText(record.get("emp_code")), payload);
+             }
+         } catch (Exception e) {
+             log.error("SAP event {} for {} was not recorded: {}", type, businessId, e.getMessage(), e);
+         }
+     }
+ 
++    /** Writes one row. It is sent only when the switch is on and this event type is one of the types to send. */
++    private void store(String eventId, SapEventType type, String action, String businessId, String deEnqNo, String empCode, Map<String, Object> payload)
++            throws com.fasterxml.jackson.core.JsonProcessingException {
++        String status = properties.isEnabled() && properties.sends(type) ? SapEventRepository.PENDING : SapEventRepository.SKIPPED;
++        repository.insert(eventId, type, action, businessId, deEnqNo, empCode,
++                objectMapper.writeValueAsString(payload), status);
++    }
++
+     /** Sends the due rows to SAP; a failed row is tried again later, and given up after the maximum attempts. */
+     @Scheduled(fixedDelayString = "${sap.integration.dispatch-interval-ms:30000}", initialDelayString = "${sap.integration.dispatch-interval-ms:30000}")
+     public void dispatchDue() {
+diff --git a/ebinder-v1/src/main/java/digit/sap/SapPayloadFactory.java b/ebinder-v1/src/main/java/digit/sap/SapPayloadFactory.java
+index 761eada55..aabbbf7fe 100644
+--- a/ebinder-v1/src/main/java/digit/sap/SapPayloadFactory.java
++++ b/ebinder-v1/src/main/java/digit/sap/SapPayloadFactory.java
+@@ -1,5 +1,8 @@
+ package digit.sap;
+ 
++import java.time.Instant;
++import java.time.ZoneId;
++import java.time.format.DateTimeFormatter;
+ import java.util.ArrayList;
+ import java.util.LinkedHashMap;
+ import java.util.List;
+@@ -11,6 +14,7 @@ import org.springframework.stereotype.Component;
+ import com.fasterxml.jackson.core.JsonProcessingException;
+ import com.fasterxml.jackson.databind.ObjectMapper;
+ 
++import digit.web.models.DeEnquiry;
+ import digit.web.models.appeal.AppealOrder;
+ import digit.web.models.chargesheet.ChargeSheet;
+ import digit.web.models.chargesheet.ChargeSheetAttachemnt;
+@@ -30,9 +34,57 @@ import digit.web.models.sde.SdeOrder;
+ @Component
+ public class SapPayloadFactory {
+ 
++    private static final ZoneId IST = ZoneId.of("Asia/Kolkata");
++
+     @Autowired
+     private ObjectMapper objectMapper;
+ 
++    @Autowired
++    private SapIntegrationProperties properties;
++
++    /**
++     * The Department Enquiry record the SAP API (ZE_BINDER_SRV) accepts, sent when a DE is initiated.
++     * Only these eight fields exist on the SAP side, so nothing else is added. All values are sent as text.
++     */
++    public Map<String, Object> deInitiate(DeEnquiry enquiry) {
++        return deInitiate(enquiry, null);
++    }
++
++    /** {@code chargeTypeName} is the name of the charge type; SAP holds the name, not the id. */
++    public Map<String, Object> deInitiate(DeEnquiry enquiry, String chargeTypeName) {
++        Map<String, Object> record = new LinkedHashMap<>();
++        record.put("DeeqCode", text(enquiry.getDeEnqCode()));
++        record.put("PreqCode", text(enquiry.getPeEnqCode()));
++        record.put("SanctionNo", text(enquiry.getSanctionNo()));
++        record.put("SanctionDate", date(enquiry.getSanctionDate()));
++        record.put("ChargeType", firstFilled(chargeTypeName, enquiry.getCaseName(), enquiry.getCaseTypeId()));
++        record.put("OrderType", text(enquiry.getOrderType()));
++        record.put("EmpcaType", text(enquiry.getEbeCaseType()));
++        record.put("EnqSub", text(enquiry.getEnqsubject()));
++        return record;
++    }
++
++    private static String firstFilled(Object... values) {
++        for (Object value : values) {
++            String text = text(value);
++            if (!text.isEmpty()) {
++                return text;
++            }
++        }
++        return "";
++    }
++
++    private static String text(Object value) {
++        return value == null ? "" : String.valueOf(value).trim();
++    }
++
++    private String date(Long epochMillis) {
++        if (epochMillis == null || epochMillis <= 0) {
++            return "";
++        }
++        return DateTimeFormatter.ofPattern(properties.getDateFormat()).format(Instant.ofEpochMilli(epochMillis).atZone(IST));
++    }
++
+     /** Chargesheet: one record per charge, each carrying the chargesheet's own columns. */
+     public List<Map<String, Object>> chargesheet(ChargeSheet sheet) {
+         List<Map<String, Object>> records = new ArrayList<>();
+diff --git a/ebinder-v1/src/main/java/digit/service/DeEnquiryService.java b/ebinder-v1/src/main/java/digit/service/DeEnquiryService.java
+index 70ea52054..eae4124c1 100644
+--- a/ebinder-v1/src/main/java/digit/service/DeEnquiryService.java
++++ b/ebinder-v1/src/main/java/digit/service/DeEnquiryService.java
+@@ -44,6 +44,11 @@ public class DeEnquiryService {
+     @Autowired
+     private Producer producer;
+ 
++    @Autowired
++    private digit.sap.SapIntegrationService sapIntegrationService;
++
++    private static final org.slf4j.Logger sapLog = org.slf4j.LoggerFactory.getLogger(DeEnquiryService.class);
++
+     @Autowired
+     private digit.repository.PeEnquiryRepository peEnquiryRepository;
+ 
+@@ -332,6 +337,17 @@ public class DeEnquiryService {
+         return deEnquiryRepository.getDeEnquiryHistory(subRequest);
+     }
+ 
++    /** Reports the new Department Enquiry to SAP (TS-007). Whatever goes wrong here must never stop the DE from being created. */
++    private void sapDeInitiate(DeEnquiryRequest request) {
++        try {
++            if (sapIntegrationService != null) {
++                sapIntegrationService.publishDeInitiate(request.getData().getActionComment().getAction(), request.getDeEnquiry());
++            }
++        } catch (Exception e) {
++            sapLog.error("SAP integration call failed: {}", e.getMessage(), e);
++        }
++    }
++
+     public void createDe(DeEnquiryRequest request) throws Exception {
+         // IO/EO details are read back keyed on COALESCE(NULLIF(pecode,''), decode)
+         // (see DeEnquiryQueryBuilder). When the DE is created without an approved
+@@ -360,6 +376,7 @@ public class DeEnquiryService {
+             request.getDeEnquiry().setOrderType("SDE");
+         }
+         producer.push("save-de-enquiry", request.getDeEnquiry());
++        sapDeInitiate(request);
+ 
+         request.getEmpData().forEach(emp -> {
+             emp.setCeStatus(true);
+diff --git a/ebinder-v1/src/main/resources/application.properties b/ebinder-v1/src/main/resources/application.properties
+index 06c464fe6..574808e81 100644
+--- a/ebinder-v1/src/main/resources/application.properties
++++ b/ebinder-v1/src/main/resources/application.properties
+@@ -153,8 +153,8 @@ spring.servlet.multipart.max-request-size=50MB
+ # SAP integration (TS-007). OFF by default: events are only recorded in eg_ebinder_sap_event (status SKIPPED).
+ # Set SAP_INTEGRATION_ENABLED=true and the SAP_* values in the environment to send them. No credentials belong in this file.
+ sap.integration.enabled=${SAP_INTEGRATION_ENABLED:false}
+-sap.integration.base-url=${SAP_BASE_URL:https://vhmmqmedai01.sap.mcgm.gov.in:44300/sap/opu/odata/sap/ZE_BINDER_SRV}
+-sap.integration.entity-set=${SAP_ENTITY_SET:ZDEPARTMENT_ENQU}
++sap.integration.base-url=${SAP_BASE_URL:https://r3appdev.sap.mcgm.gov.in/sap/opu/odata/sap/ZE_BINDER_SRV}
++sap.integration.entity-set=${SAP_ENTITY_SET:ZDEPT_ENQU_ENT_TYPSet}
+ sap.integration.username=${SAP_USERNAME:}
+ sap.integration.password=${SAP_PASSWORD:}
+ sap.integration.csrf-enabled=${SAP_CSRF_ENABLED:true}
+@@ -164,3 +164,8 @@ sap.integration.max-attempts=5
+ sap.integration.retry-base-seconds=60
+ sap.integration.dispatch-interval-ms=30000
+ sap.integration.batch-size=20
++# Event types really sent to SAP (comma separated). The others are only recorded, status SKIPPED.
++# DE_INITIATE is the Department Enquiry record (the 8 fields of the SAP API).
++sap.integration.send-event-types=DE_INITIATE
++# Pattern of the sanction date sent to SAP (java.time pattern). SAP shows its dates like 01.01.2027.
++sap.integration.date-format=dd.MM.yyyy
+diff --git a/ebinder-v1/src/test/java/digit/sap/SapIntegrationServiceTest.java b/ebinder-v1/src/test/java/digit/sap/SapIntegrationServiceTest.java
+index 6dbaa6d14..d537703a1 100644
+--- a/ebinder-v1/src/test/java/digit/sap/SapIntegrationServiceTest.java
++++ b/ebinder-v1/src/test/java/digit/sap/SapIntegrationServiceTest.java
+@@ -23,6 +23,7 @@ import org.springframework.test.util.ReflectionTestUtils;
+ 
+ import com.fasterxml.jackson.databind.ObjectMapper;
+ 
++import digit.web.models.DeEnquiry;
+ import digit.web.models.appeal.AppealOrder;
+ import digit.web.models.chargesheet.ChargeSheet;
+ import digit.web.models.chargesheet.ChargeSheetDetails;
+@@ -40,11 +41,14 @@ class SapIntegrationServiceTest {
+         ReflectionTestUtils.setField(properties, "maxAttempts", 3);
+         ReflectionTestUtils.setField(properties, "retryBaseSeconds", 60L);
+         ReflectionTestUtils.setField(properties, "batchSize", 20);
++        ReflectionTestUtils.setField(properties, "sendEventTypes", "DE_INITIATE, APPEAL_ORDER, CHARGESHEET");
++        ReflectionTestUtils.setField(properties, "dateFormat", "yyyyMMdd");
+         repository = mock(SapEventRepository.class);
+         client = mock(SapClient.class);
+         ObjectMapper mapper = new ObjectMapper();
+         SapPayloadFactory factory = new SapPayloadFactory();
+         ReflectionTestUtils.setField(factory, "objectMapper", mapper);
++        ReflectionTestUtils.setField(factory, "properties", properties);
+         service = new SapIntegrationService();
+         ReflectionTestUtils.setField(service, "properties", properties);
+         ReflectionTestUtils.setField(service, "repository", repository);
+@@ -100,6 +104,63 @@ class SapIntegrationServiceTest {
+                 anyString(), anyString(), anyString());
+     }
+ 
++    @Test
++    void anInitiatedEnquiryIsStoredWithOnlyTheEightFieldsOfTheSapApi() {
++        ReflectionTestUtils.setField(properties, "enabled", true);
++        DeEnquiry enquiry = DeEnquiry.builder().deEnqCode("DE-1").peEnqCode("PE-1").sanctionNo("77").sanctionDate(1L)
++                .caseTypeId(2).orderType("FFDE").ebeCaseType("ACB case").enqsubject("S").build();
++
++        service.publishDeInitiate("INITIATE_FFDE", enquiry);
++
++        ArgumentCaptor<String> payload = ArgumentCaptor.forClass(String.class);
++        verify(repository).insert(anyString(), eq(SapEventType.DE_INITIATE), eq("INITIATE_FFDE"), eq("DE-1"), eq("DE-1"),
++                org.mockito.ArgumentMatchers.isNull(), payload.capture(), eq(SapEventRepository.PENDING));
++        String json = payload.getValue();
++        assertTrue(json.startsWith("{\"DeeqCode\":\"DE-1\",\"PreqCode\":\"PE-1\""));
++        assertTrue(json.contains("\"EmpcaType\":\"ACB case\""));
++        assertTrue(!json.contains("event_id") && !json.contains("event_type"));
++    }
++
++    @Test
++    void theChargeTypeNameIsReadAndSentAndAFailedLookupDoesNotStopTheRecord() {
++        ReflectionTestUtils.setField(properties, "enabled", true);
++        DeEnquiry enquiry = DeEnquiry.builder().deEnqCode("DE-1").caseTypeId(1).build();
++        when(repository.findCaseTypeName(1)).thenReturn("Misconduct");
++
++        service.publishDeInitiate("INITIATE_SDE", enquiry);
++
++        ArgumentCaptor<String> payload = ArgumentCaptor.forClass(String.class);
++        verify(repository).insert(anyString(), eq(SapEventType.DE_INITIATE), anyString(), anyString(), anyString(),
++                org.mockito.ArgumentMatchers.isNull(), payload.capture(), anyString());
++        assertTrue(payload.getValue().contains("\"ChargeType\":\"Misconduct\""));
++
++        when(repository.findCaseTypeName(1)).thenThrow(new RuntimeException("db"));
++        service.publishDeInitiate("INITIATE_SDE", enquiry);
++        verify(repository, times(2)).insert(anyString(), eq(SapEventType.DE_INITIATE), anyString(), anyString(), anyString(),
++                org.mockito.ArgumentMatchers.isNull(), anyString(), anyString());
++    }
++
++    @Test
++    void onlyTheChosenEventTypesAreSentTheOthersAreOnlyRecorded() {
++        ReflectionTestUtils.setField(properties, "enabled", true);
++        ReflectionTestUtils.setField(properties, "sendEventTypes", "DE_INITIATE");
++
++        service.publishAppealOrder("HEARING_COMPLETE_APPEAL", "DE-1-4022062", appeal());
++
++        verify(repository).insert(anyString(), eq(SapEventType.APPEAL_ORDER), anyString(), anyString(), anyString(), anyString(),
++                anyString(), eq(SapEventRepository.SKIPPED));
++    }
++
++    @Test
++    void anInitiatedEnquiryIsOnlyRecordedWhenSwitchedOff() {
++        ReflectionTestUtils.setField(properties, "enabled", false);
++
++        service.publishDeInitiate("INITIATE_SDE", DeEnquiry.builder().deEnqCode("DE-2").build());
++
++        verify(repository).insert(anyString(), eq(SapEventType.DE_INITIATE), anyString(), eq("DE-2"), eq("DE-2"),
++                org.mockito.ArgumentMatchers.isNull(), anyString(), eq(SapEventRepository.SKIPPED));
++    }
++
+     @Test
+     void aFailureWhileRecordingNeverReachesTheCaller() {
+         doThrow(new RuntimeException("db down")).when(repository).insert(anyString(), any(), anyString(), anyString(), anyString(),
+diff --git a/ebinder-v1/src/test/java/digit/sap/SapPayloadFactoryTest.java b/ebinder-v1/src/test/java/digit/sap/SapPayloadFactoryTest.java
+index 47a69e941..938096ed1 100644
+--- a/ebinder-v1/src/test/java/digit/sap/SapPayloadFactoryTest.java
++++ b/ebinder-v1/src/test/java/digit/sap/SapPayloadFactoryTest.java
+@@ -13,6 +13,7 @@ import org.springframework.test.util.ReflectionTestUtils;
+ 
+ import com.fasterxml.jackson.databind.ObjectMapper;
+ 
++import digit.web.models.DeEnquiry;
+ import digit.web.models.appeal.AppealOrder;
+ import digit.web.models.chargesheet.ChargeSheet;
+ import digit.web.models.chargesheet.ChargeSheetAttachemnt;
+@@ -32,6 +33,49 @@ class SapPayloadFactoryTest {
+     void setUp() {
+         factory = new SapPayloadFactory();
+         ReflectionTestUtils.setField(factory, "objectMapper", new ObjectMapper());
++        SapIntegrationProperties properties = new SapIntegrationProperties();
++        ReflectionTestUtils.setField(properties, "dateFormat", "dd.MM.yyyy");
++        ReflectionTestUtils.setField(factory, "properties", properties);
++    }
++
++    @Test
++    void deInitiateHasExactlyTheEightFieldsOfTheSapApi() {
++        // 2026-10-06 00:00 IST
++        long sanctionDate = java.time.ZonedDateTime.of(2026, 10, 6, 0, 0, 0, 0, java.time.ZoneId.of("Asia/Kolkata")).toInstant().toEpochMilli();
++        DeEnquiry enquiry = DeEnquiry.builder().deEnqCode("DE-CELL-MH-DE-ENQ-2026-10-21-01760").peEnqCode("Z1-ENQ-2026-09-17-000895")
++                .sanctionNo("4543").sanctionDate(sanctionDate).caseTypeId(1).orderType("SDE").ebeCaseType("Criminal case")
++                .enqsubject("Subject text").build();
++
++        Map<String, Object> record = factory.deInitiate(enquiry);
++
++        assertEquals(List.of("DeeqCode", "PreqCode", "SanctionNo", "SanctionDate", "ChargeType", "OrderType", "EmpcaType", "EnqSub"),
++                List.copyOf(record.keySet()));
++        assertEquals("DE-CELL-MH-DE-ENQ-2026-10-21-01760", record.get("DeeqCode"));
++        assertEquals("Z1-ENQ-2026-09-17-000895", record.get("PreqCode"));
++        assertEquals("4543", record.get("SanctionNo"));
++        assertEquals("06.10.2026", record.get("SanctionDate"));
++        assertEquals("1", record.get("ChargeType"));
++        assertEquals("SDE", record.get("OrderType"));
++        assertEquals("Criminal case", record.get("EmpcaType"));
++        assertEquals("Subject text", record.get("EnqSub"));
++    }
++
++    @Test
++    void theChargeTypeIsSentAsItsNameWhenKnown() {
++        DeEnquiry enquiry = DeEnquiry.builder().deEnqCode("DE-1").caseTypeId(1).caseName("From the form").build();
++
++        assertEquals("गेरवर्तणूक", factory.deInitiate(enquiry, "गेरवर्तणूक").get("ChargeType"));
++        assertEquals("From the form", factory.deInitiate(enquiry, null).get("ChargeType"));
++        assertEquals("1", factory.deInitiate(DeEnquiry.builder().caseTypeId(1).build(), " ").get("ChargeType"));
++    }
++
++    @Test
++    void deInitiateSendsEmptyTextForMissingValues() {
++        Map<String, Object> record = factory.deInitiate(DeEnquiry.builder().deEnqCode("DE-1").build());
++        assertEquals("", record.get("PreqCode"));
++        assertEquals("", record.get("SanctionDate"));
++        assertEquals("", record.get("ChargeType"));
++        assertEquals(8, record.size());
+     }
+ 
+     @Test

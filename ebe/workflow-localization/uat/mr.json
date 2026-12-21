@@ -1,0 +1,4480 @@
+{
+    "messages": [
+        {
+            "code": "A new demand will be created with updated details after reversing the current demand",
+            "message": "सध्याची मागणी उलट केल्यानंतर अद्ययावत तपशीलांसह एक नवीन मागणी तयार केली जाईल.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "AADHAAR_INVALID",
+            "message": "आधार क्रमांक अवैध आहे.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "AADHAAR_NUMBER",
+            "message": "आधार क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "AADHAAR_REQUIRED",
+            "message": "आधार आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ACCOUNT_DESCRIPTION",
+            "message": "खात्याचे वर्णन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ACCOUNT_NO",
+            "message": "खाते क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ACTIONS",
+            "message": "कृती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ADDRESS_DETAILS",
+            "message": "पत्ता तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ADD_COMMODITY",
+            "message": "कमोडिटी जोडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ADD_FEE_COLLECTION",
+            "message": "शुल्क संकलन जोडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ADD_FIRST_COMMODITY",
+            "message": "पहिली वस्तू जोडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ADD_FIRST_FEE_COLLECTION",
+            "message": "पहिला शुल्क संग्रह जोडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ADD_FIRST_PARTNER",
+            "message": "पहिला भागीदार जोडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ADD_PARTNER",
+            "message": "भागीदार जोडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "AMOUNT",
+            "message": "रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ANIMAL_COUNT",
+            "message": "प्राणी संख्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "AREA_MUST_BE_POSITIVE",
+            "message": "क्षेत्र सकारात्मक संख्येत असले पाहिजे.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ASSET",
+            "message": "मालमत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Aadhaar",
+            "message": "आधार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Aadhaar Number",
+            "message": "आधार क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Account Details",
+            "message": "खाते तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Active",
+            "message": "सक्रिय",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Active Licensees",
+            "message": "सक्रिय परवानाधारक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Active Markets",
+            "message": "सक्रिय बाजारपेठा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Addition Space 2 Area",
+            "message": "अतिरिक्त जागा २ क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Addition Space Area",
+            "message": "अतिरिक्त जागा क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Additional Details",
+            "message": "अतिरिक्त माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Additional Information",
+            "message": "अतिरिक्त माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Additional Modules",
+            "message": "अतिरिक्त मॉड्यूल",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Address",
+            "message": "पत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Adjusted Amount",
+            "message": "समायोजित रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Advance",
+            "message": "आगाऊ",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Ageing Request",
+            "message": "एजिंगची विनंती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "All Clear!",
+            "message": "सगळं स्पष्ट!",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "All Demands",
+            "message": "सर्व मागण्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "All Services",
+            "message": "सर्व सेवा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Alloted Assets",
+            "message": "वाटप केलेली मालमत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Allotment",
+            "message": "वाटप",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Allotment & License Information",
+            "message": "वाटप आणि परवाना माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Allotment Date",
+            "message": "वाटप तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Allotment Details",
+            "message": "वाटप तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Allotment History",
+            "message": "वाटप इतिहास",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Allotment No",
+            "message": "वाटप क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Allotment No.",
+            "message": "वाटप क्रमांक.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Allotment Number",
+            "message": "वाटप क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Allotment Status",
+            "message": "वाटपाची स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Allotted",
+            "message": "वाटप केलेले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Alternate Mobile Number",
+            "message": "पर्यायी मोबाईल नंबर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Amalgamation",
+            "message": "एकत्रीकरण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Amount Paid",
+            "message": "दिलेली रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Amount Summary",
+            "message": "रकमेचा सारांश",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Amount in Local Currency",
+            "message": "स्थानिक चलनात रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "An error occurred while reversing the demand",
+            "message": "मागणी उलट करताना एक त्रुटी आली.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Animal",
+            "message": "प्राणी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Animal Fee (₹)",
+            "message": "प्राणी शुल्क (₹)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Animal Total Fee (₹)",
+            "message": "एकूण प्राणी शुल्क (₹)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Applicant Name",
+            "message": "अर्जदाराचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Application Date",
+            "message": "अर्जाची तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Application No",
+            "message": "अर्ज क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Application Number",
+            "message": "अर्ज क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Application Status",
+            "message": "अर्जाची स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Apply",
+            "message": "अर्ज करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Arrival UUID/DD Reference",
+            "message": "आगमन UUID/DD संदर्भ",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Asset Details",
+            "message": "मालमत्तेचे तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Asset ID",
+            "message": "मालमत्ता आयडी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Asset Info",
+            "message": "मालमत्तेची माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Asset Information",
+            "message": "मालमत्तेची माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Asset Specifications",
+            "message": "मालमत्तेचे तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Asset Specifications & Calculated Rent",
+            "message": "मालमत्तेचे तपशील आणि गणना केलेले भाडे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Asset Specifications & Rent",
+            "message": "मालमत्तेचे तपशील आणि भाडे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Asset Status",
+            "message": "मालमत्तेची स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Assets",
+            "message": "मालमत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Audit Trail",
+            "message": "ऑडिट ट्रेल",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Authorised Signatory",
+            "message": "अधिकृत स्वाक्षरीकर्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Automatically set to next available period",
+            "message": "पुढील उपलब्ध कालावधीवर स्वयंचलितपणे सेट करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "BANK_POST_OFFICE",
+            "message": "बँक पोस्ट ऑफिस",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "BROKER_DETAILS",
+            "message": "दलाल तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "BUSINESS_AREA",
+            "message": "व्यवसाय क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "BUSINESS_SERVICE",
+            "message": "व्यवसाय सेवा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "BUSINESS_SERVICE_REQUIRED",
+            "message": "व्यवसाय सेवा आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Back",
+            "message": "मागे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Basic Information",
+            "message": "मूलभूत माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Bill Amount",
+            "message": "बिलाची रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Bill Date",
+            "message": "बिलाची तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Bill Details",
+            "message": "बिल तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Bill Expiry",
+            "message": "बिलाची मुदत संपली",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Bill Information",
+            "message": "बिल माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Bill Number",
+            "message": "बिल क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Billing Address",
+            "message": "बिलिंग पत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Bills for",
+            "message": "साठी बिले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Blocked Licence",
+            "message": "ब्लॉक केलेला परवाना",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Blocked Reason",
+            "message": "ब्लॉक करण्याचे कारण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Business Area",
+            "message": "व्यवसाय क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Business Service",
+            "message": "व्यवसाय सेवा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Business Services",
+            "message": "व्यवसाय सेवा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "CASH_COLLECTION",
+            "message": "रोख संकलन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "CFC",
+            "message": "सीएफसी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "CHEQUE_COLLECTION",
+            "message": "चेक कलेक्शन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "COLLECTION_SUMMARY",
+            "message": "संग्रह सारांश",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "COLLECTION_TOTALS_AND_SUMMARY",
+            "message": "संकलन एकूण आणि सारांश",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "COMMODITY",
+            "message": "कमोडिटी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "COMMODITY_ID_DUPLICATE",
+            "message": "डुप्लिकेट वस्तू नियुक्त केल्या जाऊ शकत नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "COMMODITY_ID_REQUIRED",
+            "message": "कमोडिटी आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "COMMON_TABLE_NO_RECORD_FOUND",
+            "message": "कोणतेही रेकॉर्ड आढळले नाहीत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "CONFIGURED_FIELDS",
+            "message": "कॉन्फिगर केलेले फील्ड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "CS_COMMON_ROWS_PER_PAGE",
+            "message": "प्रति पान",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "CS_MYAPPLICATIONS_NO_APPLICATION",
+            "message": "अर्ज नाही",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "CS_SKIP_CONTINUE",
+            "message": "वगळा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Cabin Construction",
+            "message": "केबिन बांधकाम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Calculated Rent Breakdown",
+            "message": "गणना केलेले भाडे विभाजन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Calculating Rental Fees",
+            "message": "भाडे शुल्क मोजणे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Calculating advance amount...",
+            "message": "आगाऊ रक्कम मोजत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Cancel",
+            "message": "रद्द करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Cancel Partnership",
+            "message": "भागीदारी रद्द करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Cancel Payment",
+            "message": "पेमेंट रद्द करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Category Name",
+            "message": "श्रेणीचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Change Partner",
+            "message": "भागीदार बदला",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Cheque Dishonor",
+            "message": "चेक अनादर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "City",
+            "message": "शहर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Clear All",
+            "message": "सर्व साफ करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Clear Filter",
+            "message": "फिल्टर साफ करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Clear Selection",
+            "message": "निवड साफ करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Clear filter to view all demands",
+            "message": "सर्व मागण्या पाहण्यासाठी फिल्टर साफ करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Cleared",
+            "message": "साफ केले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Clearing Document",
+            "message": "क्लिअरिंग डॉक्युमेंट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Click to expand",
+            "message": "विस्तृत करण्यासाठी क्लिक करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Close",
+            "message": "बंद करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Collect Advance",
+            "message": "आगाऊ रक्कम गोळा करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Collect Payment",
+            "message": "पेमेंट गोळा करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Collected",
+            "message": "गोळा केले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Collected Amount",
+            "message": "जमा झालेली रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Collected Payment",
+            "message": "गोळा केलेले पेमेंट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Collection Amount",
+            "message": "संकलन रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Collection Facilitation Center (CFC)",
+            "message": "संकलन सुविधा केंद्र (CFC)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Collection is only allowed from CFC.",
+            "message": "फक्त CFC मधूनच संकलन करण्याची परवानगी आहे.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Commodities",
+            "message": "वस्तू",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Commodities List",
+            "message": "वस्तूंची यादी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Commodity Type",
+            "message": "कमोडिटी प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Company",
+            "message": "कंपनी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Condemned Organ Details",
+            "message": "निकृष्ट अवयव तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Configure master data and system settings",
+            "message": "मास्टर डेटा आणि सिस्टम सेटिंग्ज कॉन्फिगर करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Confirm Reversal",
+            "message": "उलट करण्याची पुष्टी करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Construction Type",
+            "message": "बांधकाम प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Consumer Code",
+            "message": "ग्राहक संहिता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Consumer Type",
+            "message": "ग्राहक प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Create New Demand After Reversal",
+            "message": "उलटल्यानंतर नवीन मागणी निर्माण करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Created",
+            "message": "तयार केले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Created At",
+            "message": "तयार केले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Current Address",
+            "message": "सध्याचा पत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Current Status",
+            "message": "सध्याची स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "DATE_OF_BIRTH",
+            "message": "जन्मतारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "DD_PO_CHEQUE_DATE",
+            "message": "डीडी/पीओ/धनादेशाची तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "DD_PO_NO",
+            "message": "डीडी/पीओ/चेक क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "DEONAR_Weighing_Total (₹)",
+            "message": "देवनार वजन एकूण (₹)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "DEPARTMENT",
+            "message": "विभाग",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "DEPT",
+            "message": "विभाग",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "DO NOT press the back button or refresh the page!",
+            "message": "बॅक बटण दाबू नका किंवा पेज रिफ्रेश करू नका!",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "DOCUMENT_HEADER_TEXT",
+            "message": "दस्तऐवज शीर्षलेख मजकूर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "DOC_DATE",
+            "message": "डॉक तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "DOC_TYPE",
+            "message": "दस्तऐवज प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Dashboard",
+            "message": "डॅशबोर्ड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Date of Allocation",
+            "message": "वाटपाची तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Date of Birth",
+            "message": "जन्मतारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Dates",
+            "message": "तारखा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Dawanwala Name",
+            "message": "दवानवाला नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Death/medical",
+            "message": "मृत्यू/वैद्यकीय",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Demand Additional Details",
+            "message": "अतिरिक्त तपशीलांची मागणी करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Demand Details",
+            "message": "मागणी तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Demand ID",
+            "message": "मागणी आयडी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Demand Information",
+            "message": "मागणी माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Demand Records",
+            "message": "मागणी नोंदी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Demand Reversal",
+            "message": "मागणी उलट करणे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Demand Type",
+            "message": "मागणी प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Demands",
+            "message": "मागण्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Detail(s)",
+            "message": "तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Details",
+            "message": "तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Diary Number",
+            "message": "डायरी क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Director",
+            "message": "संचालक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Dishonor Fee",
+            "message": "अनादर शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Dishonor Fee Demands",
+            "message": "अनादर शुल्काच्या मागण्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Display for equipments more than 5 years",
+            "message": "5 वर्षांपेक्षा जास्त जुन्या उपकरणांसाठी प्रदर्शन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Dissolve",
+            "message": "विरघळवा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Distant Legal",
+            "message": "दूरस्थ कायदेशीर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Distant Transfers",
+            "message": "दूरस्थ हस्तांतरण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Distant heir",
+            "message": "दूरचा वारस",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "District",
+            "message": "जिल्हा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Document Date",
+            "message": "कागदपत्राची तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Document Number",
+            "message": "कागदपत्र क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Document Overview",
+            "message": "दस्तऐवजाचा आढावा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Document Type",
+            "message": "दस्तऐवज प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "EFFECTIVE_FROM",
+            "message": "पासून प्रभावी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "EFFECTIVE_FROM_REQUIRED",
+            "message": "पासून प्रभावी असणे आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "EFFECTIVE_TO",
+            "message": "प्रभावी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "EFFECTIVE_TO_MUST_BE_AFTER_EFFECTIVE_FROM",
+            "message": "Effective From' नंतर Effective To असायला हवे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "EMAIL_ADDRESS",
+            "message": "ईमेल पत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "EMAIL_INVALID",
+            "message": "अवैध ईमेल आयडी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "EMAIL_REQUIRED",
+            "message": "ईमेल आयडी आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "EMARKET_TENANTS",
+            "message": "भाडेकरू",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ENTER_PARTNER_ADDRESS_INFORMATION",
+            "message": "भागीदाराच्या पत्त्याची माहिती एंटर करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ENTER_PARTNER_NAME",
+            "message": "भागीदाराचे नाव एंटर करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ERROR",
+            "message": "त्रुटी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ES_COMMON_APPLY",
+            "message": "अर्ज करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ES_COMMON_CLEAR",
+            "message": "स्पष्ट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ES_COMMON_CLEAR_ALL",
+            "message": "सर्व साफ करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ES_COMMON_CLEAR_SEARCH",
+            "message": "स्पष्ट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ES_COMMON_FILTER_BY",
+            "message": "यानुसार फिल्टर करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ES_COMMON_SEARCH",
+            "message": "शोध",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ES_COMMON_SEARCH_BY",
+            "message": "यानुसार शोधा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Edit Tax Head Amounts for New Demand",
+            "message": "नवीन मागणीसाठी कर शीर्षक रक्कम संपादित करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Effective From",
+            "message": "पासून प्रभावी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Effective Range",
+            "message": "प्रभावी श्रेणी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Effective To",
+            "message": "प्रभावी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Email",
+            "message": "ईमेल",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Email Address",
+            "message": "ईमेल पत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Enter From Token Number",
+            "message": "टोकन क्रमांक पासून भरा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Enter Number",
+            "message": "क्रमांक भरा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Enter To Token Number",
+            "message": "टोकन क्रमांक पर्यंत भरा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Enter Weights and Remarks for Condemned Organs",
+            "message": "निकृष्ट अवयवांसाठी वजन व टिप्पण्या भरा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Enter reason for reversal...",
+            "message": "उलट करण्याचे कारण प्रविष्ट करा...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Enter remarks...",
+            "message": "टिप्पणी भरा...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Entity Details",
+            "message": "संस्थेचे तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Entity Name",
+            "message": "संस्थेचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Entity PAN",
+            "message": "एंटिटी पॅन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Error calculating advance amount. Please try again.",
+            "message": "आगाऊ रक्कम मोजताना एरर आली. कृपया पुन्हा प्रयत्न करा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Error fetching bills",
+            "message": "बिले आणताना एक त्रुटी आली.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Error loading allotments",
+            "message": "वाटप लोड करताना त्रुटी आली",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Error loading assets",
+            "message": "मालमत्ता लोड करताना त्रुटी आली",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Error loading license holders",
+            "message": "परवानाधारक लोड करताना त्रुटी आली.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Exchange",
+            "message": "एक्सचेंज",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Exemption Reason",
+            "message": "सूट देण्याचे कारण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Expiry Date",
+            "message": "कालबाह्यता तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "FEE_COLLECTION",
+            "message": "शुल्क संकलन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "FEE_COLLECTION_DETAILS(NORMAL_SLAUGHTER)",
+            "message": "शुल्क संकलन तपशील (साधारण धारधरी)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "FIELD_REQUIRED",
+            "message": "हे फील्ड आवश्यक आहे.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "FIT_FOR_SLAUGHTER",
+            "message": "धारधरीस योग्य",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "FI_REPORTS_DETAIL",
+            "message": "एफआय अहवाल तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "FUNCTIONAL_AREA",
+            "message": "कार्यात्मक क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "FUND",
+            "message": "निधी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "FUND_CENTRE",
+            "message": "निधी केंद्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Failed to fetch allotment data. Cannot generate receipt.",
+            "message": "वाटप डेटा मिळवता आला नाही. पावती जनरेट करू शकत नाही.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Failed to update payment status",
+            "message": "पेमेंट स्थिती अपडेट करता आली नाही",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Fee Structure",
+            "message": "फीची रचना",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Female",
+            "message": "स्त्री",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Fetch Bill",
+            "message": "बिल आणा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Filter Dashboard Data",
+            "message": "डॅशबोर्ड डेटा फिल्टर करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Filter by",
+            "message": "यानुसार फिल्टर करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Filter by Date Range",
+            "message": "तारीख श्रेणीनुसार फिल्टर करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Financial Information",
+            "message": "आर्थिक माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Financial Year",
+            "message": "आर्थिक वर्ष",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "First Name",
+            "message": "पहिले नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Floor",
+            "message": "मजला",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Floor Number",
+            "message": "मजला क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Flow Number",
+            "message": "फ्लो क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Form",
+            "message": "फॉर्म",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Frequently Used",
+            "message": "वारंवार वापरले जाणारे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "From Date",
+            "message": "तारखेपासून",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "From Period",
+            "message": "कालावधी पासून",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "From Token Number",
+            "message": "टोकन क्रमांक पासून",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "From date must be before to date",
+            "message": "तारखेपासून तारखेपूर्वी असणे आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Full Name",
+            "message": "पूर्ण नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Functional Area",
+            "message": "कार्यात्मक क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Fund Center",
+            "message": "निधी केंद्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GAWAL_AND_BROKER_DETAILS",
+            "message": "गवळ आणि दलाल तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GAWAL_DETAILS",
+            "message": "गवळ तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GL_CODE",
+            "message": "जीएल कोड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GODOWN",
+            "message": "गोडाउन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GRAND_TOTAL",
+            "message": "एकूण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GRAND_TOTAL_AMOUNT",
+            "message": "एकूण रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GST Details",
+            "message": "जीएसटी तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GST Exempted",
+            "message": "जीएसटी सूट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GST Number",
+            "message": "जीएसटी क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GST Registered",
+            "message": "जीएसटी नोंदणीकृत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GST Registration",
+            "message": "जीएसटी नोंदणी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GST Registration Date",
+            "message": "जीएसटी नोंदणी तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GST Registration Type",
+            "message": "जीएसटी नोंदणी प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "GSTIN",
+            "message": "जीएसटीआयएन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Gender",
+            "message": "लिंग",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Generate and view various reports and analytics",
+            "message": "विविध अहवाल आणि विश्लेषणे तयार करा आणि पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Geo Location",
+            "message": "भौगोलिक स्थान",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Go Back Now",
+            "message": "आता परत जा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Godown 1 Area",
+            "message": "गोडाऊन १ क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Godown 2 Area",
+            "message": "गोडाऊन २ क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Godown 3 Area",
+            "message": "गोडाऊन ३ क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Godown Area",
+            "message": "गोडाऊन क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Grade",
+            "message": "ग्रेड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Ground Floor",
+            "message": "तळमजला",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "HOME",
+            "message": "घर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "HR_COMMON_CLEAR_SEARCH",
+            "message": "स्पष्ट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Has Loft",
+            "message": "लॉफ्ट आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Has Projection",
+            "message": "प्रोजेक्शन आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Head",
+            "message": "डोके",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Historical Allotments",
+            "message": "ऐतिहासिक वाटप",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "House",
+            "message": "घर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ID",
+            "message": "ओळख क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "IS_ACTIVE_PARTNER",
+            "message": "सक्रिय भागीदार आहे का?",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "IS_PRIMARY_COMMODITY",
+            "message": "प्राथमिक वस्तू आहे का?",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "IT_DEPT_APPROVE",
+            "message": "आयटी विभाग मंजूर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Identifiers",
+            "message": "ओळखपत्रे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Inactive",
+            "message": "निष्क्रिय",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Include License Fee Advance Payment",
+            "message": "परवाना शुल्क आगाऊ भरणा समाविष्ट करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Include Rental Advance Payment",
+            "message": "भाडे आगाऊ रक्कम समाविष्ट करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Incorporation Date",
+            "message": "निगमन तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Indian Fiscal Year Presets",
+            "message": "भारतीय आर्थिक वर्षाचे प्रीसेट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Individual",
+            "message": "वैयक्तिक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Input Specifications",
+            "message": "इनपुट तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Inspection Report",
+            "message": "तपासणी अहवाल",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Instrument Status",
+            "message": "उपकरणाची स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Intestine",
+            "message": "आतडे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Invalid file type. Please select a valid file.",
+            "message": "चुकीचा फाइल प्रकार. कृपया एक वैध फाइल निवडा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Is Blocked",
+            "message": "ब्लॉक केले आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "JOINING_DATE",
+            "message": "सामील होण्याची तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Kelabhatti Area",
+            "message": "केळभट्टी क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Kidneys",
+            "message": "मूत्रपिंड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "LICENSE_HOLDER",
+            "message": "परवानाधारक/परवानाधारक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "LOADING_BUSINESS_SERVICES",
+            "message": "लोड होत आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "LOCATION",
+            "message": "स्थान",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Last Name",
+            "message": "आडनाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Ledger View",
+            "message": "लेजर व्ह्यू",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Legacy System References",
+            "message": "लेगसी सिस्टम संदर्भ",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Legal Transfer",
+            "message": "कायदेशीर हस्तांतरण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Legal Transfers",
+            "message": "कायदेशीर हस्तांतरण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Licence No.",
+            "message": "परवाना क्रमांक.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Allotment Status",
+            "message": "परवाना वाटप स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Fee",
+            "message": "परवाना शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Fee Demands",
+            "message": "परवाना शुल्काच्या मागण्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Fee Status",
+            "message": "परवाना शुल्काची स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Fees",
+            "message": "परवाना शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License From",
+            "message": "कडून परवाना",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Holder",
+            "message": "परवानाधारक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Holder Name",
+            "message": "परवानाधारकाचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Holders",
+            "message": "परवानाधारक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License ID",
+            "message": "परवाना आयडी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License No",
+            "message": "परवाना क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License No.",
+            "message": "परवाना क्रमांक.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Number",
+            "message": "परवाना क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Status",
+            "message": "परवाना स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License To",
+            "message": "ला परवाना",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "License Type",
+            "message": "परवाना प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Licensee",
+            "message": "परवानाधारक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Licensee ID",
+            "message": "परवानाधारक आयडी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Licensee Information",
+            "message": "परवानाधारकाची माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Licensee Name",
+            "message": "परवानाधारकाचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Licenses",
+            "message": "परवाने",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "List View",
+            "message": "यादी दृश्य",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Liver",
+            "message": "यकृत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Loading allotments...",
+            "message": "वाटप लोड करत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Loading assets...",
+            "message": "मालमत्ता लोड करत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Loading bills...",
+            "message": "बिले लोड करत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Loading license holders...",
+            "message": "परवानाधारक लोड करत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Loading tax heads...",
+            "message": "कर हेड लोड करत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Local Currency",
+            "message": "स्थानिक चलन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Locality",
+            "message": "परिसर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Location Details",
+            "message": "स्थान तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Loft Area",
+            "message": "माची क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Loft Construction",
+            "message": "लॉफ्ट बांधकाम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Lowering Down",
+            "message": "खाली उतरवणे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "MARKET_MODULE",
+            "message": "मार्केट मॉड्यूल",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "MARKET_PORTAL",
+            "message": "मार्केट पोर्टल",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "MARKET_SUMMARY_BY_WARD",
+            "message": "वॉर्डनुसार बाजार सारांश",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "MISCELLANEOUS_CHARGE",
+            "message": "इतर शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_ALLOTMENT_DATE",
+            "message": "वाटप तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_ALLOTMENT_NUMBER",
+            "message": "वाटप क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_ASSET_NAME",
+            "message": "मालमत्तेचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_Close",
+            "message": "बंद करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_EFFECTIVE_FROM",
+            "message": "पासून प्रभावी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_ENTITY_NAME",
+            "message": "संस्थेचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_FIRST_FLOOR",
+            "message": "पहिला मजला",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_FLOOR_NUMBER",
+            "message": "मजला क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_GROUND_FLOOR",
+            "message": "तळमजला",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_GST_STATUS",
+            "message": "जीएसटी स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_LICENSE_FROM_DATE",
+            "message": "तारखेपासून परवाना",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_LICENSE_NUMBER",
+            "message": "परवाना क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_LICENSE_STATUS",
+            "message": "परवाना स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_LICENSE_TO_DATE",
+            "message": "आजपर्यंतचा परवाना",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_LICENSE_TYPE",
+            "message": "परवाना प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_MOBILE",
+            "message": "मोबाईल",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_OWNERSHIP_TYPE",
+            "message": "मालकीचा प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_SECOND_FLOOR",
+            "message": "दुसरा मजला",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_THIRD_FLOOR",
+            "message": "तिसरा मजला",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ML_USAGE_TYPE",
+            "message": "वापराचा प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "MOBILE_INVALID",
+            "message": "कृपया व्हॅल्ड मोबाईल नंबर एंटर करा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "MOBILE_NUMBER",
+            "message": "मोबाईल क्र.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "MOBILE_REQUIRED",
+            "message": "मोबाईल आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Male",
+            "message": "पुरुष",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manage CFC operations and transactions",
+            "message": "सीएफसी ऑपरेशन्स आणि व्यवहार व्यवस्थापित करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manage and view demand collections",
+            "message": "मागणी संग्रह व्यवस्थापित करा आणि पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manage asset allotments, renewals, and terminations",
+            "message": "मालमत्ता वाटप, नूतनीकरण आणि समाप्ती व्यवस्थापित करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manage construction permissions and approvals",
+            "message": "बांधकाम परवानग्या आणि मंजुरी व्यवस्थापित करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manage license holder information and profiles",
+            "message": "परवानाधारकांची माहिती आणि प्रोफाइल व्यवस्थापित करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manage market information and configurations",
+            "message": "बाजार माहिती आणि कॉन्फिगरेशन व्यवस्थापित करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manage partnership registrations and changes",
+            "message": "भागीदारी नोंदणी आणि बदल व्यवस्थापित करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manage space/stall structures, amalgamations, subdivisions, and notices",
+            "message": "जागा/स्टॉल संरचना, एकत्रीकरण, उपविभाग आणि सूचना व्यवस्थापित करा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manage user roles and permissions",
+            "message": "वापरकर्ता भूमिका आणि परवानग्या व्यवस्थापित करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Managing Partner",
+            "message": "व्यवस्थापकीय भागीदार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manual Receipt Details",
+            "message": "मॅन्युअल पावती तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Manual Receipt Number",
+            "message": "मॅन्युअल पावती क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Market",
+            "message": "बाजार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Market Code",
+            "message": "मार्केट कोड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Market Commodity",
+            "message": "बाजारातील वस्तू",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Market Details",
+            "message": "बाजार तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Market Grade",
+            "message": "बाजार श्रेणी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Market Information",
+            "message": "बाजार माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Market Licensing",
+            "message": "बाजार परवाना",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Market Name",
+            "message": "बाजाराचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Market Type",
+            "message": "बाजार प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Market Type Code",
+            "message": "मार्केट प्रकार कोड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Marketable Type",
+            "message": "विक्रीयोग्य प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Markets",
+            "message": "बाजार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Masters",
+            "message": "मास्टर्स",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Meat Weight",
+            "message": "मांस वजन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Merge shops",
+            "message": "दुकाने एकत्र करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Middle Name",
+            "message": "मधले नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Miscellaneous Charges",
+            "message": "इतर शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Mobile",
+            "message": "मोबाईल",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Mobile Number",
+            "message": "मोबाईल नंबर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Mode of Slaughter",
+            "message": "धारधरीचा प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Modify",
+            "message": "सुधारित करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Modify the tax amounts as needed for the new demand",
+            "message": "नवीन मागणीसाठी आवश्यकतेनुसार कर रकमेत बदल करा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Monthly Parking Fee",
+            "message": "मासिक पार्किंग शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Multiple Legal",
+            "message": "बहुविध कायदेशीर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Multiple Stall Legal Transfer",
+            "message": "एकाधिक स्टॉल कायदेशीर हस्तांतरण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Mutton/Beef/Pork Weight",
+            "message": "मटन/बीफ/पोर्क वजन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Mutual Exchange",
+            "message": "परस्पर देवाणघेवाण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "NOC_IT_APPROVE_REF",
+            "message": "एनओसी/आयटी संदर्भ क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "NO_COMMODITIES_ADDED",
+            "message": "कोणत्याही वस्तू जोडल्या नाहीत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "NO_DATA_FOUND",
+            "message": "कोणताही डेटा उपलब्ध नाही",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "NO_FEE_COLLECTIONS_ADDED",
+            "message": "कोणतेही शुल्क वसुली जोडली नाही",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "NO_FI_REPORTS_AVAILABLE",
+            "message": "कोणताही डेटा उपलब्ध नाही",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "NO_LINKS_AVAILABLE",
+            "message": "कोणत्याही लिंक उपलब्ध नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "NO_PARTNERS_ADDED",
+            "message": "कोणतेही भागीदार जोडलेले नाहीत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "NO_TRANSACTIONS_FOUND",
+            "message": "कोणतेही व्यवहार आढळले नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "NO_WARD_SUMMARY_AVAILABLE",
+            "message": "प्रभाग सारांश उपलब्ध नाही.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Name",
+            "message": "नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No",
+            "message": "नाही",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No Results Found",
+            "message": "कोणतेही निकाल आढळले नाहीत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No allotment history available",
+            "message": "वाटप इतिहास उपलब्ध नाही.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No allotments found",
+            "message": "कोणतेही वाटप आढळले नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No asset specifications available",
+            "message": "मालमत्तेचे कोणतेही तपशील उपलब्ध नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No assets found",
+            "message": "कोणतीही मालमत्ता आढळली नाही.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No bills found for this service",
+            "message": "या सेवेसाठी कोणतेही बिल आढळले नाही.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No commodities registered",
+            "message": "कोणत्याही वस्तू नोंदणीकृत नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No data available",
+            "message": "कोणताही डेटा उपलब्ध नाही.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No demand records available",
+            "message": "मागणी नोंदी उपलब्ध नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No demands found for the selected date range",
+            "message": "निवडलेल्या तारीख श्रेणीसाठी कोणत्याही मागण्या आढळल्या नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No future periods available for advance payment",
+            "message": "आगाऊ पेमेंटसाठी भविष्यातील कोणतेही कालावधी उपलब्ध नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No license holders found",
+            "message": "परवानाधारक आढळले नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No market details available",
+            "message": "बाजाराची माहिती उपलब्ध नाही.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No partners registered",
+            "message": "नोंदणीकृत भागीदार नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No records found matching your search",
+            "message": "तुमच्या शोधाशी जुळणारे कोणतेही रेकॉर्ड सापडले नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No results to display !",
+            "message": "दाखवण्यासाठी कोणतेही परिणाम नाहीत!",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No specifications configured",
+            "message": "कोणतेही तपशील कॉन्फिगर केलेले नाहीत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No timeline data available",
+            "message": "टाइमलाइन डेटा उपलब्ध नाही.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "No workflow details found",
+            "message": "वर्कफ्लो तपशील आढळले नाहीत.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Nominee Aadhaar Number",
+            "message": "नामनिर्देशित व्यक्तीचा आधार क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Nominee Details",
+            "message": "नामांकित व्यक्तीची माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Nominee Gender",
+            "message": "नामांकित व्यक्तीचे लिंग",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Nominee Mobile Number",
+            "message": "नामांकित व्यक्तीचा मोबाईल नंबर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Nominee Name",
+            "message": "नामांकित व्यक्तीचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Nominee Relation",
+            "message": "नामांकित व्यक्तीचे नाते",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Nominee Title",
+            "message": "नामांकित व्यक्तीचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Not Allotted",
+            "message": "वाटप केलेले नाही",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Not Booked",
+            "message": "बुक नाही",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Number of Bills",
+            "message": "बिलांची संख्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "OFFICE",
+            "message": "कार्यालय",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Old Allotment No.",
+            "message": "जुने वाटप क्रमांक.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Old Allotment Number",
+            "message": "जुना वाटप क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Old License No.",
+            "message": "जुना परवाना क्रमांक.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Old License Number",
+            "message": "जुना परवाना क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Only reverse the current demand without creating a new one",
+            "message": "नवीन मागणी निर्माण न करता फक्त सध्याची मागणी उलट करा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Open",
+            "message": "उघडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Opinion updated successfully",
+            "message": "मत यशस्वीरीत्या अद्यतनित केले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Other",
+            "message": "इतर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Other Organs",
+            "message": "इतर अवयव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Outstanding",
+            "message": "उत्कृष्ट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Overall Demand Status",
+            "message": "एकूण मागणी स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Overview",
+            "message": "आढावा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Owner",
+            "message": "मालक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Ownership Type",
+            "message": "मालकीचा प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PAN",
+            "message": "पॅन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PAN Number",
+            "message": "पॅन क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PAN_INVALID",
+            "message": "अवैध पॅन क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PAN_NUMBER",
+            "message": "पॅन क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PAN_REQUIRED",
+            "message": "पॅन क्रमांक आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PARTNERSHIP_SHARES_COMPLETE",
+            "message": "भागीदारी शेअर्स पूर्ण झाले.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PARTNER_GENDER",
+            "message": "जोडीदाराचे लिंग",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PARTNER_NAME",
+            "message": "भागीदाराचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PARTNER_NAME_INVALID",
+            "message": "अवैध भागीदाराचे नाव.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PARTNER_NAME_REQUIRED",
+            "message": "भागीदाराचे नाव आवश्यक आहे.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PARTNER_ROLE",
+            "message": "भागीदाराची भूमिका",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PARTNER_TITLE",
+            "message": "भागीदार शीर्षक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PARTY_NAME",
+            "message": "पक्षाचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PAYMENTS",
+            "message": "पेमेंट्स",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PAYMENT_COLLECT_LABEL",
+            "message": "पेमेंट संग्रह",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PAYMENT_MODE",
+            "message": "पेमेंट_मोड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PERMISSION",
+            "message": "परवानगी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PIN Code",
+            "message": "पिन कोड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PLEASE_WAIT",
+            "message": "कृपया वाट पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "POSTING_DATE",
+            "message": "पोस्टिंग तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "POSTING_KEY",
+            "message": "पोस्टिंग की",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "PRIMARY_COMMODITY",
+            "message": "प्राथमिक वस्तू",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Paid",
+            "message": "पैसे दिले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Paid By Details",
+            "message": "तपशीलानुसार पैसे दिले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Partner",
+            "message": "जोडीदार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Partners",
+            "message": "भागीदार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Partners List",
+            "message": "भागीदारांची यादी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Partnership",
+            "message": "भागीदारी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Partnership Management",
+            "message": "भागीदारी व्यवस्थापन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Partnership Type",
+            "message": "भागीदारीचा प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Pay for future rental periods in advance",
+            "message": "भविष्यातील भाडे कालावधीसाठी आगाऊ पैसे द्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Payer Information",
+            "message": "देयकाची माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Payer Mobile Number",
+            "message": "पैसे देणाऱ्याचा मोबाईल नंबर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Payer Name",
+            "message": "देयकाचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Payment Information",
+            "message": "पेमेंट माहिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Payment Mode",
+            "message": "पेमेंट मोड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Payment Mode Details (For Cheque & Card)",
+            "message": "पेमेंट मोड तपशील (चेक आणि कार्डसाठी)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Payment Processing",
+            "message": "पेमेंट प्रक्रिया",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Payment Status",
+            "message": "पेमेंट स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Pedhi Area",
+            "message": "पेढी क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Penalty Fee",
+            "message": "दंड शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Penalty Fee Demands",
+            "message": "दंड शुल्क मागण्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Penalty Fees",
+            "message": "दंड शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Pending",
+            "message": "प्रलंबित",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Pending Amount",
+            "message": "प्रलंबित रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Period",
+            "message": "कालावधी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Period From",
+            "message": "पासून कालावधी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Period To",
+            "message": "कालावधी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Permanent Address",
+            "message": "कायमचा पत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Permission & Construction",
+            "message": "परवानगी आणि बांधकाम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Permission Type",
+            "message": "परवानगी प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Person Role",
+            "message": "व्यक्तीची भूमिका",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Please provide a detailed reason for this reversal",
+            "message": "कृपया या उलट्याचे तपशीलवार कारण द्या.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Please select both from and to dates",
+            "message": "कृपया तारखा आणि तारखा दोन्ही निवडा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Please wait while we process your transaction...",
+            "message": "आम्ही तुमचा व्यवहार प्रक्रिया करेपर्यंत कृपया वाट पहा...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Primary Commodity",
+            "message": "प्राथमिक वस्तू",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Primary Contact Details",
+            "message": "प्राथमिक संपर्क तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Print License",
+            "message": "प्रिंट परवाना",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Print Receipt",
+            "message": "पावती प्रिंट करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Processing...",
+            "message": "प्रक्रिया करत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Projection Area",
+            "message": "प्रोजेक्शन क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Quick Access",
+            "message": "जलद प्रवेश",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Quick Actions",
+            "message": "जलद कृती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "RECEIPTS_DETAIL",
+            "message": "पावत्यांचे तपशील",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "RECEIPT_NO",
+            "message": "पावती क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "REFERENCE_NO",
+            "message": "संदर्भ क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "REMAINING_SHARE",
+            "message": "उर्वरित शेअर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "REMARKS",
+            "message": "टिप्पण्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "REMOVE_COMMODITY",
+            "message": "कमोडिटी काढून टाका",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "REMOVE_PARTNER",
+            "message": "भागीदार काढून टाका",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "REQUIRED_TAX_HEAD_AMOUNT",
+            "message": "कर शीर्षक रक्कम आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "ROOM",
+            "message": "खोली",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Reason",
+            "message": "कारण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Reason is required",
+            "message": "कारण आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Receipt Number",
+            "message": "पावती क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Refine search (min 2 chars)",
+            "message": "शोध परिष्कृत करा (किमान २ वर्ण)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Refresh",
+            "message": "रिफ्रेश करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Refreshing...",
+            "message": "रिफ्रेश करत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Register Partnership",
+            "message": "भागीदारी नोंदणी करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Registered",
+            "message": "नोंदणीकृत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Registered Address",
+            "message": "नोंदणीकृत पत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Registration No",
+            "message": "नोंदणी क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Registration Number",
+            "message": "नोंदणी क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Remaining",
+            "message": "उर्वरित",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Remarks",
+            "message": "टिप्पणी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Removal Fee (₹)",
+            "message": "काढणी शुल्क (₹)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Rent From",
+            "message": "येथून भाडे घ्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Rent Status",
+            "message": "भाड्याची स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Rent To",
+            "message": "भाड्याने द्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Rent calculation not available",
+            "message": "भाडे मोजणी उपलब्ध नाही.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Rent, license, penalty, and dishonor fee demands",
+            "message": "भाडे, परवाना, दंड आणि अनादर शुल्काच्या मागण्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Rental Demand",
+            "message": "भाड्याची मागणी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Rental Fee",
+            "message": "भाडे शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Rental Fee Demands",
+            "message": "भाडे शुल्काच्या मागण्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Rental Fees",
+            "message": "भाडे शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Repairs",
+            "message": "दुरुस्ती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Replace Item",
+            "message": "आयटम बदला",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Reports",
+            "message": "अहवाल",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Retire",
+            "message": "सेवानिवृत्त करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Retry",
+            "message": "पुन्हा प्रयत्न करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Reversal Options",
+            "message": "उलट पर्याय",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Review the demand details and confirm the reversal operation",
+            "message": "मागणी तपशीलांचे पुनरावलोकन करा आणि उलट ऑपरेशनची पुष्टी करा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Role",
+            "message": "भूमिका",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Rolling Shutter",
+            "message": "रोलिंग शटर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SAC Code",
+            "message": "SAC कोड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SAP Accounting Assignment",
+            "message": "एसएपी अकाउंटिंग असाइनमेंट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SEARCH_FI_REPORTS",
+            "message": "शोध",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SEARCH_RECEIPTS",
+            "message": "पावत्या शोधा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SELECTED_ALLOTMENT",
+            "message": "वाटप निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SELECTED_ASSET",
+            "message": "निवडलेली मालमत्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SELECTED_LICENSE_HOLDER",
+            "message": "निवडलेला परवानाधारक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SELECT_ALLOTMENT",
+            "message": "वाटप निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SELECT_ASSET",
+            "message": "मालमत्ता निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SELECT_BUSINESS_SERVICE",
+            "message": "व्यवसाय सेवा निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SELECT_LICENSE_HOLDER",
+            "message": "परवानाधारक/परवानाधारक निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SELECT_TAX_PERIOD",
+            "message": "कर कालावधी निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SHARE_PERCENTAGE",
+            "message": "शेअर टक्केवारी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SHOP",
+            "message": "दुकान",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SLA",
+            "message": "एसएलए",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SNO",
+            "message": "एस क्र.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SPACE",
+            "message": "जागा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "STALL",
+            "message": "स्टॉल",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "SUBMITTING",
+            "message": "सबमिट करत आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Sanction Number",
+            "message": "मंजुरी क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Search Results",
+            "message": "शोध परिणाम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Search allotments...",
+            "message": "वाटप शोधा...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Search allotments... (min 3 characters)",
+            "message": "वाटप शोधा... (किमान ३ वर्ण)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Search assets...",
+            "message": "मालमत्ता शोधा...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Search license holders...",
+            "message": "परवानाधारकांचा शोध घ्या...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Searching allotments...",
+            "message": "वाटप शोधत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Searching...",
+            "message": "शोधत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Select Advance Period Range",
+            "message": "अॅडव्हान्स कालावधी श्रेणी निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Select An Option",
+            "message": "एक पर्याय निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Select From Period",
+            "message": "कालावधीमधून निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Select License/Allotment",
+            "message": "परवाना/वाटप निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Select Opinion",
+            "message": "मत निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Select Opinion to Apply",
+            "message": "लागू करण्यासाठी मत निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Select Permission & Construction Type",
+            "message": "परवानगी आणि बांधकाम प्रकार निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Select To Period",
+            "message": "कालावधी निवडा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Selected",
+            "message": "निवडले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Serial Number",
+            "message": "अनुक्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Share %",
+            "message": "शेअर %",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Shop Commodities",
+            "message": "वस्तूंची खरेदी करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Shop Name",
+            "message": "दुकानाचे नाव",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Shop No.",
+            "message": "दुकान क्रमांक.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Shop Number",
+            "message": "दुकान क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Shopkeeper Transfer Fee",
+            "message": "दुकानदार हस्तांतरण शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Shopkeeper assigned successfully",
+            "message": "दुकानदार नेमणूक यशस्वी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Show Booked Slaughter List",
+            "message": "बुक केलेली धारधरी सूची दाखवा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Showing demands from",
+            "message": "कडून मागण्या दाखवत आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Signatories",
+            "message": "स्वाक्षरी करणारे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Slaughter Booking Status",
+            "message": "धारधरी बुकिंग स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Slaughter Fee (₹)",
+            "message": "धारधरी शुल्क (₹)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Slaughter by Licensee",
+            "message": "लायसन्सधारकाकडून धारधरी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Society",
+            "message": "समाज",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Special G/L Ind.",
+            "message": "विशेष जी/एल इंडस्ट्रीज.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Specifications and Rent Breakdown",
+            "message": "तपशील आणि भाडे विभागणी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Spleen",
+            "message": "प्लीहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Split shop",
+            "message": "स्प्लिट शॉप",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Stallage Area",
+            "message": "स्टॉलेज क्षेत्र",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "State",
+            "message": "राज्य",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Status",
+            "message": "स्थिती",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Stomach",
+            "message": "पोट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Street",
+            "message": "रस्ता",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Subdivision",
+            "message": "उपविभाग",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Sublet Transfer",
+            "message": "सबलेट्स हस्तांतरण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Submitted",
+            "message": "सबमिट केले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TAN Number",
+            "message": "टॅन क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TAX_HEAD_AMOUNTS",
+            "message": "कर शीर्षक रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TAX_PERIOD",
+            "message": "कालावधी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TAX_PERIOD_REQUIRED",
+            "message": "कालावधी आवश्यक आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT",
+            "message": "एकूण रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT_CASH",
+            "message": "एकूण रोख रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT_CHEQUE",
+            "message": "चेकमधील एकूण रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT_IN_WORDS",
+            "message": "एकूण रक्कम शब्दांमध्ये",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT_POSTAL_ORDER",
+            "message": "पोस्टल ऑर्डरची एकूण रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_AMOUNT_POS_MACHINE",
+            "message": "पीओएस मशीन संकलनाची एकूण रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_NO_OF_RECEIPTS",
+            "message": "एकूण पावत्यांची संख्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_NO_OF_RECEIPTS_ABOVE_5000",
+            "message": "५००० वरील एकूण पावत्यांची संख्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_NO_OF_RECEIPTS_REVERSED",
+            "message": "उलट केलेल्या एकूण पावत्यांची संख्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_NUMBER_OF_CHEQUES",
+            "message": "एकूण धनादेशांची संख्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_PARTNERS",
+            "message": "एकूण भागीदार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_RECEIPTS",
+            "message": "एकूण पावत्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_SHARE_EXCEEDS_100",
+            "message": "एकूण शेअर १००% पेक्षा जास्त असू शकतो.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_SHARE_EXCEEDS_100_PERCENT",
+            "message": "एकूण शेअर १००% पेक्षा जास्त",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_SHARE_LESS_THAN_100_PERCENT",
+            "message": "एकूण शेअर १००% पेक्षा कमी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_SHARE_PERCENTAGE",
+            "message": "एकूण शेअर टक्केवारी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TOTAL_WEIGHT",
+            "message": "एकूण वजन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TRANSACTION_NUMBER",
+            "message": "व्यवहार क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TRY_ADJUSTING_FILTERS",
+            "message": "फ्लिटर समायोजित करण्याचा प्रयत्न करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "TX.EMARKET_LICENSE_FEES",
+            "message": "परवाना शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Tax",
+            "message": "कर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Tax Amount",
+            "message": "कर रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Tax Head",
+            "message": "कर प्रमुख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Tax Head Breakdown",
+            "message": "कर विभागणी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Tax Period",
+            "message": "कर कालावधी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Tax Period From",
+            "message": "कर कालावधी पासून",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Tax Period To",
+            "message": "कर कालावधी पर्यंत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Testis",
+            "message": "वृषण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Text",
+            "message": "मजकूर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "The demand has been successfully reversed",
+            "message": "मागणी यशस्वीरित्या उलट करण्यात आली आहे.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "The page will refresh automatically once the payment is processed.",
+            "message": "पेमेंट प्रक्रिया झाल्यानंतर पेज आपोआप रिफ्रेश होईल.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Third party",
+            "message": "तृतीय पक्ष",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Time Period",
+            "message": "कालावधी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Timeline",
+            "message": "टाइमलाइन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Title",
+            "message": "शीर्षक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "To Date",
+            "message": "आजपर्यंत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "To Period",
+            "message": "कालावधीपर्यंत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "To Token Number",
+            "message": "टोकन क्रमांक पर्यंत",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Amount",
+            "message": "एकूण रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Amount Due",
+            "message": "एकूण देय रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Amount Paid",
+            "message": "एकूण दिलेली रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Area",
+            "message": "एकूण क्षेत्रफळ",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Bill Amount",
+            "message": "एकूण बिल रक्कम",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Monthly Rent",
+            "message": "एकूण मासिक भाडे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Number of active licensees",
+            "message": "सक्रिय परवानाधारकांची एकूण संख्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Number of active markets",
+            "message": "सक्रिय बाजारपेठांची एकूण संख्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Number of alloted assets",
+            "message": "वाटप केलेल्या मालमत्तेची एकूण संख्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Number of assets",
+            "message": "एकूण मालमत्तेची संख्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Outstanding",
+            "message": "एकूण थकबाकी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Outstanding Demands",
+            "message": "एकूण थकबाकी मागण्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Payment Collected",
+            "message": "एकूण जमा झालेले पेमेंट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Records",
+            "message": "एकूण रेकॉर्ड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total Slaughter Fee (₹)",
+            "message": "एकूण धारधरी शुल्क (₹)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total outstanding demands across all types",
+            "message": "सर्व प्रकारच्या एकूण थकबाकी असलेल्या मागण्या",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Total payment collected across all types",
+            "message": "सर्व प्रकारांमध्ये गोळा केलेले एकूण पेमेंट",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Transaction Date",
+            "message": "व्यवहाराची तारीख",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Transaction Number",
+            "message": "व्यवहार क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Transfer Fees",
+            "message": "हस्तांतरण शुल्क",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Transfer Type",
+            "message": "हस्तांतरण प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Transfers",
+            "message": "हस्तांतरण",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Trotters",
+            "message": "खुर",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Trust",
+            "message": "विश्वास ठेवा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Try a different search term",
+            "message": "वेगळी शोध संज्ञा वापरून पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Type at least 2 characters to search",
+            "message": "शोधण्यासाठी कमीत कमी २ वर्ण टाइप करा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Type at least 3 characters to search",
+            "message": "शोधण्यासाठी कमीत कमी ३ वर्ण टाइप करा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "USER_ID",
+            "message": "वापरकर्ता_आयडी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Udyam Number",
+            "message": "उद्यम क्रमांक",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Unregistered",
+            "message": "नोंदणी रद्द केली",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Unsold Animal Fee (Trader)",
+            "message": "न विकलेले प्राणी शुल्क (व्यापारी)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Updated At",
+            "message": "अपडेट केलेले",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Updating...",
+            "message": "अपडेट करत आहे...",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Usage Type",
+            "message": "वापराचा प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "User Roles",
+            "message": "वापरकर्ता भूमिका",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "User Type",
+            "message": "वापरकर्ता प्रकार",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Uterus",
+            "message": "गर्भाशय",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Vide AC MKT Number",
+            "message": "एसी एमकेटी क्रमांक पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Vide AC Market Date",
+            "message": "एसी मार्केट तारीख पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Vide AC Market No.",
+            "message": "एसी मार्केट क्र. पहा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Vide JC MKT Number",
+            "message": "जेसी एमकेटी क्रमांक पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Vide JC Market Date",
+            "message": "जेसी मार्केट तारीख पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Vide JC Market No.",
+            "message": "जेसी मार्केट क्र. पहा.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "View Allotment Details",
+            "message": "वाटप तपशील पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "View Demands",
+            "message": "मागण्या पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "View Payments",
+            "message": "पेमेंट पहा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "View and manage collected payments",
+            "message": "गोळा केलेले पेमेंट पहा आणि व्यवस्थापित करा",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "WARD",
+            "message": "वॉर्ड",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "WELCOME_TO_MARKET_MANAGEMENT_SYSTEM",
+            "message": "मार्केट रेंटल मॅनेजमेंट सिस्टीम मध्ये आपले स्वागत आहे.",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "WORKS_ACTIONS",
+            "message": "क्रिया",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Weight (kg)",
+            "message": "वजन (किलो)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "YOU HAVE SAVED THE INSPECTION DATA REPORT SUCCESSFULLY",
+            "message": "आपण तपासणी डेटा अहवाल यशस्वीरीत्या जतन केला आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "YOU HAVE SAVED THE INSPECTION DATA REPORT SUCCESSFULLY FOR THIS ARRIVAL UUID",
+            "message": "आपण या आगमन UUID साठी तपासणी डेटा अहवाल यशस्वीरीत्या जतन केला आहे",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Year of Record",
+            "message": "रेकॉर्डचे वर्ष",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Yes",
+            "message": "होय",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "Zone",
+            "message": "झोन",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "period(s) for advance payment",
+            "message": "आगाऊ पैसे भरण्यासाठी कालावधी",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "record(s)",
+            "message": "रेकॉर्ड(रे)",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        },
+        {
+            "code": "to",
+            "message": "ते",
+            "module": "rainmaker-common",
+            "locale": "mr_IN"
+        }
+    ]
+}
