@@ -38,20 +38,23 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 
 ## 3. Global issues (both modules)
 
-### G-1 · Fixed footer permanently covers the bottom of the screen — **Medium**
+### G-1 · Fixed footer permanently covers the bottom of the screen — **Medium** — ✅ FIXED on phones (2026-12-23, not committed)
 - **Page/component:** Global employee layout footer ("Powered by DIGIT | UPYOG License | Copyright …") — `core/src/pages/employee/index.js` (≈ lines 180–224)
 - **Screen:** Mobile 375 (also tablet 768)
 - **Issue:** The footer is `position: fixed`, 51 px tall on mobile (≈ 6 % of an 812 px screen), shown on every page. It sits directly under the scroll-to-top button and over the bottom of the mobile menu drawer (the "Utilities ▼" block is cut off by it). On tablet it spans the content area and overlaps the left rail's help button area and the sticky "Actions" bar.
 - **Expected:** Footer takes no permanent viewport space on small screens; content/drawers are never hidden behind it.
 - **Recommended:** On ≤ 768 px make the footer static (end of page) or collapse it to one line; add bottom padding to the drawer and give the floating scroll-to-top button a `bottom` offset that clears the footer.
 - **Evidence:** screenshots/global-footer/mobile-footer-scrolled-to-bottom.png
+- **Correction to the first draft:** the footer does **not** cover the bottom of the mobile menu drawer — the cut-off "Utilities ▼" is the drawer's own content running below the screen. Only the permanent 51 px of lost screen height (plus 56 px of reserved bottom padding) was real.
+- **Fix applied (`core/src/pages/employee/index.js`, shared by all employee modules):** at ≤ 640 px the footer is part of the page flow (`position: static`) at the end of the content, and the 56 px space reserved for it is cut to 8 px. Verified: at 375 px the footer is static, 51 px tall, sits at the end of the page (PE list and a short page), 8 px bottom padding; at 768 px and 1440 px it is still fixed and unchanged. Trade-off: on a very short phone page the footer now sits right under the content instead of at the screen bottom.
+- **After:** screenshots/fixed/G-1-footer-mobile-short-page.png
 
 ### G-2 · Sticky "Actions" bar capped at 480 px — **High** — ✅ FIXED (2026-12-23, not committed)
 - **Page/component:** Create/Edit forms — PE Create, PE Update, DE Create/Update (the "Actions" bar rendered by `ebe/src/components/Workflow.js`)
-- **Screen:** Tablet 768 (and desktop 1440)
-- **Issue:** The shared library rule `.action-bar-wrap { max-width: 480px }` (`packages/css/src/components/actionbar.scss`) was never overridden, so the bar was only 480 px wide and stopped short of the right edge on tablet and desktop, with the Actions button not at the right edge. 
+- **Screen:** Tablet 768 only (desktop was already full width)
+- **Issue:** The shared library rule `.action-bar-wrap { max-width: 480px }` (`packages/css/src/components/actionbar.scss`) was never overridden, so the bar was only 480 px wide on tablet and stopped short of the right edge. 
 - **Correction to the first draft of this report:** the bar was *not* above the modal overlay. Measured z-index: bar 100, modal overlay 9999. It only looked active because it was dimmed.
-- **Fix applied:** `maxWidth: 'none'` added to the bar's inline style in `Workflow.js`. Verified in the browser: bar width = full content width at 768 (753 of 753), 375 (375) and 1440 (1425 of 1425).
+- **Fix applied:** in `Workflow.js`, `@media (max-width: 1024px) { .action-bar-wrap { max-width: none !important; } }`. Desktop is untouched. Verified: bar = full content width at 768 (753 of 753) and 375 (375); desktop 1440 = 1425 as before the change.
 - **Evidence (before):** screenshots/ebinder/04-preliminary-enquiry-create/tablet.png · **(after):** screenshots/fixed/G-2-actions-bar-tablet.png, G-2-actions-bar-desktop.png, G-2-actions-bar-mobile.png
 
 ### G-3 · Breadcrumb left-margin differs from page to page — **Low**
@@ -88,51 +91,66 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 - **Evidence:** screenshots/ebinder/06-departmental-enquiry-list/mobile.png, screenshots/ebinder/06-departmental-enquiry-list/tablet.png
 - **Decision:** a mobile card layout was tried and **reverted at the user's request** — tables stay as normal tables (inner horizontal scroll). The issue is therefore still open as a default-table item; if anything is done later it should be limited to scroll behaviour (e.g. a visible scroll hint), not a card layout.
 
-### E-3 · PE Create and Departmental Create — IO/EO and Employee tables clipped inside form — **Medium**
+### E-3 · PE Create and Departmental Create — IO/EO and Employee tables — ✅ CLOSED, no defect (re-checked 2026-12-23)
 - **Page:** `/ebe/PECreate`, `/ebe/DeptCreate` (nested tables: IO/EO Details, Employee list)
 - **Screen:** Mobile, Tablet
 - **Issue:** Nested tables are 776–2024 px wide in the card; headers are cut off ("DEI…", "ASSIGN DAT…") and the table wrapper has `overflow: visible`, so the edge of the card clips them. No visible scrollbar/hint.
 - **Expected:** Table scrolls inside its own card with a visible indicator (table stays a table).
 - **Recommended:** Wrap tables in `overflow-x: auto` with a visible scroll hint.
 - **Evidence:** screenshots/ebinder/04-preliminary-enquiry-create/mobile.png, screenshots/ebinder/04-preliminary-enquiry-create/tablet.png
+- **Re-check result:** the first draft of this item was wrong. The tables are 776–2024 px wide, but each sits inside its own scroll container (`premium-scrollable`, overflow-x: auto): setting its scroll position works (moved 0 → 120 px at 375 px on PE Create and Dept Create), and a styled scrollbar is shown under the header row. The "overflow: visible" in the first draft was read from the wrong parent element. Headers cut mid-word (e.g. "DEI…") are just the scrolled-off part of the header. **No code change made.** Optional later: a fade-edge cue for touch screens, where scrollbars hide themselves.
+- **Evidence (re-check):** screenshots/fixed/E-3-nested-tables-scroll-mobile.png
 
-### E-4 · PE / DE detail ("Edit Enquiry") — tables clipped and text truncated — **Medium**
+### E-4 · PE / DE detail ("Edit Enquiry") — tables and read-only fields — **Low** — ⏸ NO CODE CHANGE (assessed 2026-12-23)
 - **Page:** `/ebe/PEUpdate/:type/:id`, `/ebe/DEUpdate/:type/:id` — `PEDetailPage.js`, `DEDetailPage.js`
 - **Screen:** Mobile, Tablet
 - **Issue:** IO/EO, Employee list and Processed Employee list tables show only 2–3 columns and truncate values with an ellipsis ("Reshma Pandurang Gao…", "HODEENQ0017795-416…"). Long Marathi designations are cut inside the read-only fields on tablet ("…(पश्चिम उप-"). The page header "Readonly/Editable" pill and title wrap into two lines on mobile.
 - **Expected:** Full value readable (wrap, or expand on tap); fields allow wrapping.
 - **Recommended:** `white-space: normal` for read-only fields, keep the nested tables as scrollable tables.
 - **Evidence:** screenshots/ebinder/05-preliminary-enquiry-detail/mobile.png, screenshots/ebinder/08-departmental-enquiry-detail/mobile.png, screenshots/ebinder/08-departmental-enquiry-detail/tablet.png
+- **Assessment:** (a) **Tables** (IO/EO, Employee list, Processed Employee list): same container as E-3 — they scroll sideways inside their card, so nothing is lost; the "…" in a cell (e.g. "Reshma Pandurang Gao…") is the app's standard 200 px cell limit that also applies on desktop. (b) **Read-only fields** (e.g. the long Marathi "Designation of Ordering Authority"): these are single-line inputs, which cannot wrap; a longer value is cut at the field edge at every size. Making them wrap would mean replacing the inputs with multi-line fields, which is a bigger change than a responsive fix. **Left as is.** If the full value matters on phones, the follow-up is to show these particular read-only values as wrapping text.
 
-### E-5 · Analytics — hierarchy tree clipped, uneven filters, small targets — **High**
+### E-5 · Analytics — hierarchy tree clipped, uneven filters, small targets — **High** — 🟡 PARTLY FIXED (2026-12-23, not committed)
 - **Page:** `/ebe/analytics` — `ebe/src/pages/employee/analytics/AnalyticsPage.js`
 - **Screen:** Mobile 375
 - **Issue:** (a) The "Case Hierarchy" tree is wider than the card: nodes are cut at both edges (the right side of "FFDE", "Closed" cards) and a large empty area appears above it. (b) Filter rows wrap unevenly with stray vertical separators and a truncated search placeholder ("…subject, case typ"). (c) 17 touch targets below 28 px. (d) The "Legacy Closed Cases" panel ends with a large blank block. (e) Applications table is 1192 px wide (inner scroll, only Progress/Status visible).
 - **Expected:** Tree scrolls horizontally or collapses into an indented list; filters stack one per row at full width; no empty areas.
 - **Recommended:** Make the tree container `overflow-x: auto` with `min-width` on the tree, switch to vertical indented list < 640 px; filters `flex-direction: column`; remove min-height on the empty legacy list.
 - **Evidence:** screenshots/ebinder/12-analytics/mobile.png
+- **Fix applied (`ebe/src/pages/employee/analytics/AnalyticsPage.js`):** (a) **Hierarchy tree:** the tree is deliberately wider than a phone and scrolls sideways, but it started scrolled to the far left, so the first thing on screen was empty margin (root box at x=477 on a 375 px screen). The scroll area now starts centred (root box at x=7–367). (b) **Filters:** each filter (separator + label + dropdown + clear) is now one group; on ≤ 640 px each group takes a full row with the label beside its dropdown and the stray vertical separators are hidden. On desktop the group wrapper is `display: contents`, so the toolbar looks exactly as before. Verified at 375 px (and desktop unchanged).
+- **Not changed:** the 17 small touch targets (see G-4); the Applications table (1192 px, stays a normal scrolling table); the tree still scrolls sideways by design; the blank block at the bottom of "Legacy Closed Cases" is its loading/empty state and was not touched; tablet was not re-checked after this change.
+- **After:** screenshots/fixed/E-5-analytics-tree-mobile.png, E-5-analytics-filters-mobile.png
 
-### E-6 · Workflow Diagram — diagram unreadable on mobile — **High**
+### E-6 · Workflow Diagram — diagram unreadable on mobile — **High** — 🟡 PARTLY FIXED (2026-12-23, not committed)
 - **Page:** `/ebe/workflow-diagram` — `…/workflow-diagram/WorkflowDiagramPage.js`
 - **Screen:** Mobile 375 (tablet acceptable)
 - **Issue:** The flowchart is clipped at the right edge; only the left 190 px of nodes are visible (text cut: "Initiate SDE", "Case Chargesh…"). The legend overlaps the top of the diagram area. The page is ≈ 4750 px tall with long empty vertical gaps between node groups. No zoom, pan or "fit to width" control.
 - **Expected:** Diagram readable on a phone: pinch-zoom/pan or fit-to-width with horizontal scroll indicator, no large blank gaps.
 - **Recommended:** Wrap the SVG/diagram in a scrollable, zoomable container (`overflow: auto; touch-action: pan-x pan-y pinch-zoom`) with a "Step-by-Step" list as the default on mobile (the toggle already exists).
 - **Evidence:** screenshots/ebinder/13-workflow-diagram/mobile.png
+- **Fix applied (`ebe/src/pages/employee/workflow-diagram/WorkflowDiagramPage.js`):** (1) on ≤ 768 px a hint bar above the chart: "Swipe sideways to see the full flowchart. For a phone-friendly view use Step-by-Step." (hidden on desktop); (2) the chart's scroll area now allows one-finger pan in both directions plus pinch-zoom with smooth touch scrolling. Verified: hint shown at 375 and 768 px, hidden at 1440 px, no page-level overflow.
+- **Not changed, by design:** the flowchart is a 1500×5126 drawing kept at least 1200 px wide so its text stays readable — it still pans sideways on a phone. The long vertical gaps (e.g. between the legend and the first node) are part of the drawing's own layout. No zoom buttons were added. Fitting it to a 375 px screen would make the text about 3 px tall.
+- **After:** screenshots/fixed/E-6-workflow-diagram-mobile.png
 
-### E-7 · Employee Master Data — table 1282 px wide, truncated cells — **Medium**
+### E-7 · Employee Master Data — table 1282 px wide, truncated cells — **Medium** — 🟡 PARTLY FIXED (2026-12-23, not committed)
 - **Page:** `/ebe/master/employees`
 - **Screen:** Mobile, Tablet
 - **Issue:** Only Employee Code and Name visible on mobile; designation/department cells are truncated on all sizes ("Superintendent of Licence…"); row heights are inconsistent (first row much taller).
 - **Recommended:** Keep the default table; allow two-line wrap in designation/department cells; consistent row height; scroll hint.
 - **Evidence:** screenshots/ebinder/16-employee-master-data/mobile.png
+- **Fix applied (`ebe/src/pages/employee/master-data/EmployeeMasterPage.js`):** (1) Designation and Department cells now wrap instead of being cut with "…" (tablet and phone only, ≤ 1024 px; desktop unchanged); (2) on ≤ 640 px the page side padding goes from 40 px to 12 px (more room for the table), the title is smaller and the table cell padding is tighter. The table is still a normal table. Verified: padding 12 / 16 / 40 px at 375 / 768 / 1440 px, designation and department cells no longer cut, no page-level overflow.
+- **Not changed:** the table is still about 1250 px wide, so on a phone only Code and Name are visible until the user scrolls sideways; long Name values still end in "…" (the shared 200 px cell limit); the first row can still be taller than others when a user has several role chips.
+- **After:** screenshots/fixed/E-7-employee-master-mobile.png
 
-### E-8 · IO/EO modal — raw translation key and stacking — **Medium**
+### E-8 · IO/EO modal title and "EVENT_SAVE" label — **Low** — ⏸ NO CODE CHANGE (label data; user asked to keep the modal as is)
 - **Page/component:** "Add IO/EO" modal — `ebe/src/components/ui/ioEoModalCss.js`
 - **Screen:** Mobile, Tablet
 - **Issue:** Modal title shows the raw text "IO/EO Title" (untranslated key). Modal height/width itself fits correctly at all sizes.
 - **Recommended:** Add the label to localisation.
 - **Evidence:** screenshots/ebinder/04-preliminary-enquiry-create/modal-add-io-eo/mobile.png, screenshots/ebinder/04-preliminary-enquiry-create/modal-add-io-eo/tablet.png
+- **Re-check result (the first draft was wrong about the cause of the IO/EO title):** the modal title uses the key `EBE_IO/EO_TITLE`, and that key **exists** in the localisation data — its English text is literally "IO/EO Title". It is not a missing key, so no code fallback can change it. It is a **label-data change** (localisation upload), e.g. to "Add IO/EO"; the key is used in 4 places (PreEnquiry.js, PEDetailPage.js, DEDetailPage.js, PESummaryPopup.js). **Not changed in code.**
+- **Reverted at the user's request (2026-12-23):** the "EVENT_SAVE"/"EVENT_UPDATE" fallback described next was removed — the Event Master modal is exactly as it was. Kept here only as a record of what was tried. **Tried (B-2's "EVENT_SAVE" button, `bmc/src/pages/master/EventMasterPage.js`):** `EVENT_SAVE` and `EVENT_UPDATE` really are missing labels, so the button now uses `t("EVENT_SAVE", { defaultValue: "Save" })` and `t("EVENT_UPDATE", { defaultValue: "Update" })` (same pattern the ebe module already uses, e.g. `EBE_SAP_APPROVALS_TITLE`). Verified at 375 px: the Add Event modal button now reads "Save". If the labels are uploaded later, they take over automatically.
+- **After:** screenshots/fixed/E-8-event-save-label-mobile.png
 
 ### E-9 · Inbox — content area not loading/visible on mobile; tab radios wrap — **Medium (inconclusive)**
 - **Page:** `/ebe/inbox`
@@ -162,19 +180,25 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 - **Verified:** no element extends past the screen edge at 375, 768 and 1440 px; charts draw correctly.
 - **After:** screenshots/fixed/B-1-dashboard-mobile.png, B-1-dashboard-tablet.png
 
-### B-2 · Event Master — table status column cut off — **Medium**
+### B-2 · Event Master — table status column cut off — **Medium** — 🟡 PARTLY FIXED (2026-12-23, not committed)
 - **Page:** `/bmc/bmcMasterPage`
 - **Screen:** Mobile
 - **Issue:** Table (515 px) is wider than the card; the Status column is cut off at the right edge, event names wrap to 3–4 lines. The Add Event bottom-sheet modal fits correctly but its Save button shows the untranslated key **"EVENT_SAVE"**.
 - **Recommended:** Keep the default table with a scroll hint; add the localisation key.
 - **Evidence:** screenshots/gender-budget-scheme/06-event-master/mobile.png, screenshots/gender-budget-scheme/06-event-master/modal-add-event/mobile.png
+- **Fix applied (`bmc/src/pages/master/masterUi.js`, the shared master-page styles):** at ≤ 640 px the `em-table` header/cell padding drops from 12–14 / 16 px to 10–12 / 10 px and the font to 11–13 px. Table width at 375 px went from 515 → 436 px (container 349 px); the Status pill is now partly visible without scrolling. Verified unchanged at 768 px (651 px) and 1440 px (1243 px). The table still scrolls sideways inside its card, with a visible scrollbar — it never clipped content, the first draft overstated this.
+- **Related:** the "EVENT_SAVE" button label was fixed separately — see E-8.
+- **After:** screenshots/fixed/B-2-event-master-mobile.png
 
-### B-3 · Employee Ward Master — table 1481 px wide — **Medium**
+### B-3 · Employee Ward Master — table 1481 px wide — **Medium** — 🟡 PARTLY FIXED (2026-12-23, not committed)
 - **Page:** `/bmc/employeeMasterDetails` — `bmc/src/pages/master/EmployeeMasterDetails.js`
 - **Screen:** Mobile, Tablet
 - **Issue:** Table is 1481 px at both sizes; on mobile only Name and part of Employee Code are visible. Employee dropdown labels render with no placeholder text (empty-looking selects). Page runs near edge-to-edge (G-3).
 - **Recommended:** Keep the default table (pinned first column / scroll hint); placeholder text on selects.
 - **Evidence:** screenshots/gender-budget-scheme/11-employee-ward-master/mobile.png
+- **Fix applied (`bmc/src/pages/master/EmployeeMasterDetails.js`):** at ≤ 640 px the table's header/cell padding is tighter (scoped to `.bmc-emp-ward-master`; the shared Deonar table component is untouched). Table width at 375 px went from 1481 → 1360 px; unchanged at 768 px and 1440 px (1481 px, 20 px padding).
+- **Not changed:** the table is still far wider than a phone (8 columns), so it scrolls sideways inside its card (visible scrollbar); only Employee Name and part of Employee Code show before scrolling. The empty-looking "Select Employee/Ward" dropdown placeholders were not touched.
+- **After:** screenshots/fixed/B-3-ward-master-mobile.png
 
 ### B-4 · Master Card page — no gutter, tiny tap links — **Low**
 - **Page:** `/bmc/create`

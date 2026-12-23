@@ -1,0 +1,283 @@
+diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/employee/genderBudgetSchemeDasboard.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/employee/genderBudgetSchemeDasboard.js
+index dd7cd4800..dc9bb9b0b 100644
+--- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/employee/genderBudgetSchemeDasboard.js
++++ b/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/employee/genderBudgetSchemeDasboard.js
+@@ -256,10 +256,32 @@ const GenderBudgetSchemeDashboard = () => {
+         .dvy-chart:hover{box-shadow:0 6px 24px rgba(74,59,31,0.09)!important;transition:box-shadow .2s}
+         ::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-track{background:${P.cream}}::-webkit-scrollbar-thumb{background:${P.yolk};border-radius:8px}
+         *{box-sizing:border-box}
++        .dvy-chart,.dvy-kpi{min-width:0}
++        @media (max-width:1024px){
++          .dvy-main{padding:24px 20px 40px!important}
++          .dvy-kpis{grid-template-columns:repeat(2,1fr)!important}
++          .dvy-grid2{grid-template-columns:1fr!important}
++          .dvy-grid3{grid-template-columns:1fr 1fr!important}
++          .dvy-grid3>:first-child{grid-column:1/-1}
++        }
++        @media (max-width:640px){
++          .dvy-main{padding:16px 12px 32px!important}
++          .dvy-head{flex-wrap:wrap!important;align-items:flex-start!important}
++          .dvy-head h1{font-size:24px!important}
++          .dvy-head>div{flex:1 1 100%;min-width:0}
++          .dvy-kpis{gap:10px!important}
++          .dvy-kpi{padding:14px 14px 16px!important}
++          .dvy-kpi span[style*="Fraunces"]{font-size:22px!important}
++          .dvy-grid3{grid-template-columns:1fr!important}
++          .dvy-chart[style*="padding"]{padding-left:16px!important;padding-right:16px!important}
++          .dvy-tools{flex-wrap:wrap!important;width:100%}
++          .dvy-search{flex:1 1 100%}
++          .dvy-search-input{width:100%!important;min-width:0}
++        }
+       `}</style>
+ 
+-      <main style={{ width: "100%", padding: "32px 36px 48px" }}>
+-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "28px", animation: "fadeUp .3s ease both", gap: 16 }}>
++      <main className="dvy-main" style={{ width: "100%", padding: "32px 36px 48px" }}>
++        <div className="dvy-head" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "28px", animation: "fadeUp .3s ease both", gap: 16 }}>
+           <div>
+             <h1 style={{ fontFamily: "'Fraunces',serif", fontSize: "32px", fontWeight: 700, color: P.bark, margin: 0, lineHeight: 1.1 }}>
+               {t("Divyang Scheme One — Planning Module")}
+@@ -287,7 +309,7 @@ const GenderBudgetSchemeDashboard = () => {
+           </button>
+         </div>
+ 
+-        <div style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: "16px", marginBottom: "28px" }}>
++        <div className="dvy-kpis" style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: "16px", marginBottom: "28px" }}>
+           {kpiCards.map(({ label, value, Icon }, idx) => (
+             <div key={label} className="dvy-kpi" style={{
+               background: "#FFFDF2", borderRadius: "16px", border: `1px solid ${P.line}`,
+@@ -306,7 +328,7 @@ const GenderBudgetSchemeDashboard = () => {
+           ))}
+         </div>
+ 
+-        <div style={{ display: "grid", gridTemplateColumns: "1.6fr 1fr", gap: "20px", marginBottom: "20px" }}>
++        <div className="dvy-grid2" style={{ display: "grid", gridTemplateColumns: "1.6fr 1fr", gap: "20px", marginBottom: "20px" }}>
+           <div className="dvy-chart" style={{ background: "#FFFDF2", borderRadius: "16px", border: `1px solid ${P.line}`, padding: "22px 24px", boxShadow: "0 2px 10px rgba(74,59,31,0.05)", animation: "scaleIn .5s .35s cubic-bezier(0.22,1,0.36,1) both" }}>
+             <p style={{ fontFamily: "'Fraunces',serif", fontWeight: 600, fontSize: "17px", margin: "0 0 4px", color: P.bark }}>{t("Application & Disbursement Trend")}</p>
+             <p style={{ fontSize: "12px", color: P.muted, margin: "0 0 20px" }}>{t("Last 10 months — cumulative records processed")}</p>
+@@ -333,7 +355,7 @@ const GenderBudgetSchemeDashboard = () => {
+           </div>
+         </div>
+ 
+-        <div style={{ display: "grid", gridTemplateColumns: "1.4fr 1fr 1fr", gap: "20px", marginBottom: "28px" }}>
++        <div className="dvy-grid3" style={{ display: "grid", gridTemplateColumns: "1.4fr 1fr 1fr", gap: "20px", marginBottom: "28px" }}>
+           <div className="dvy-chart" style={{ background: "#FFFDF2", borderRadius: "16px", border: `1px solid ${P.line}`, padding: "22px 24px", boxShadow: "0 2px 10px rgba(74,59,31,0.05)", animation: "fadeUp .5s .5s cubic-bezier(0.22,1,0.36,1) both" }}>
+             <p style={{ fontFamily: "'Fraunces',serif", fontWeight: 600, fontSize: "17px", margin: "0 0 4px", color: P.bark }}>
+               <IconMap size={14} color={P.amber} style={{ display: "inline-block", marginRight: 6, verticalAlign: "-2px" }} />
+@@ -387,12 +409,12 @@ const GenderBudgetSchemeDashboard = () => {
+                   {searchQuery && <> · {t("matching")} <strong>"{searchQuery}"</strong></>}
+                 </p>
+               </div>
+-              <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+-                <div style={{ display: "flex", alignItems: "center", gap: "7px", background: P.cream, border: `1px solid ${P.line}`, borderRadius: "9px", padding: "7px 13px" }}>
++              <div className="dvy-tools" style={{ display: "flex", alignItems: "center", gap: "10px" }}>
++                <div className="dvy-search" style={{ display: "flex", alignItems: "center", gap: "7px", background: P.cream, border: `1px solid ${P.line}`, borderRadius: "9px", padding: "7px 13px" }}>
+                   <IconSearch size={14} color={P.muted} />
+                   <input type="text" placeholder={t("Search beneficiary, ID, ward…")} value={searchQuery}
+                     onChange={e => { setSearchQuery(e.target.value); setCurrentPage(1); }}
+-                    style={{ border: "none", outline: "none", background: "transparent", fontSize: "13px", color: P.bark, width: "240px", fontFamily: "'DM Sans',sans-serif" }} />
++                    style={{ border: "none", outline: "none", background: "transparent", fontSize: "13px", color: P.bark, width: "240px", fontFamily: "'DM Sans',sans-serif" }} className="dvy-search-input" />
+                   {searchQuery && <button onClick={() => setSearchQuery("")} style={{ background: "transparent", border: "none", cursor: "pointer", color: P.muted, padding: 0, display: "flex" }}><IconX size={13} /></button>}
+                 </div>
+                 <div style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "12px", color: P.muted }}>
+diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/master/EmployeeMasterDetails.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/master/EmployeeMasterDetails.js
+index ce33bca09..9d3244c84 100644
+--- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/master/EmployeeMasterDetails.js
++++ b/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/master/EmployeeMasterDetails.js
+@@ -362,6 +362,13 @@ const EmployeeMasterDetails = () => {
+             2rem high and lets the selected value wrap, so a long name
+             ("Dnyaneshwar Vasudev Palvi - 1683060") spilled out of the box. */}
+         <style>{`
++          /* Phones: tighter cells so more columns are visible before the table scrolls sideways. */
++          @media (max-width: 640px) {
++            .bmc-emp-ward-master .ct-table thead th { padding: 10px 12px; letter-spacing: 0.04em; }
++            .bmc-emp-ward-master .ct-table tbody td { padding: 10px 12px; }
++            .bmc-emp-ward-master .ct-table thead th:first-child,
++            .bmc-emp-ward-master .ct-table tbody td:first-child { padding-left: 14px; }
++          }
+           .bmc-emp-ward-master .multi-column-dropdown-wrap .master,
+           .bmc-emp-ward-master .multi-column-dropdown-wrap .master-active {
+             height: 40px;
+diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/master/masterUi.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/master/masterUi.js
+index 6f4368d54..08452b34f 100644
+--- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/master/masterUi.js
++++ b/frontend/micro-ui/web/micro-ui-internals/packages/modules/bmc/src/pages/master/masterUi.js
+@@ -330,6 +330,9 @@ const MASTER_CSS = `
+   .em-toolbar { flex-direction: column; align-items: stretch; }
+   .em-search-wrap { flex: 1 1 100%; }
+   .em-toolbar-actions { flex-direction: column; align-items: stretch; }
++  /* Tighter cells so more of the table is on screen before it has to scroll sideways. */
++  .em-table thead th { padding: 10px 10px; font-size: 11px; }
++  .em-table tbody td { padding: 12px 10px; font-size: 13px; }
+ }
+ 
+ .em-hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/core/src/pages/employee/index.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/core/src/pages/employee/index.js
+index 33a84c17c..9b97278cc 100644
+--- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/core/src/pages/employee/index.js
++++ b/frontend/micro-ui/web/micro-ui-internals/packages/modules/core/src/pages/employee/index.js
+@@ -175,6 +175,12 @@ const EmployeeApp = ({
+               .employee-app-wrapper.deonar-module .ground-container {
+                 padding-top: 24px;
+               }
++              /* Phones: the footer scrolls with the page instead of permanently covering the
++                 bottom ~50px of a small screen, so the space reserved for it is not needed. */
++              @media (max-width: 640px) {
++                .main > .employee-app-wrapper { padding-bottom: 8px !important; }
++                .main > .footer-bottom { position: static !important; padding-left: 0 !important; }
++              }
+             `}
+             </style>
+             {/* Room for the fixed footer, so the end of a page is not hidden under it. */}
+diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/components/Workflow.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/components/Workflow.js
+index 7706a9368..427324df7 100644
+--- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/components/Workflow.js
++++ b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/components/Workflow.js
+@@ -3761,6 +3761,8 @@ const WorkflowActions = ({
+         );
+       })()}
+       <style>{`
++        /* Tablets/phones only: the shared .action-bar-wrap rule caps the bar at 480px, so it stopped short of the right edge. Desktop is left as it was. */
++        @media (max-width: 1024px) { .action-bar-wrap { max-width: none !important; } }
+         .action-bar-wrap :global(.submit-bar) {
+           background: ${isSubmitDisabled ? '#f1f5f9' : 'linear-gradient(90deg, #d1b03f, #b49326)'} !important;
+           color: ${isSubmitDisabled ? '#94a3b8' : '#ffffff'} !important;
+diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/analytics/AnalyticsPage.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/analytics/AnalyticsPage.js
+index 14909c36e..bcf114e25 100644
+--- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/analytics/AnalyticsPage.js
++++ b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/analytics/AnalyticsPage.js
+@@ -278,7 +278,7 @@ const DateRangeFilter = ({ label, from, to, onFrom, onTo, t, years = [] }) => {
+   };
+ 
+   return (
+-    <React.Fragment>
++    <div className="ea-fsel">
+       <span style={{ width: "1px", height: "20px", background: P.line, margin: "0 4px" }} />
+       <span style={{ fontSize: "11px", fontWeight: 700, color: P.muted, textTransform: "uppercase", letterSpacing: "0.08em" }}>{label}:</span>
+ 
+@@ -331,7 +331,7 @@ const DateRangeFilter = ({ label, from, to, onFrom, onTo, t, years = [] }) => {
+           <X size={13} />
+         </button>
+       )}
+-    </React.Fragment>
++    </div>
+   );
+ };
+ 
+@@ -348,7 +348,7 @@ const FilterSelect = ({ label, allLabel, value, onChange, options }) => {
+   if (!options.length) return null;
+   const on = value !== "all";
+   return (
+-    <React.Fragment>
++    <div className="ea-fsel">
+       <span style={{ width: "1px", height: "20px", background: P.line, margin: "0 4px" }} />
+       <span style={{ fontSize: "11px", fontWeight: 700, color: P.muted, textTransform: "uppercase", letterSpacing: "0.08em" }}>{label}:</span>
+       <PillSelect
+@@ -369,7 +369,7 @@ const FilterSelect = ({ label, allLabel, value, onChange, options }) => {
+           <X size={13} />
+         </button>
+       )}
+-    </React.Fragment>
++    </div>
+   );
+ };
+ 
+@@ -5758,6 +5758,15 @@ const EBinderAnalytics = () => {
+           .ea-header-actions { flex-wrap: wrap !important; flex-shrink: 1 !important; }
+           .ea-header-actions > button { flex: 1 1 auto; justify-content: center; }
+         }
++        /* Each filter (separator + label + pill + clear) is one group. On desktop the wrapper is
++           transparent so the toolbar looks exactly as before. */
++        .ea-fsel { display: contents; }
++        @media (max-width: 640px) {
++          .ea-fsel { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; width: 100%; }
++          .ea-fsel > span[style*="width: 1px"] { display: none; }
++          .ea-fsel > div[style*="position: relative"] { flex: 1 1 140px; max-width: none !important; min-width: 0 !important; }
++          .ea-fsel > input[type="date"] { flex: 1 1 120px; min-width: 0; }
++        }
+         @media (max-width: 480px) {
+           .ea-page-title { font-size: 24px !important; }
+           .ea-header-actions > button { flex: 1 1 100%; }
+@@ -5931,7 +5940,17 @@ const EBinderAnalytics = () => {
+ 
+           {/* Below the panel min-width the chart scrolls sideways rather than
+               reflowing — a squeezed hierarchy stops reading as a hierarchy. */}
+-          <div style={{ overflowX: "auto", borderRadius: "12px" }}>
++          <div
++            style={{ overflowX: "auto", borderRadius: "12px" }}
++            // The tree is centred inside a canvas wider than a phone, so start the scroll in the
++            // middle (once) instead of on the empty left margin. No effect when nothing overflows.
++            ref={(el) => {
++              if (el && !el.dataset.centered) {
++                el.dataset.centered = "1";
++                el.scrollLeft = Math.max(0, (el.scrollWidth - el.clientWidth) / 2);
++              }
++            }}
++          >
+             <div style={{
+               minWidth: `${treeMinWidth}px`, background: P.warmWhite, borderRadius: "12px",
+               boxShadow: "0 6px 18px rgba(58,47,22,.06)", padding: "28px 28px 24px",
+diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/master-data/EmployeeMasterPage.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/master-data/EmployeeMasterPage.js
+index a5252ab20..16c929d02 100644
+--- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/master-data/EmployeeMasterPage.js
++++ b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/master-data/EmployeeMasterPage.js
+@@ -365,7 +365,7 @@ const EmployeeMaster = () => {
+   const isSelf = editing && editing.employee.user?.uuid && editing.employee.user.uuid === myUuid;
+ 
+   return (
+-    <div style={s.container}>
++    <div className="emp-master-page" style={s.container}>
+       <style
+         dangerouslySetInnerHTML={{
+           __html: `
+@@ -379,6 +379,17 @@ const EmployeeMaster = () => {
+         .emp-master-role input { accent-color: #d1b03f; width: 16px; height: 16px; }
+         .data-table-container thead th { background: #fffbeb !important; color: #92400e !important; font-size: 11px !important; text-transform: uppercase !important; font-weight: 700 !important; }
+         .data-table-container tbody td { font-size: 14px !important; padding: 14px 20px !important; }
++        /* Tablet/phone: Designation (3rd) and Department (4th) are long names: wrap them instead of cutting them with "…". Desktop is unchanged. */
++        @media (max-width: 1024px) {
++          .emp-master-page .data-table-container tbody td:nth-child(3),
++          .emp-master-page .data-table-container tbody td:nth-child(4) { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; min-width: 180px; max-width: 260px !important; overflow-wrap: anywhere; }
++        }
++        @media (max-width: 640px) {
++          .emp-master-page { padding: 16px 12px !important; }
++          .emp-master-page h1 { font-size: 24px !important; }
++          .emp-master-page .data-table-container tbody td { padding: 12px 14px !important; }
++          .emp-master-count { margin-left: 0; }
++        }
+       `,
+         }}
+       />
+diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/workflow-diagram/WorkflowDiagramPage.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/workflow-diagram/WorkflowDiagramPage.js
+index a1bda4a96..f90b3ac97 100644
+--- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/workflow-diagram/WorkflowDiagramPage.js
++++ b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/workflow-diagram/WorkflowDiagramPage.js
+@@ -1540,7 +1540,11 @@ const EBEWorkflowDiagram = () => {
+            the scroll container position:sticky binds to (and it never scrolls). "clip" still stops
+            sideways overflow but is not a scroll container. Only applied while this page is mounted. */
+         .body-container { overflow-x: clip !important; }
++        .wd-fc-hint { display: none; }
+         @media (max-width: 768px) {
++          .wd-fc-hint { display: block; margin: 0 0 8px; padding: 8px 12px; border-radius: 10px; background: #fff7dc; border: 1px solid #f1e0a0; color: #6b5a2e; font-size: 12.5px; line-height: 1.4; }
++          /* Let the wide chart be panned with one finger in both directions and pinch-zoomed. */
++          .wd-body > div[style*="overflow: auto"] { -webkit-overflow-scrolling: touch; touch-action: pan-x pan-y pinch-zoom; overscroll-behavior-x: contain; }
+           .wd-page { padding: 12px 12px 32px !important; }
+           .wd-seg-header { flex-wrap: wrap !important; padding: 14px 14px !important; gap: 12px !important; }
+           .wd-seg-actions { flex-wrap: wrap !important; width: 100% !important; gap: 10px !important; }
+@@ -1699,7 +1703,15 @@ const EBEWorkflowDiagram = () => {
+ 
+         {/* Body */}
+         <div className="wd-body" style={{ padding: 20 }}>
+-          {tab === "flowchart" && <FlowchartView embedded svgRef={flowSvgRef} />}
++          {tab === "flowchart" && (
++            <>
++              {/* Phone/tablet only: the chart is wider than the screen on purpose (readable text), so say so. */}
++              <div className="wd-fc-hint">
++                <span aria-hidden="true">⇆</span> {t("Swipe sideways to see the full flowchart. For a phone-friendly view use Step-by-Step.")}
++              </div>
++              <FlowchartView embedded svgRef={flowSvgRef} />
++            </>
++          )}
+           {tab === "steps" && (
+             <>
+               {/* Layout: main column + side legend */}
