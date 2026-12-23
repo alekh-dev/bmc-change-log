@@ -38,13 +38,14 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 
 ## 3. Global issues (both modules)
 
-### G-1 · Fixed footer permanently covers the bottom of the screen — **Medium** — ✅ FIXED on phones (2026-12-23, not committed)
+### G-1 · Fixed footer permanently covers the bottom of the screen — **Medium** — ⏸ FIX REVERTED (it changed the footer layout; kept as reported only)
 - **Page/component:** Global employee layout footer ("Powered by DIGIT | UPYOG License | Copyright …") — `core/src/pages/employee/index.js` (≈ lines 180–224)
 - **Screen:** Mobile 375 (also tablet 768)
 - **Issue:** The footer is `position: fixed`, 51 px tall on mobile (≈ 6 % of an 812 px screen), shown on every page. It sits directly under the scroll-to-top button and over the bottom of the mobile menu drawer (the "Utilities ▼" block is cut off by it). On tablet it spans the content area and overlaps the left rail's help button area and the sticky "Actions" bar.
 - **Expected:** Footer takes no permanent viewport space on small screens; content/drawers are never hidden behind it.
 - **Recommended:** On ≤ 768 px make the footer static (end of page) or collapse it to one line; add bottom padding to the drawer and give the floating scroll-to-top button a `bottom` offset that clears the footer.
 - **Evidence:** screenshots/global-footer/mobile-footer-scrolled-to-bottom.png
+- **Status (2026-12-23):** the fix tried earlier (footer in normal flow on phones) was **reverted** because it changes the existing layout; the user asked for responsiveness fixes only, with the current design kept. Footer behaviour is as originally reported. The "drawer covered by footer" correction above still stands.
 - **Correction to the first draft:** the footer does **not** cover the bottom of the mobile menu drawer — the cut-off "Utilities ▼" is the drawer's own content running below the screen. Only the permanent 51 px of lost screen height (plus 56 px of reserved bottom padding) was real.
 - **Fix applied (`core/src/pages/employee/index.js`, shared by all employee modules):** at ≤ 640 px the footer is part of the page flow (`position: static`) at the end of the content, and the 56 px space reserved for it is cut to 8 px. Verified: at 375 px the footer is static, 51 px tall, sits at the end of the page (PE list and a short page), 8 px bottom padding; at 768 px and 1440 px it is still fixed and unchanged. Trade-off: on a very short phone page the footer now sits right under the content instead of at the screen bottom.
 - **After:** screenshots/fixed/G-1-footer-mobile-short-page.png
@@ -121,13 +122,14 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 - **Not changed:** the 17 small touch targets (see G-4); the Applications table (1192 px, stays a normal scrolling table); the tree still scrolls sideways by design; the blank block at the bottom of "Legacy Closed Cases" is its loading/empty state and was not touched; tablet was not re-checked after this change.
 - **After:** screenshots/fixed/E-5-analytics-tree-mobile.png, E-5-analytics-filters-mobile.png
 
-### E-6 · Workflow Diagram — diagram unreadable on mobile — **High** — 🟡 PARTLY FIXED (2026-12-23, not committed)
+### E-6 · Workflow Diagram — diagram unreadable on mobile — **High** — 🟡 MINIMAL FIX ONLY (hint bar removed 2026-12-23)
 - **Page:** `/ebe/workflow-diagram` — `…/workflow-diagram/WorkflowDiagramPage.js`
 - **Screen:** Mobile 375 (tablet acceptable)
 - **Issue:** The flowchart is clipped at the right edge; only the left 190 px of nodes are visible (text cut: "Initiate SDE", "Case Chargesh…"). The legend overlaps the top of the diagram area. The page is ≈ 4750 px tall with long empty vertical gaps between node groups. No zoom, pan or "fit to width" control.
 - **Expected:** Diagram readable on a phone: pinch-zoom/pan or fit-to-width with horizontal scroll indicator, no large blank gaps.
 - **Recommended:** Wrap the SVG/diagram in a scrollable, zoomable container (`overflow: auto; touch-action: pan-x pan-y pinch-zoom`) with a "Step-by-Step" list as the default on mobile (the toggle already exists).
 - **Evidence:** screenshots/ebinder/13-workflow-diagram/mobile.png
+- **Status (2026-12-23):** the swipe-hint bar described below was **removed** (it added a new element to the page). Only the touch-scrolling rule remains (one-finger pan both ways + pinch-zoom in the chart area; no visual change). The chart otherwise still pans sideways on a phone as originally reported.
 - **Fix applied (`ebe/src/pages/employee/workflow-diagram/WorkflowDiagramPage.js`):** (1) on ≤ 768 px a hint bar above the chart: "Swipe sideways to see the full flowchart. For a phone-friendly view use Step-by-Step." (hidden on desktop); (2) the chart's scroll area now allows one-finger pan in both directions plus pinch-zoom with smooth touch scrolling. Verified: hint shown at 375 and 768 px, hidden at 1440 px, no page-level overflow.
 - **Not changed, by design:** the flowchart is a 1500×5126 drawing kept at least 1200 px wide so its text stays readable — it still pans sideways on a phone. The long vertical gaps (e.g. between the legend and the first node) are part of the drawing's own layout. No zoom buttons were added. Fitting it to a 375 px screen would make the text about 3 px tall.
 - **After:** screenshots/fixed/E-6-workflow-diagram-mobile.png
@@ -142,14 +144,14 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 - **Not changed:** the table is still about 1250 px wide, so on a phone only Code and Name are visible until the user scrolls sideways; long Name values still end in "…" (the shared 200 px cell limit); the first row can still be taller than others when a user has several role chips.
 - **After:** screenshots/fixed/E-7-employee-master-mobile.png
 
-### E-8 · IO/EO modal title and "EVENT_SAVE" label — **Low** — ⏸ NO CODE CHANGE (label data; user asked to keep the modal as is)
+### E-8 · IO/EO modal title and "EVENT_SAVE" label — **Low** — ✅ EVENT_SAVE/EVENT_UPDATE fallback applied; IO/EO title is label data (no code change)
 - **Page/component:** "Add IO/EO" modal — `ebe/src/components/ui/ioEoModalCss.js`
 - **Screen:** Mobile, Tablet
 - **Issue:** Modal title shows the raw text "IO/EO Title" (untranslated key). Modal height/width itself fits correctly at all sizes.
 - **Recommended:** Add the label to localisation.
 - **Evidence:** screenshots/ebinder/04-preliminary-enquiry-create/modal-add-io-eo/mobile.png, screenshots/ebinder/04-preliminary-enquiry-create/modal-add-io-eo/tablet.png
 - **Re-check result (the first draft was wrong about the cause of the IO/EO title):** the modal title uses the key `EBE_IO/EO_TITLE`, and that key **exists** in the localisation data — its English text is literally "IO/EO Title". It is not a missing key, so no code fallback can change it. It is a **label-data change** (localisation upload), e.g. to "Add IO/EO"; the key is used in 4 places (PreEnquiry.js, PEDetailPage.js, DEDetailPage.js, PESummaryPopup.js). **Not changed in code.**
-- **Reverted at the user's request (2026-12-23):** the "EVENT_SAVE"/"EVENT_UPDATE" fallback described next was removed — the Event Master modal is exactly as it was. Kept here only as a record of what was tried. **Tried (B-2's "EVENT_SAVE" button, `bmc/src/pages/master/EventMasterPage.js`):** `EVENT_SAVE` and `EVENT_UPDATE` really are missing labels, so the button now uses `t("EVENT_SAVE", { defaultValue: "Save" })` and `t("EVENT_UPDATE", { defaultValue: "Update" })` (same pattern the ebe module already uses, e.g. `EBE_SAP_APPROVALS_TITLE`). Verified at 375 px: the Add Event modal button now reads "Save". If the labels are uploaded later, they take over automatically.
+- **Re-applied at the user's request (2026-12-23):** the "EVENT_SAVE"/"EVENT_UPDATE" fallback described next is in the code again (the user asked for a localised value on the submit button). **Applied (B-2's "EVENT_SAVE" button, `bmc/src/pages/master/EventMasterPage.js`):** `EVENT_SAVE` and `EVENT_UPDATE` really are missing labels, so the button now uses `t("EVENT_SAVE", { defaultValue: "Save" })` and `t("EVENT_UPDATE", { defaultValue: "Update" })` (same pattern the ebe module already uses, e.g. `EBE_SAP_APPROVALS_TITLE`). Verified at 375 px: the Add Event modal button now reads "Save". If the labels are uploaded later, they take over automatically.
 - **After:** screenshots/fixed/E-8-event-save-label-mobile.png
 
 ### E-9 · Inbox — content area not loading/visible on mobile; tab radios wrap — **Medium (inconclusive)**

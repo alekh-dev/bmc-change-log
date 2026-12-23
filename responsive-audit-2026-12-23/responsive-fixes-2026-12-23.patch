@@ -112,23 +112,6 @@ index 6f4368d54..08452b34f 100644
  }
  
  .em-hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/core/src/pages/employee/index.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/core/src/pages/employee/index.js
-index 33a84c17c..9b97278cc 100644
---- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/core/src/pages/employee/index.js
-+++ b/frontend/micro-ui/web/micro-ui-internals/packages/modules/core/src/pages/employee/index.js
-@@ -175,6 +175,12 @@ const EmployeeApp = ({
-               .employee-app-wrapper.deonar-module .ground-container {
-                 padding-top: 24px;
-               }
-+              /* Phones: the footer scrolls with the page instead of permanently covering the
-+                 bottom ~50px of a small screen, so the space reserved for it is not needed. */
-+              @media (max-width: 640px) {
-+                .main > .employee-app-wrapper { padding-bottom: 8px !important; }
-+                .main > .footer-bottom { position: static !important; padding-left: 0 !important; }
-+              }
-             `}
-             </style>
-             {/* Room for the fixed footer, so the end of a page is not hidden under it. */}
 diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/components/Workflow.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/components/Workflow.js
 index 7706a9368..427324df7 100644
 --- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/components/Workflow.js
@@ -249,35 +232,15 @@ index a5252ab20..16c929d02 100644
          }}
        />
 diff --git a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/workflow-diagram/WorkflowDiagramPage.js b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/workflow-diagram/WorkflowDiagramPage.js
-index a1bda4a96..f90b3ac97 100644
+index a1bda4a96..16e41076f 100644
 --- a/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/workflow-diagram/WorkflowDiagramPage.js
 +++ b/frontend/micro-ui/web/micro-ui-internals/packages/modules/ebe/src/pages/employee/workflow-diagram/WorkflowDiagramPage.js
-@@ -1540,7 +1540,11 @@ const EBEWorkflowDiagram = () => {
-            the scroll container position:sticky binds to (and it never scrolls). "clip" still stops
+@@ -1541,6 +1541,8 @@ const EBEWorkflowDiagram = () => {
             sideways overflow but is not a scroll container. Only applied while this page is mounted. */
          .body-container { overflow-x: clip !important; }
-+        .wd-fc-hint { display: none; }
          @media (max-width: 768px) {
-+          .wd-fc-hint { display: block; margin: 0 0 8px; padding: 8px 12px; border-radius: 10px; background: #fff7dc; border: 1px solid #f1e0a0; color: #6b5a2e; font-size: 12.5px; line-height: 1.4; }
 +          /* Let the wide chart be panned with one finger in both directions and pinch-zoomed. */
 +          .wd-body > div[style*="overflow: auto"] { -webkit-overflow-scrolling: touch; touch-action: pan-x pan-y pinch-zoom; overscroll-behavior-x: contain; }
            .wd-page { padding: 12px 12px 32px !important; }
            .wd-seg-header { flex-wrap: wrap !important; padding: 14px 14px !important; gap: 12px !important; }
            .wd-seg-actions { flex-wrap: wrap !important; width: 100% !important; gap: 10px !important; }
-@@ -1699,7 +1703,15 @@ const EBEWorkflowDiagram = () => {
- 
-         {/* Body */}
-         <div className="wd-body" style={{ padding: 20 }}>
--          {tab === "flowchart" && <FlowchartView embedded svgRef={flowSvgRef} />}
-+          {tab === "flowchart" && (
-+            <>
-+              {/* Phone/tablet only: the chart is wider than the screen on purpose (readable text), so say so. */}
-+              <div className="wd-fc-hint">
-+                <span aria-hidden="true">⇆</span> {t("Swipe sideways to see the full flowchart. For a phone-friendly view use Step-by-Step.")}
-+              </div>
-+              <FlowchartView embedded svgRef={flowSvgRef} />
-+            </>
-+          )}
-           {tab === "steps" && (
-             <>
-               {/* Layout: main column + side legend */}
