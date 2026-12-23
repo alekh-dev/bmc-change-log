@@ -32,7 +32,7 @@ Screenshots for every finding are in [screenshots/](screenshots/INDEX.md) (organ
 | Medium | 8 |
 | Low | 4 |
 
-Pattern behind most findings: **wide data tables are shown as-is on small screens** (inner horizontal scroll with only 2–3 columns visible, no card/stacked layout and no scroll hint), **dashboard/chart panels exceed the container and are clipped**, and **fixed/sticky bars (footer, "Actions" bar, scroll-to-top button) are not layered or sized for small screens**.
+Pattern behind most findings: **wide data tables on small screens** (inner horizontal scroll with only 2–3 columns visible and no scroll hint; decision: tables stay as tables, no card layout), **dashboard/chart panels exceed the container and are clipped**, and **fixed/sticky bars (footer, "Actions" bar, scroll-to-top button) are not layered or sized for small screens**.
 
 ---
 
@@ -46,13 +46,13 @@ Pattern behind most findings: **wide data tables are shown as-is on small screen
 - **Recommended:** On ≤ 768 px make the footer static (end of page) or collapse it to one line; add bottom padding to the drawer and give the floating scroll-to-top button a `bottom` offset that clears the footer.
 - **Evidence:** screenshots/global-footer/mobile-footer-scrolled-to-bottom.png
 
-### G-2 · Sticky "Actions" bar: wrong width on tablet and layered above modals — **High**
-- **Page/component:** Create/Edit forms — PE Create, PE Update, Departmental Create (sticky "Actions" bar; styles in `ebe/src/components/ebeLayoutCss.js` / form CSS)
-- **Screen:** Tablet 768 and Mobile 375
-- **Issue:** (a) On tablet the bar is only ≈ 480 px wide and starts at the left edge, so it lies over the left navigation rail's help button and over the footer text instead of aligning with the content column. (b) When a modal is open (e.g. Add IO/EO) the "Actions" bar and the scroll-to-top button are drawn **above the dimmed overlay**, so they look active and are tappable behind the modal.
-- **Expected:** The bar spans the content column only, and sits below any modal overlay (z-index lower than the overlay).
-- **Recommended:** Set the bar's `left` to the sidebar width on tablet and `width: 100%` on mobile; give modal overlays a higher z-index than the bar and the back-to-top button (or hide them while a modal is open).
-- **Evidence:** screenshots/ebinder/04-preliminary-enquiry-create/tablet.png, screenshots/ebinder/04-preliminary-enquiry-create/modal-add-io-eo/tablet.png, screenshots/ebinder/04-preliminary-enquiry-create/modal-add-io-eo/mobile.png
+### G-2 · Sticky "Actions" bar capped at 480 px — **High** — ✅ FIXED (2026-12-23, not committed)
+- **Page/component:** Create/Edit forms — PE Create, PE Update, DE Create/Update (the "Actions" bar rendered by `ebe/src/components/Workflow.js`)
+- **Screen:** Tablet 768 (and desktop 1440)
+- **Issue:** The shared library rule `.action-bar-wrap { max-width: 480px }` (`packages/css/src/components/actionbar.scss`) was never overridden, so the bar was only 480 px wide and stopped short of the right edge on tablet and desktop, with the Actions button not at the right edge. 
+- **Correction to the first draft of this report:** the bar was *not* above the modal overlay. Measured z-index: bar 100, modal overlay 9999. It only looked active because it was dimmed.
+- **Fix applied:** `maxWidth: 'none'` added to the bar's inline style in `Workflow.js`. Verified in the browser: bar width = full content width at 768 (753 of 753), 375 (375) and 1440 (1425 of 1425).
+- **Evidence (before):** screenshots/ebinder/04-preliminary-enquiry-create/tablet.png · **(after):** screenshots/fixed/G-2-actions-bar-tablet.png, G-2-actions-bar-desktop.png, G-2-actions-bar-mobile.png
 
 ### G-3 · Breadcrumb left-margin differs from page to page — **Low**
 - **Page/component:** Breadcrumb on GBS pages (Verify 21 px, Event Master 12 px, Employee Master/Dashboard 5 px from the left edge) vs. eBinder (12 px)
@@ -72,27 +72,28 @@ Pattern behind most findings: **wide data tables are shown as-is on small screen
 
 ## 4. eBinder
 
-### E-1 · Preliminary Enquiry List — table not adapted to mobile/tablet — **High**
+### E-1 · Preliminary Enquiry List — table not adapted to mobile — **High** — ⏸ card layout tried and reverted; table kept as the default table (decision 2026-12-23)
 - **Page:** `/ebe/PEList` — `ebe/src/pages/employee/preliminary-enquiry/PEListPage.js`
 - **Screen:** Mobile 375, Tablet 768
 - **Issue:** The table is ≈ 1130–1160 px wide. On mobile only "PE Number" and "Order Date" are visible; the remaining columns (charge, status, etc.) are off-screen to the right with no scroll hint, so status cannot be seen without discovering the horizontal scroll. The four KPI cards (Total / Open / Initiated / Sent to DE) stack one per row and consume ≈ 600 px before the filters and list.
-- **Expected:** Mobile shows each case as a card (number, date, status, action) or at least pins key columns and shows a scroll affordance; KPI cards in a 2×2 grid.
-- **Recommended:** Card/stacked row layout below 640 px; `grid-template-columns: repeat(2, 1fr)` for the KPI cards; fade-edge or arrow hint for horizontally scrolling tables.
+- **Expected:** Key columns stay readable and users can tell the table scrolls sideways; KPI cards use less vertical space.
+- **Recommended (keeping the default table):** fade-edge/arrow scroll hint, optionally a sticky first column; `grid-template-columns: repeat(2, 1fr)` for the KPI cards.
 - **Evidence:** screenshots/ebinder/03-preliminary-enquiry-list/mobile.png
+- **Decision:** a mobile card layout was tried and **reverted at the user's request** — tables stay as normal tables (inner horizontal scroll). The issue is therefore still open as a default-table item; if anything is done later it should be limited to scroll behaviour (e.g. a visible scroll hint), not a card layout.
 
-### E-2 · Departmental Enquiry List — table 1400+ px wide — **High**
+### E-2 · Departmental Enquiry List — table 1400+ px wide — **High** — ⏸ card layout tried and reverted; table kept as the default table (decision 2026-12-23)
 - **Page:** `/ebe/DEList` — `…/departmental-enquiry/DEListPage.js`
 - **Screen:** Mobile, Tablet
 - **Issue:** Table is 1406 px (mobile) / 1435 px (tablet) wide inside a narrow viewport; same first-two-columns problem as E-1.
-- **Expected/Recommended:** Same as E-1.
 - **Evidence:** screenshots/ebinder/06-departmental-enquiry-list/mobile.png, screenshots/ebinder/06-departmental-enquiry-list/tablet.png
+- **Decision:** a mobile card layout was tried and **reverted at the user's request** — tables stay as normal tables (inner horizontal scroll). The issue is therefore still open as a default-table item; if anything is done later it should be limited to scroll behaviour (e.g. a visible scroll hint), not a card layout.
 
 ### E-3 · PE Create and Departmental Create — IO/EO and Employee tables clipped inside form — **Medium**
 - **Page:** `/ebe/PECreate`, `/ebe/DeptCreate` (nested tables: IO/EO Details, Employee list)
 - **Screen:** Mobile, Tablet
 - **Issue:** Nested tables are 776–2024 px wide in the card; headers are cut off ("DEI…", "ASSIGN DAT…") and the table wrapper has `overflow: visible`, so the edge of the card clips them. No visible scrollbar/hint.
-- **Expected:** Table scrolls inside its own card with a visible indicator, or switches to stacked rows.
-- **Recommended:** Wrap tables in `overflow-x: auto`; add stacked "key: value" row view on mobile.
+- **Expected:** Table scrolls inside its own card with a visible indicator (table stays a table).
+- **Recommended:** Wrap tables in `overflow-x: auto` with a visible scroll hint.
 - **Evidence:** screenshots/ebinder/04-preliminary-enquiry-create/mobile.png, screenshots/ebinder/04-preliminary-enquiry-create/tablet.png
 
 ### E-4 · PE / DE detail ("Edit Enquiry") — tables clipped and text truncated — **Medium**
@@ -100,7 +101,7 @@ Pattern behind most findings: **wide data tables are shown as-is on small screen
 - **Screen:** Mobile, Tablet
 - **Issue:** IO/EO, Employee list and Processed Employee list tables show only 2–3 columns and truncate values with an ellipsis ("Reshma Pandurang Gao…", "HODEENQ0017795-416…"). Long Marathi designations are cut inside the read-only fields on tablet ("…(पश्चिम उप-"). The page header "Readonly/Editable" pill and title wrap into two lines on mobile.
 - **Expected:** Full value readable (wrap, or expand on tap); fields allow wrapping.
-- **Recommended:** `white-space: normal` for read-only fields, card/stacked rows for the nested tables on mobile.
+- **Recommended:** `white-space: normal` for read-only fields, keep the nested tables as scrollable tables.
 - **Evidence:** screenshots/ebinder/05-preliminary-enquiry-detail/mobile.png, screenshots/ebinder/08-departmental-enquiry-detail/mobile.png, screenshots/ebinder/08-departmental-enquiry-detail/tablet.png
 
 ### E-5 · Analytics — hierarchy tree clipped, uneven filters, small targets — **High**
@@ -123,14 +124,14 @@ Pattern behind most findings: **wide data tables are shown as-is on small screen
 - **Page:** `/ebe/master/employees`
 - **Screen:** Mobile, Tablet
 - **Issue:** Only Employee Code and Name visible on mobile; designation/department cells are truncated on all sizes ("Superintendent of Licence…"); row heights are inconsistent (first row much taller).
-- **Recommended:** Card layout on mobile; allow two-line wrap in designation/department cells; fixed row height.
+- **Recommended:** Keep the default table; allow two-line wrap in designation/department cells; consistent row height; scroll hint.
 - **Evidence:** screenshots/ebinder/16-employee-master-data/mobile.png
 
 ### E-8 · IO/EO modal — raw translation key and stacking — **Medium**
 - **Page/component:** "Add IO/EO" modal — `ebe/src/components/ui/ioEoModalCss.js`
 - **Screen:** Mobile, Tablet
-- **Issue:** Modal title shows the raw text "IO/EO Title" (untranslated key). Sticky "Actions" bar and scroll-to-top button are above the overlay (see G-2). Modal height/width itself fits correctly at all sizes.
-- **Recommended:** Add the label to localisation; fix z-index (G-2).
+- **Issue:** Modal title shows the raw text "IO/EO Title" (untranslated key). Modal height/width itself fits correctly at all sizes.
+- **Recommended:** Add the label to localisation.
 - **Evidence:** screenshots/ebinder/04-preliminary-enquiry-create/modal-add-io-eo/mobile.png, screenshots/ebinder/04-preliminary-enquiry-create/modal-add-io-eo/tablet.png
 
 ### E-9 · Inbox — content area not loading/visible on mobile; tab radios wrap — **Medium (inconclusive)**
@@ -148,7 +149,7 @@ Pattern behind most findings: **wide data tables are shown as-is on small screen
 
 ## 5. BMC Planning — Gender Budget Scheme
 
-### B-1 · Divyang Scheme dashboard — panels, KPIs and table clipped — **High**
+### B-1 · Divyang Scheme dashboard — panels and KPIs clipped — **High** — ✅ FIXED (2026-12-23, not committed)
 - **Page:** `/bmc/genderBudgetSchemeDasboard` — `bmc/src/pages/employee/genderBudgetSchemeDasboard.js`
 - **Screen:** Mobile 375 and Tablet 768
 - **Issue:**
@@ -157,19 +158,22 @@ Pattern behind most findings: **wide data tables are shown as-is on small screen
 - **Expected:** Title above the Export button on small screens; KPI cards wrap in a 2-column grid; charts/panels always fit the container; tables scroll inside their card with a visible indicator.
 - **Recommended:** `flex-wrap` for the header, `grid-template-columns: repeat(auto-fit, minmax(150px, 1fr))` for KPIs, `min-width: 0` on grid children (a common cause of grid items overflowing), responsive chart width via container resize, `overflow-x: auto` wrapper on the table.
 - **Evidence:** screenshots/gender-budget-scheme/01-divyang-dashboard/mobile.png, screenshots/gender-budget-scheme/01-divyang-dashboard/tablet.png
+- **Fix applied:** class hooks plus one responsive CSS block in `bmc/src/pages/employee/genderBudgetSchemeDasboard.js` (the page was all inline styles with fixed grids and no media queries). ≤ 1024 px: KPI cards 2 per row, trend/disability charts stacked, ward/age/document row 2-up. ≤ 640 px: smaller page padding, title wraps above the Export CSV button, KPI cards 2 per row with smaller numbers, all chart cards one per row, search box full width. `min-width: 0` on cards so charts resize. **The beneficiary table was not changed** — it stays a normal table with its own horizontal scroll.
+- **Verified:** no element extends past the screen edge at 375, 768 and 1440 px; charts draw correctly.
+- **After:** screenshots/fixed/B-1-dashboard-mobile.png, B-1-dashboard-tablet.png
 
 ### B-2 · Event Master — table status column cut off — **Medium**
 - **Page:** `/bmc/bmcMasterPage`
 - **Screen:** Mobile
 - **Issue:** Table (515 px) is wider than the card; the Status column is cut off at the right edge, event names wrap to 3–4 lines. The Add Event bottom-sheet modal fits correctly but its Save button shows the untranslated key **"EVENT_SAVE"**.
-- **Recommended:** Stacked rows on mobile; add the localisation key.
+- **Recommended:** Keep the default table with a scroll hint; add the localisation key.
 - **Evidence:** screenshots/gender-budget-scheme/06-event-master/mobile.png, screenshots/gender-budget-scheme/06-event-master/modal-add-event/mobile.png
 
 ### B-3 · Employee Ward Master — table 1481 px wide — **Medium**
 - **Page:** `/bmc/employeeMasterDetails` — `bmc/src/pages/master/EmployeeMasterDetails.js`
 - **Screen:** Mobile, Tablet
 - **Issue:** Table is 1481 px at both sizes; on mobile only Name and part of Employee Code are visible. Employee dropdown labels render with no placeholder text (empty-looking selects). Page runs near edge-to-edge (G-3).
-- **Recommended:** Card layout / pinned first column; placeholder text on selects.
+- **Recommended:** Keep the default table (pinned first column / scroll hint); placeholder text on selects.
 - **Evidence:** screenshots/gender-budget-scheme/11-employee-ward-master/mobile.png
 
 ### B-4 · Master Card page — no gutter, tiny tap links — **Low**
@@ -209,7 +213,7 @@ Pattern behind most findings: **wide data tables are shown as-is on small screen
 ## 7. Suggested fix order
 1. B-6 (find out why the GBS verify/approve/cross-verify/inbox body does not render), then re-audit them.
 2. G-2 (Actions bar width + z-index), E-6 (workflow diagram on mobile), B-1 (Divyang dashboard), E-5 (Analytics).
-3. A **shared responsive-table pattern** (card layout under 640 px + scroll hint) — fixes E-1, E-2, E-3, E-4, E-7, B-2, B-3 in one go.
+3. A **shared scroll hint for wide tables** (fade edge / arrow; tables stay normal tables) — covers E-1, E-2, E-3, E-4, E-7, B-2, B-3.
 4. G-1 (footer), localisation keys (E-8, B-2, B-5), then the low items.
 
 ## 8. Next step
