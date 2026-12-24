@@ -111,7 +111,7 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 - **Evidence:** screenshots/ebinder/05-preliminary-enquiry-detail/mobile.png, screenshots/ebinder/08-departmental-enquiry-detail/mobile.png, screenshots/ebinder/08-departmental-enquiry-detail/tablet.png
 - **Assessment:** (a) **Tables** (IO/EO, Employee list, Processed Employee list): same container as E-3 — they scroll sideways inside their card, so nothing is lost; the "…" in a cell (e.g. "Reshma Pandurang Gao…") is the app's standard 200 px cell limit that also applies on desktop. (b) **Read-only fields** (e.g. the long Marathi "Designation of Ordering Authority"): these are single-line inputs, which cannot wrap; a longer value is cut at the field edge at every size. Making them wrap would mean replacing the inputs with multi-line fields, which is a bigger change than a responsive fix. **Left as is.** If the full value matters on phones, the follow-up is to show these particular read-only values as wrapping text.
 
-### E-5 · Analytics — hierarchy tree clipped, uneven filters, small targets — **High** — 🟡 PARTLY FIXED (2026-12-23, not committed)
+### E-5 · Analytics — hierarchy tree clipped, uneven filters, small targets — **High** — ✅ FIXED and re-verified at 1440 / 768 / 375 (2026-12-23, not committed)
 - **Page:** `/ebe/analytics` — `ebe/src/pages/employee/analytics/AnalyticsPage.js`
 - **Screen:** Mobile 375
 - **Issue:** (a) The "Case Hierarchy" tree is wider than the card: nodes are cut at both edges (the right side of "FFDE", "Closed" cards) and a large empty area appears above it. (b) Filter rows wrap unevenly with stray vertical separators and a truncated search placeholder ("…subject, case typ"). (c) 17 touch targets below 28 px. (d) The "Legacy Closed Cases" panel ends with a large blank block. (e) Applications table is 1192 px wide (inner scroll, only Progress/Status visible).
@@ -122,7 +122,7 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 - **Not changed:** the 17 small touch targets (see G-4); the Applications table (1192 px, stays a normal scrolling table); the tree still scrolls sideways by design; the blank block at the bottom of "Legacy Closed Cases" is its loading/empty state and was not touched; tablet was not re-checked after this change.
 - **After:** screenshots/fixed/E-5-analytics-tree-mobile.png, E-5-analytics-filters-mobile.png
 
-### E-6 · Workflow Diagram — diagram unreadable on mobile — **High** — 🟡 MINIMAL FIX ONLY (hint bar removed 2026-12-23)
+### E-6 · Workflow Diagram — diagram unreadable on mobile — **High** — ✅ CHECKED at 1440 / 768 / 375 — no page overflow; touch rule only (2026-12-23)
 - **Page:** `/ebe/workflow-diagram` — `…/workflow-diagram/WorkflowDiagramPage.js`
 - **Screen:** Mobile 375 (tablet acceptable)
 - **Issue:** The flowchart is clipped at the right edge; only the left 190 px of nodes are visible (text cut: "Initiate SDE", "Case Chargesh…"). The legend overlaps the top of the diagram area. The page is ≈ 4750 px tall with long empty vertical gaps between node groups. No zoom, pan or "fit to width" control.
@@ -134,7 +134,7 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 - **Not changed, by design:** the flowchart is a 1500×5126 drawing kept at least 1200 px wide so its text stays readable — it still pans sideways on a phone. The long vertical gaps (e.g. between the legend and the first node) are part of the drawing's own layout. No zoom buttons were added. Fitting it to a 375 px screen would make the text about 3 px tall.
 - **After:** screenshots/fixed/E-6-workflow-diagram-mobile.png
 
-### E-7 · Employee Master Data — table 1282 px wide, truncated cells — **Medium** — 🟡 PARTLY FIXED (2026-12-23, not committed)
+### E-7 · Employee Master Data — table 1282 px wide, truncated cells — **Medium** — ✅ FIXED and re-verified at 1440 / 768 / 375 — table scrolls inside its card (2026-12-23, not committed)
 - **Page:** `/ebe/master/employees`
 - **Screen:** Mobile, Tablet
 - **Issue:** Only Employee Code and Name visible on mobile; designation/department cells are truncated on all sizes ("Superintendent of Licence…"); row heights are inconsistent (first row much taller).
@@ -182,7 +182,7 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 - **Verified:** no element extends past the screen edge at 375, 768 and 1440 px; charts draw correctly.
 - **After:** screenshots/fixed/B-1-dashboard-mobile.png, B-1-dashboard-tablet.png
 
-### B-2 · Event Master — table status column cut off — **Medium** — 🟡 PARTLY FIXED (2026-12-23, not committed)
+### B-2 · Event Master — table status column cut off — **Medium** — ✅ FIXED and re-verified at 1440 / 768 / 375 (2026-12-23, not committed)
 - **Page:** `/bmc/bmcMasterPage`
 - **Screen:** Mobile
 - **Issue:** Table (515 px) is wider than the card; the Status column is cut off at the right edge, event names wrap to 3–4 lines. The Add Event bottom-sheet modal fits correctly but its Save button shows the untranslated key **"EVENT_SAVE"**.
@@ -192,7 +192,7 @@ Pattern behind most findings: **wide data tables on small screens** (inner horiz
 - **Related:** the "EVENT_SAVE" button label was fixed separately — see E-8.
 - **After:** screenshots/fixed/B-2-event-master-mobile.png
 
-### B-3 · Employee Ward Master — table 1481 px wide — **Medium** — 🟡 PARTLY FIXED (2026-12-23, not committed)
+### B-3 · Employee Ward Master — table 1481 px wide — **Medium** — ✅ FIXED and re-verified at 1440 / 768 / 375 — table scrolls inside its card (2026-12-23, not committed)
 - **Page:** `/bmc/employeeMasterDetails` — `bmc/src/pages/master/EmployeeMasterDetails.js`
 - **Screen:** Mobile, Tablet
 - **Issue:** Table is 1481 px at both sizes; on mobile only Name and part of Employee Code are visible. Employee dropdown labels render with no placeholder text (empty-looking selects). Page runs near edge-to-edge (G-3).

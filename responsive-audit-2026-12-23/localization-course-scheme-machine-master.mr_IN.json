@@ -1,0 +1,85 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "authToken": "1191076b-5e8e-41ea-ab83-6300da74d47b"
+  },
+  "tenantId": "mh",
+  "messages": [
+    // ─── Course Master - Form labels ───────────────────────────────────────────
+    {
+      "code": "BMC_Sector",
+      "message": "क्षेत्र",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "BMC_Course_Code",
+      "message": "अभ्यासक्रम कोड",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "BMC_Course_Duration",
+      "message": "अभ्यासक्रम कालावधी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "BMC_Course_Total_Cost",
+      "message": "अभ्यासक्रमाची एकूण किंमत",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "BMC_Course_NSQF_Level",
+      "message": "अभ्यासक्रम NSQF स्तर",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "BMC_Course_NQR_Code",
+      "message": "अभ्यासक्रम NQR कोड",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    // ─── Scheme Master / Machine Master - Form labels ──────────────────────────
+    {
+      "code": "BMC_Scheme_Code",
+      "message": "योजना कोड",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "BMC_Machine_Code",
+      "message": "मशीन कोड",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    // ─── Course / Scheme / Machine Master - Submit buttons ─────────────────────
+    {
+      "code": "BMC_SUBMIT_COURSE",
+      "message": "अभ्यासक्रम सबमिट करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "BMC_SUBMIT_SCHEME",
+      "message": "योजना सबमिट करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "BMC_SUBMIT_MACHINE",
+      "message": "मशीन सबमिट करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    // ─── Course / Scheme / Machine Master - Input placeholder ({{field}} is replaced by the field label) ───
+    {
+      "code": "BMC_ENTER_FIELD",
+      "message": "{{field}} प्रविष्ट करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    }
+  ]
+}

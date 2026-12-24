@@ -1,0 +1,85 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "authToken": "1191076b-5e8e-41ea-ab83-6300da74d47b"
+  },
+  "tenantId": "mh",
+  "messages": [
+    // ─── Course Master - Form labels ───────────────────────────────────────────
+    {
+      "code": "BMC_Sector",
+      "message": "Sector",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "BMC_Course_Code",
+      "message": "Course Code",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "BMC_Course_Duration",
+      "message": "Course Duration",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "BMC_Course_Total_Cost",
+      "message": "Course Total Cost",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "BMC_Course_NSQF_Level",
+      "message": "Course NSQF Level",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "BMC_Course_NQR_Code",
+      "message": "Course NQR Code",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    // ─── Scheme Master / Machine Master - Form labels ──────────────────────────
+    {
+      "code": "BMC_Scheme_Code",
+      "message": "Scheme Code",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "BMC_Machine_Code",
+      "message": "Machine Code",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    // ─── Course / Scheme / Machine Master - Submit buttons ─────────────────────
+    {
+      "code": "BMC_SUBMIT_COURSE",
+      "message": "Submit Course",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "BMC_SUBMIT_SCHEME",
+      "message": "Submit Scheme",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "BMC_SUBMIT_MACHINE",
+      "message": "Submit Machine",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    // ─── Course / Scheme / Machine Master - Input placeholder ({{field}} is replaced by the field label) ───
+    {
+      "code": "BMC_ENTER_FIELD",
+      "message": "Enter {{field}}",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    }
+  ]
+}
