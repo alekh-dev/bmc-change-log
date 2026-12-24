@@ -1,0 +1,183 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "authToken": "4d96f7fd-c563-4c0d-8bbd-f01763829994"
+  },
+  "tenantId": "mh",
+  "messages": [
+    {
+      "code": "CASE_CHARGESHEET_FFDE",
+      "message": "प्रकरणाचे दोषारोपपत्र",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "CASE_CHARGESHEET_SDE",
+      "message": "प्रकरणाचे दोषारोपपत्र",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DISPATCH",
+      "message": "रवानगी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DISPATCH_FFDE",
+      "message": "रवानगी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DISPATCH_SDE",
+      "message": "रवानगी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "ACKNOWLEDGE",
+      "message": "स्वीकृती",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "ACKNOWLEDGE_FFDE",
+      "message": "स्वीकृती",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "ACKNOWLEDGE_SDE",
+      "message": "स्वीकृती",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EMPLOYEE_REPLY",
+      "message": "कर्मचाऱ्याचे उत्तर",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EMPLOYEE_REPLY_FFDE",
+      "message": "कर्मचाऱ्याचे उत्तर",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EMPLOYEE_REPLY_SDE",
+      "message": "कर्मचाऱ्याचे उत्तर",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EMPLOYEE_EXTENSION",
+      "message": "कर्मचारी मुदतवाढ",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EMPLOYEE_EXTENSION_FFDE",
+      "message": "कर्मचारी मुदतवाढ",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EMPLOYEE_EXTENSION_SDE",
+      "message": "कर्मचारी मुदतवाढ",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REVIEW",
+      "message": "7.8 आदेश",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "CASE_ASSIGNING",
+      "message": "प्रकरण नियुक्त करणे",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "CASE_HEARING",
+      "message": "केस सुनावणी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "EBE_CASE_HEARING",
+      "message": "केस सुनावणी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "NEXT_CASE_HEARING",
+      "message": "पुढील केस सुनावणी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PO_REPORT",
+      "message": "शिक्षा आदेश अहवाल",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "ENQ_REPORT_SUBMISSION",
+      "message": "चौकशी अहवाल सादरीकरण",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "ENQ_REPORT_APPROVAL",
+      "message": "चौकशी अहवाल मंजुरी",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PUNISHMENT_ORDER",
+      "message": "शिक्षा आदेश",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PUNISHMENT_ORDER_FFDE",
+      "message": "शिक्षा आदेश",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "PUNISHMENT_ORDER_REVIEW",
+      "message": "शिक्षा आदेश पुनरावलोकन",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "CASE_CLOSE",
+      "message": "प्रकरण बंद करा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "REMARKS_ENQUIRY_DEPT",
+      "message": "चौकशी विभागाचा शेरा",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "SHOW_CAUSE_NOTICE",
+      "message": "कारणे दाखवा नोटीस",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    },
+    {
+      "code": "DL_DETAILS",
+      "message": "डीएल तपशील",
+      "module": "rainmaker-common",
+      "locale": "mr_IN"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "authToken": "4d96f7fd-c563-4c0d-8bbd-f01763829994"
+  },
+  "tenantId": "mh",
+  "messages": [
+    {
+      "code": "CASE_CHARGESHEET_FFDE",
+      "message": "Case Chargesheet",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "CASE_CHARGESHEET_SDE",
+      "message": "Case Chargesheet",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DISPATCH",
+      "message": "Dispatch",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DISPATCH_FFDE",
+      "message": "Dispatch",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DISPATCH_SDE",
+      "message": "Dispatch",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "ACKNOWLEDGE",
+      "message": "Acknowledge",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "ACKNOWLEDGE_FFDE",
+      "message": "Acknowledge",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "ACKNOWLEDGE_SDE",
+      "message": "Acknowledge",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EMPLOYEE_REPLY",
+      "message": "Employee Reply",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EMPLOYEE_REPLY_FFDE",
+      "message": "Employee Reply",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EMPLOYEE_REPLY_SDE",
+      "message": "Employee Reply",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EMPLOYEE_EXTENSION",
+      "message": "Employee Extension",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EMPLOYEE_EXTENSION_FFDE",
+      "message": "Employee Extension",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EMPLOYEE_EXTENSION_SDE",
+      "message": "Employee Extension",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REVIEW",
+      "message": "7.8 Order",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "CASE_ASSIGNING",
+      "message": "Case Assigning",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "CASE_HEARING",
+      "message": "Case Hearing",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "EBE_CASE_HEARING",
+      "message": "Case Hearing",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "NEXT_CASE_HEARING",
+      "message": "Next Case Hearing",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PO_REPORT",
+      "message": "Punishment Order Report",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "ENQ_REPORT_SUBMISSION",
+      "message": "Enquiry Report Submission",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "ENQ_REPORT_APPROVAL",
+      "message": "Enquiry Report Approval",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PUNISHMENT_ORDER",
+      "message": "Punishment Order",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PUNISHMENT_ORDER_FFDE",
+      "message": "Punishment Order",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "PUNISHMENT_ORDER_REVIEW",
+      "message": "Punishment Order Review",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "CASE_CLOSE",
+      "message": "Case Close",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "REMARKS_ENQUIRY_DEPT",
+      "message": "Enquiry Department Remarks",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "SHOW_CAUSE_NOTICE",
+      "message": "Show Cause Notice",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    },
+    {
+      "code": "DL_DETAILS",
+      "message": "DL Details",
+      "module": "rainmaker-common",
+      "locale": "en_IN"
+    }
+  ]
+}
