@@ -37,6 +37,7 @@
 
 | Date | Document | Description |
 |---|---|---|
+| 2026-12-24 | [Daily Log – alekh](2026-12-24-alekh-daily.md) | BMC inbox `_getAll` performance; ebinder analytics legacy chunk size |
 | 2026-12-18 | [Security Audit Report](project-audit/SECURITY_AUDIT_REPORT_2026-12-18.md) | Latest security audit |
 | 2026-12-15 | [Production Release Notes](2026-12-15-prod-release-notes.md) | `PROD-RELEASE-15-12-2026` |
 | 2026-12-15 | [Daily Log – alekh](2026-12-15-alekh-daily.md) | Daily change summary |
@@ -51,6 +52,7 @@ change-log/
 ├── 📄 README.md
 ├── 📄 2026-12-15-prod-release-notes.md
 ├── 📄 2026-12-15-alekh-daily.md
+├── 📄 2026-12-24-alekh-daily.md
 ├── 📄 analytics_api_analysis.docx
 ├── 📊 de_enquiry_compare.xlsx
 ├── 🧾 Designation.json
